@@ -1,61 +1,77 @@
 {
   "module": "funding",
-  "updated": "2026-11-29T18:59:08.079344+00:00",
+  "updated": "2026-11-30T03:52:00.612135+00:00",
   "items": [
     {
-      "title": "BioNTech創辦人成立的癌症新創公司、葛蘭素史克（GSK）長效藥物等最新消息",
-      "summary": "BioNTech的共同創辦人正洽談為他們新的癌症公司募資約10億美元。",
+      "title": "STAT+: We’re reading about BioNTech founders’ oncology startup, a long-acting GSK drug, and more",
+      "summary": "The cofounders of BioNTech are in talks to raise about $1 billion for a new oncology company",
       "source": "STAT News",
       "date": "2026-11-25",
       "url": "https://www.statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "賽諾菲（Sanofi）收購Insmed、羅氏（Roche）力推乳癌口服藥等生醫產業小道消息",
-      "summary": "賽諾菲（Sanofi）將以410億美元收購生技公司Insmed，這是近年來生技製藥業最大規模的併購案，將為這家法國藥廠帶來兩款新核准的藥物。",
+      "title": "STAT+: Pharmalittle: We’re reading about Sanofi buying Insmed, Roche touting its breast cancer pill, and more",
+      "summary": "Sanofi is buying the biotech Insmed for $41 billion, the largest biopharma acquisition in years and one that will give the French firm two new approved drugs",
       "source": "STAT News",
       "date": "2026-11-24",
       "url": "https://www.statnews.com/pharmalot/2026/11/24/sanofi-buying-insmed-roche-breast-cancer-pill/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "美國FDA核准BridgeBio的肌肉萎縮症藥物",
-      "summary": "華爾街分析師預估，這款每年近100萬美元的藥物，可望創造驚人的銷售額，因為它能幫助病患改善行走與呼吸能力。",
+      "title": "美國食藥局（FDA） approves BridgeBio muscular dystrophy drug",
+      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
       "source": "BioPharma Dive",
       "date": "2026-11-24",
       "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國FDA核准羅氏（Roche）口服SERD藥物用於早期乳癌治療",
-      "summary": "這項最新核准為羅氏（Roche）帶來龐大的市場機會，該藥廠一直力推這款藥物將成為暢銷、數十億美元的產品。",
+      "title": "美國食藥局（FDA） clears Roche’s oral SERD as treatment in early-stage breast cancer",
+      "summary": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product.",
       "source": "BioPharma Dive",
       "date": "2026-11-24",
       "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
       "lang": "zh-TW"
     },
     {
-      "title": "賽諾菲（Sanofi）以410億美元收購Insmed，締造今年生技製藥業最大併購案",
-      "summary": "",
+      "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
+      "summary": "Pointing to Insmed&rsquo;s pipeline and two commercial drugs, Sanofi said the deal will be &ldquo;transformative&rdquo; as well as complementary to its immunology and rare disease products.",
       "source": "BioPharma Dive",
       "date": "2026-11-24",
       "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
       "lang": "zh-TW"
     },
     {
-      "title": "禮來公司以 7.25 億美元收購亨廷頓藥物開發商 LoQus23",
-      "summary": "此次收購為禮來公司提供了一種首創的治療方法，旨在抑制蛋白質“MSH3”，這種蛋白質可以加劇亨廷頓舞蹈症等疾病的遺傳異常。",
+      "title": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+      "summary": "The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, &ldquo;MSH3,&rdquo; that can exacerbate the genetic abnormalities underlying diseases like Huntington's.",
       "source": "BioPharma Dive",
       "date": "2026-11-23",
       "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國食藥局（FDA） 再次拒絕 Capricor Duchenne 細胞療法",
-      "summary": "美國食藥局（FDA） 在一份不同尋常的聲明中指責 Capricor “嚴重違反資料完整性”，損害了其研究結果，並導致 deramiocel 自 2025 年以來第二次被拒絕。",
+      "title": "這10家法國生技新創，有望形塑未來醫療樣貌",
+      "summary": "法國有10家生技新創公司，正積極開發創新療法，預期將對未來醫學發展產生重大影響。",
+      "source": "Labiotech.eu",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "美國食藥局（FDA） again turns back Capricor Duchenne 細胞治療",
+      "summary": "In an unusual statement, the 美國食藥局（FDA） accused Capricor of &ldquo;serious data integrity violations&rdquo; that compromised its study findings and led to deramiocel&rsquo;s second rejection since 2025.",
       "source": "BioPharma Dive",
       "date": "2026-11-21",
       "url": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "France Remains One of Europe’s Leading Biotech Funding Hubs",
+      "summary": "iotech Funding Hubs PharmTech.com",
+      "source": "PharmTech.com",
+      "date": "2026-11-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     }
   ]
