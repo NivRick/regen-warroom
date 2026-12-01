@@ -1,20 +1,20 @@
 {
   "module": "research",
-  "updated": "2026-11-30T23:51:15.566058+00:00",
+  "updated": "2026-12-01T11:19:47.078082+00:00",
   "items": [
     {
-      "title": "生醫水凝膠與動物牙齦組織的比較：對工程化3D牙齦模型的啟示",
-      "summary": "要建構3D牙齦模型，第一步就是選擇能密切模擬人體原生牙齦細胞外基質的合適基材。",
+      "title": "生醫水凝膠與動物牙齦組織大PK：對打造3D牙齦模型的意義",
+      "summary": "研究比較生醫水凝膠與動物牙齦組織，為建構3D牙齦模型尋找最佳基材。",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105124/",
       "lang": "zh-TW"
     },
     {
-      "title": "人體生物工程",
-      "summary": "",
+      "title": "打造人體生物學新突破",
+      "summary": "動物",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
       "lang": "zh-TW"
     },
@@ -22,7 +22,7 @@
       "title": "腦出血的人體血腦障壁模型：從傳統的體外系統到先進的微生理平台。",
       "summary": "腦出血（ICH）是最致命的出血性中風類型，一直是世界各地死亡和神經功能障礙的重要來源。儘管進行了大量的實驗室研究，但由於目前的動物模型，將試驗療法轉化為現實世界的實踐仍然受到限制。",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104993/",
       "lang": "zh-TW"
     },
@@ -30,7 +30,7 @@
       "title": "用於生物醫學研究的現代細胞分析：從傳統方法到人工智慧驅動的高內涵分析。",
       "summary": "體外細胞檢測是生物醫學研究的基本工具，支持細胞生理學、疾病機制、藥物發現、毒理學、再生醫學和精準治療的研究。然而，傳統的二維 (2D) 細胞培養模型通常無法...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43061281/",
       "lang": "zh-TW"
     },
@@ -38,7 +38,7 @@
       "title": "網格引導的公分級細胞源性人類真皮自組裝。",
       "summary": "全層皮膚缺損仍是一個主要的臨床挑戰。自體皮膚移植是有效的，但受到捐贈者可用性和供體部位發病率的限制。皮膚替代品被用作替代治療選擇，但通常表現出不完全整合和有限的生物活性。",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105801/",
       "lang": "zh-TW"
     },
@@ -46,7 +46,7 @@
       "title": "嗜酸性粒細胞陽離子蛋白和白血球介素4的順序遞送增強了它​​們對心肌梗塞的治療功效。",
       "summary": "嗜酸性粒細胞透過陽離子蛋白 (ECP) 和白細胞介素 4 (IL-4) 保護心臟免受心肌梗塞 (MI) 後損傷。在這裡，我們設計並優化了一種針對心肌梗塞的無細胞療法",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105795/",
       "lang": "zh-TW"
     },
@@ -54,7 +54,7 @@
       "title": "類器官計算的基準測試架構。",
       "summary": "類器官計算利用實驗室培養的神經類器官的功能神經網路來概括人腦資訊處理的關鍵方面，在類腦計算、腦機介面、神經科學和醫學方面具有廣闊的前景。然而，其廣泛的應用仍然...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43034668/",
       "lang": "zh-TW"
     },
@@ -62,31 +62,23 @@
       "title": "首次使用由細胞組裝的細胞外基質 (CAM) 製成的編織同種異體血管移植物作為綿羊的動靜脈分流器：一項試驗研究。",
       "summary": "可靠的血管通路對於接受血液透析的患者至關重要。目前的動靜脈分流器（AVS）由膨體聚四氟乙烯（ePTFE）製成，容易形成血栓、內膜增生和感染。為了克服這些限制，生物組織工程血管移植物（TEVG...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008593/",
       "lang": "zh-TW"
     },
     {
-      "title": "分層支架的空間橋接機制，協調間質幹細胞與幹細胞互動以促進骨骼再生",
-      "summary": "本研究探討分層支架如何透過精巧的空間結構，有效引導間質幹細胞（MSC）與其他幹細胞的協同作用，進而促進骨骼再生。這",
+      "title": "分層支架的空間橋樑如何協調間質幹細胞與幹細胞的交互作用以促進骨骼再生",
+      "summary": "多種細胞在三維微環境中的時空分佈及其與細胞外基質的交互作用，對於骨骼再生扮演關鍵角色。",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43003067/",
       "lang": "zh-TW"
     },
     {
-      "title": "3D 生物列印幹細胞衍生的小細胞外囊泡透過 CREB1/PGC-1α/FNDC5 軸持續遞送，促進創傷性腦損傷後的神經再生。",
-      "summary": "幹細胞衍生的小細胞外囊泡（sEV）用於治療創傷性腦損傷（TBI）的臨床轉化受到二維培養產量低和快速的限制",
+      "title": "SU",
+      "summary": "",
       "source": "PubMed",
-      "date": "2026-11-30",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42999541/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "SU9516 促進人類誘導多能幹細胞的生肌分化。",
-      "summary": "人類誘導多能幹細胞 (hiPSC) 已成為藥物篩選和疾病建模的一個有前景的平台，為動物模型提供了與人類相關的替代方案。然而，hiPSC 有效分化為骨骼肌管仍然是一個重大挑戰。在這項研究中，我們...",
-      "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43065762/",
       "lang": "zh-TW"
     },
@@ -94,7 +86,7 @@
       "title": "毛果芸香鹼擾亂基底外側杏仁核的自發性節律性抑制爆發，促進過度興奮的轉變。",
       "summary": "癲癇發作是由興奮性和抑制性活動之間的不平衡引起的，有利於過度興奮，這一觀點為癲癇發作起始的突觸相互作用提供了有效但簡化的描述。抑制性中間神經元的同步、有節奏的活動因影響...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42994720/",
       "lang": "zh-TW"
     },
@@ -102,7 +94,7 @@
       "title": "恢復與活化相關的簇蛋白流失可減輕與翻譯和蛋白抑制壓力減少相關的腫瘤定向 T 細胞功能障礙。",
       "summary": "使用嵌合抗原受體 (CAR) T 細胞或 T 細胞受體 (TCR) 轉基因 (tg) T 細胞的 T 細胞療法是治療實體惡性腫瘤的一種有前途的方法，但受到慢性抗原刺激引起的 T 細胞耗竭的限制。 Clusterin (CLU) 是一種與壓力有關的分子...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025794/",
       "lang": "zh-TW"
     },
@@ -110,7 +102,7 @@
       "title": "基因剪輯技術（CRISPR）-Cas 在轉化研究中的應用：從分子機製到人類疾病的治療應用（綜述）。",
       "summary": "成簇的規則間隔短回文重複序列 (基因剪輯技術（CRISPR）) 和 基因剪輯技術（CRISPR） 相關 (Cas) 系統是生物醫學研究中的變革性工具，能夠對遺傳物質進行精確且可編程的操作。 CRI 最初被認為是細菌和古細菌中的適應性免疫機制...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43102055/",
       "lang": "zh-TW"
     },
@@ -118,31 +110,31 @@
       "title": "首次在人體應用同種異體脂肪間質幹細胞片 (PAL-222) 治療慢性皮膚潰瘍：來自探索性 I/IIa 期研究的病例報告。",
       "summary": "儘管傷口處理取得了進步，但慢性傷口仍然是一個主要的臨床挑戰。間質幹細胞（MSC）因其旁分泌和免疫調節作用以及對組織修復的潛在貢獻而引起人們的關注。 PAL-222 是一種直徑 6 毫米的多層片材，由所有...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43068322/",
       "lang": "zh-TW"
     },
     {
       "title": "可解釋的機器學習模型，用於預測用於心臟組織工程的電紡聚ε-己內酯/明膠支架的形態特性。",
-      "summary": "電紡聚己內酯/明膠（PCL/G）支架廣泛應用於心臟組織工程；然而，從加工參數預測它們的形態特性仍然具有挑戰性。需要透明且可解释的预测模型来支持合理的支架设计和......",
+      "summary": "電紡聚己內酯/明膠（PCL/G）支架廣泛應用於心臟組織工程；然而，從加工參數預測它們的形態特性仍然具有挑戰性。需要透明且可解釋的預測模型來支持合理的支架設計和...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43033808/",
       "lang": "zh-TW"
     },
     {
-      "title": "癲癇的基因療法：從基礎到臨床應用",
-      "summary": "遺傳性癲癇因其許多單基因形式的分子機制相對明確，成為基因療法一個極具吸引力的研究模式。",
+      "title": "癲癇基因治療：來自",
+      "summary": "遺傳性癲癇的分子機制在許多單基因形式中都得到了相對明確的定義，它代表了從症狀性癲癇控製到機制驅動的糾正轉變的一個有吸引力的模型。然而，基因治療策略的作用機制不同，適應...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42992560/",
       "lang": "zh-TW"
     },
     {
-      "title": "結腸癌細胞暴露於聚苯乙烯奈米塑膠後CA1相關的上皮細胞",
-      "summary": "",
+      "title": "暴露於聚苯乙烯奈米塑膠後，大腸癌細胞中CA1相關的上皮細胞狀態重塑：整合多體學與體外分析",
+      "summary": "聚苯乙烯奈米塑膠（PS-NPs）攝入後會直接接觸胃腸道上皮，本研究旨在探討",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42977244/",
       "lang": "zh-TW"
     },
@@ -150,31 +142,31 @@
       "title": "長單股DNA的製備、純化及應用研究進展。",
       "summary": "長單股DNA（長ssDNA）在DNA摺紙、基因治療和合成生物學等尖端領域發揮重要作用。然而，長單股DNA的生產、製備和純化在技術上仍然具有挑戰性。這篇評論系統地總結了當前的策略...",
       "source": "PubMed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971416/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "富含海草萃取物的生物活性藻酸鹽-聚丙烯醯胺水凝膠，可在體內模型中快速閉合傷口。",
+      "summary": "Biopolymer-based hydrogels represent promising materials for wound management owing to their regenerative and anti-inflammatory properties.在這項研究中，採用自由基聚合方法和過硫酸銨製備了富含海草提取物的藻酸鹽/聚丙烯酰胺水凝膠。",
+      "source": "PubMed",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42971264/",
       "lang": "zh-TW"
     },
     {
       "title": "[PHASE1, PHASE2] CD19/70雙特異性CAR-T細胞療法",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦單位：深圳市基因免疫醫學研究院｜本研究的目的是評估CD19/70雙特異性CAR-T細胞治療CD19和/或CD70陽性B細胞惡性腫瘤患者的可行性、安全性和有效性。研究的另一個目標是更多地了解安全性和功能",
       "source": "ClinicalTrials.gov｜China",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT05436496",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "[第 2 期] 使用 Becotatug Vedotin (MRG003) 加 PD-1 阻斷的動態血漿 EBV DNA 導引風險適應治療局部晚期鼻咽癌",
-      "summary": "狀態：NOT_YET_RECRUITING｜主辦：中山大學｜本研究的目的是評估風險適應治療策略的有效性和安全性，該策略結合了becotatug vedotin（MRG003）聯合pucotenlimab誘導治療，然後根據誘導後血漿濃度進行治療分配",
-      "source": "ClinicalTrials.gov｜Global",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT07524413",
       "lang": "zh-TW"
     },
     {
       "title": "[PHASE1]GD2IL18CART合併貝伐珠單抗治療復發難治性GD2陽性實體瘤",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦：明斯特大學｜這項研究將測試嵌合抗原受體（CAR）T細胞合併貝伐珠單抗治療復發或難治性神經母細胞瘤、尤文氏肉瘤或骨肉瘤的兒童和年輕人。\n\nCAR-T細胞療法 細胞治療稱為 GD2IL18CART，",
       "source": "ClinicalTrials.gov｜Germany",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07897968",
       "lang": "zh-TW"
     },
@@ -182,15 +174,15 @@
       "title": "[PHASE1, PHASE2] CD19 定向 CAR-T細胞療法 細胞治療難治性系統性紅斑狼瘡",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦：聖保羅大學｜系統性紅斑狼瘡（SLE）是一種慢性自體免疫疾病，免疫系統錯誤地攻擊人體自身的組織和器官。這種疾病會影響皮膚、關節、腎臟、血球、大腦和其他器官，導致嚴重的症狀。",
       "source": "ClinicalTrials.gov｜Brazil",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07659704",
       "lang": "zh-TW"
     },
     {
-      "title": "自體造血幹細胞移植治療頑固型多發性硬化症",
-      "summary": "自體造血幹細胞移植（aHSCT）是治療頑固型多發性硬化症的唯一療法，目前由天津醫科大學總醫院主辦的臨床試驗尚未招募受試者。",
+      "title": "[NA] 自體造血幹細胞移植治療頑固型多發性硬化症",
+      "summary": "狀態：尚未招募受試者｜主辦單位：天津醫科大學總醫院｜自體造血幹細胞移植（aHSCT）是治療頑固型多發性硬化症的唯一療法。",
       "source": "ClinicalTrials.gov｜Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT06228781",
       "lang": "zh-TW"
     },
@@ -198,23 +190,15 @@
       "title": "[第 3 期] 抗 VEGF 與快速雷射或觀察治療增殖性鐮狀細胞性視網膜病變 (ALPS)",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦：伊利諾大學芝加哥分校｜本研究的目的是確定與局部散射雷射光凝固相比，抗 VEGF/抗 Ang2 治療是否能預防第 3 期增殖性鐮狀視網膜病變患者的玻璃體出血或視網膜剝離",
       "source": "ClinicalTrials.gov｜United States",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07922460",
       "lang": "zh-TW"
     },
     {
-      "title": "[第 2 期] Fianlimab 和 Cemiplimab 作為 TotalNeoadj (TNT) 治療黑色素瘤",
-      "summary": "狀態：NOT_YET_RECRUITING｜主辦：加州大學歐文分校｜這是一項 II 期、開放標籤臨床試驗，確定 Fianlimab 聯合 Cemiplimab 對黑色素瘤受試者的療效。這些受試者將接受手術切除癌症。",
-      "source": "ClinicalTrials.gov｜United States",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT07527325",
-      "lang": "zh-TW"
-    },
-    {
       "title": "[NA] 內視鏡超音波導引脈衝電場消融治療胰臟腫瘤",
-      "summary": "状态：ENROLLING_BY_INVITATION｜主办：俄亥俄州立大学综合癌症中心｜该临床试验测试内镜超声引导脉冲电场消融治疗胰腺肿瘤的安全性和可行性。胰臟癌是一種早期難以診斷的致命疾病。一個",
+      "summary": "狀態：ENROLLING_BY_INVITATION｜主辦：俄亥俄州立大學綜合癌症中心｜此臨床試驗測試內視鏡超音波導引脈衝電場消融治療胰臟腫瘤的安全性和可行性。胰臟癌是一種早期難以診斷的致命疾病。一個",
       "source": "ClinicalTrials.gov｜United States",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07619417",
       "lang": "zh-TW"
     },
@@ -222,31 +206,23 @@
       "title": "[第 2 期] 測試復發性非小細胞肺癌的重複放射治療",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦：NRG Oncology｜這項 II 期試驗比較了重複放射治療 (RT) 與單獨標準藥物治療在治療 II-III 期非小細胞肺癌 (NSCLC) 患者方面的情況，這些患者在原發部位或鄰近部位進行初次放射治療後復發",
       "source": "ClinicalTrials.gov｜Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07835789",
       "lang": "zh-TW"
     },
     {
-      "title": "[N/A] A Real-World Medical Chart Review of Spinal Muscular Atrophy Patients Treated With Onasemnogene Abeparvovec in Saudi Arabia",
-      "summary": "狀態：NOT_YET_RECRUITING｜主辦：諾華製藥｜本次回顧性醫學圖表審查的目的是描述單次臨床中接受 Onasemnogene abeparvovec (OA) 治療的 1 型脊髓性肌肉萎縮症 (SMA) 患者的臨床結果、臨床特徵和人口統計學",
-      "source": "ClinicalTrials.gov｜Global",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT07737756",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "第二期臨床試驗：Enfortumab Vedotin 用於治療無法手術或轉移性放射性碘難治型分化性甲狀腺癌、退行性甲狀腺癌、髓質甲狀腺癌或NUT癌",
-      "summary": "狀態：尚未開始招募｜主辦單位：西北大學｜這項",
+      "title": "[第 2 期] Enfortumab Vedotin 用於治療不可切除或轉移性放射性碘難治性分化型甲狀腺癌、未分化甲狀腺癌、甲狀腺髓樣癌或 NUT 癌",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦單位：西北大學｜此試驗測試 Enfortumab vedotin 治療放射性碘（難治性）治療無反應的分化型甲狀腺癌、未分化甲狀腺癌、甲狀腺髓樣癌或 NUT 癌的療效。",
       "source": "ClinicalTrials.gov｜United States",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07863765",
       "lang": "zh-TW"
     },
     {
-      "title": "[第 1 期、第 2 期] 測試在已復發、對治療無反應或病情惡化的神經母細胞瘤患者中添加伊貝多胺的治療",
-      "summary": "狀態：招募｜主辦單位：美國國家癌症研究所（NCI）｜這項 I/II 期試驗研究了伊伯多胺與化學免疫治療藥物聯合使用時的副作用和最佳劑量，並觀察其在治療經過一段時間改善後復發（復發）的神經母細胞瘤患者方面的效果如何。",
+      "title": "臨床一/二期試驗：評估Iberdomide用於復發、無反應或惡化之神經母細胞瘤患者的附加療法",
+      "summary": "狀態：正在招募中｜主辦：美國國家癌症研究所（NCI）｜這項一/二期臨床試驗旨在研究iberdomide與",
       "source": "ClinicalTrials.gov｜United States",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07437963",
       "lang": "zh-TW"
     },
@@ -254,7 +230,7 @@
       "title": "[第一階段] I 型和 II 型 GM1 神經節苷脂沉積症臨床試驗中使用表達人類 β-半乳糖苷酶的 AAV9 載體進行產前靜脈基因轉移",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦：Tippi Mackenzie｜這是一項針對產前診斷的 I 型或 II 型 GM1 進行子宮內 AAV9 移植的研究。",
       "source": "ClinicalTrials.gov｜Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07479953",
       "lang": "zh-TW"
     },
@@ -262,7 +238,7 @@
       "title": "[PHASE1, PHASE2] 雙靶向B&T細胞路徑評估試驗",
       "summary": "狀態：招募｜主辦：Diabetes Free, Inc.｜這是 DFI205 的首次人體研究，DFI205 是一種結合 CD20 和 CD40 的研究性雙特異性抗體，目標是針對患有活動性系統性自體免疫性風濕病 (SARD) 的成年人的 B 細胞和 T 細胞功能，儘管標準",
       "source": "ClinicalTrials.gov｜Germany",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07946367",
       "lang": "zh-TW"
     },
@@ -270,12 +246,44 @@
       "title": "[NA] 家族性淋巴組織細胞增多症的超快速基因診斷對骨髓移植時間和整體存活率的影響",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦：馬賽公立醫院援助｜家族性淋巴組織細胞增多症（FHL）是一群罕見的遺傳性疾病（法國每年約有 15 例病例）。這種疾病導致的 T 淋巴細胞細胞毒性缺陷導致噬血細胞性淋巴組織細胞增多症 (HLH)。提示符",
       "source": "ClinicalTrials.gov｜France",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07741747",
       "lang": "zh-TW"
     },
     {
-      "title": "[PHASE1, PHASE2] A Safety and Efficacy Study Evaluating CTX112 in Subjects With Refractory Neurologic Autoimmune Disease",
+      "title": "[第 2 期] 使用 Becotatug Vedotin (MRG003) 加 PD-1 阻斷的動態血漿 EBV DNA 導引風險適應治療局部晚期鼻咽癌",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：中山大學｜本研究的目的是評估風險適應治療策略的有效性和安全性，該策略結合了becotatug vedotin（MRG003）聯合pucotenlimab誘導治療，然後根據誘導後血漿濃度進行治療分配",
+      "source": "ClinicalTrials.gov｜Global",
+      "date": "2026-12",
+      "url": "https://clinicaltrials.gov/study/NCT07524413",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "[第 2 期] Fianlimab 和 Cemiplimab 作為 TotalNeoadj (TNT) 治療黑色素瘤",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：加州大學歐文分校｜這是一項 II 期、開放標籤臨床試驗，確定 Fianlimab 聯合 Cemiplimab 對黑色素瘤受試者的療效。這些受試者將接受手術切除癌症。",
+      "source": "ClinicalTrials.gov｜United States",
+      "date": "2026-12",
+      "url": "https://clinicaltrials.gov/study/NCT07527325",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "[不適用] 沙烏地阿拉伯接受 Onasemnogene Abeparvovec 治療的脊髓性肌肉萎縮症患者的真實世界醫學圖表回顧",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：諾華製藥｜本次回顧性醫學圖表審查的目的是描述單次臨床中接受 Onasemnogene abeparvovec (OA) 治療的 1 型脊髓性肌肉萎縮症 (SMA) 患者的臨床結果、臨床特徵和人口統計學",
+      "source": "ClinicalTrials.gov｜Global",
+      "date": "2026-11-30",
+      "url": "https://clinicaltrials.gov/study/NCT07737756",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Daraxonrasib 治療胰腺癌：患者需要了解的有關 美國食藥局（FDA） 批准和最新臨床試驗的信息",
+      "summary": "患者需要了解 美國食藥局（FDA） 批准和最新臨床試驗 Memorial Sloan Kettering Cancer Center",
+      "source": "Memorial Sloan Kettering Cancer Center",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVW44aHFtT0xweVk4WjItWElHNnA4RU1EbFBUUmZhTGEyakJFRGtpdVlLQmprQVFzeTNlZ2hURzFMV2ZNZjkzd25PRGk3MWdLdXhxaXRWRDdoM2VLTS1VWm1FQjRpSDRPQ2NuM2dkRklaQnY5N1RKQTZtNjF2Y0ZxVXE1T0E4bHZoamZuSmc3dWxhcWVDMlJQMUxoOWZMVXNrUFQ1QXBB?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "[第 1 階段、第 2 階段] 評估 CTX112 在難治性神經系統自體免疫疾病受試者的安全性和有效性研究",
       "summary": "狀態：NOT_YET_RECRUITING｜主辦單位：基因剪輯技術（CRISPR） Therapeutics｜這是一項單臂、開放標籤、多中心、劑量遞增的 1/2 期試驗，評估 CTX112 在患有神經性自體免疫疾病 (AID) 的成年參與者中的安全性和初步療效，包括進行性多發性硬化症、復發性疾病",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-11-01",
@@ -296,22 +304,6 @@
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-11-01",
       "url": "https://clinicaltrials.gov/study/NCT07948915",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "[第 1 階段、第 2 階段] EBV-Tscm 細胞毒性 T 細胞 (CTL)，用於治療 EBV 驅動的淋巴瘤/疾病",
-      "summary": "狀態：NOT_YET_RECRUITING｜主辦：瑞士巴塞爾大學醫院｜在這項多中心開放標籤、非隨機 I/II 期幹預研究中，將向 10 名患有治療難治性 EBV 淋巴瘤、疾病或 PTLD 的患者連續注射三劑來自供體的 EBV Tscm-CTL。 EBV Tscm-CTL 將獲得",
-      "source": "ClinicalTrials.gov｜Switzerland",
-      "date": "2026-11",
-      "url": "https://clinicaltrials.gov/study/NCT05688241",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "[第一階段、第二階段] STAT3 降解劑 MDSY-1240 用於治療血液惡性腫瘤和晚期實體腫瘤的研究",
-      "summary": "狀態：NOT_YET_RECRUITING｜主辦單位：Medsyn Biopharma, LLC｜這項臨床試驗正在對患有血液惡性腫瘤和晚期實體瘤的參與者評估一種名為 MDSY-2140 的藥物。这项研究的主要目标是：\n\n* 找到可以安全给予参与者的 MDSY-1240 推荐剂量",
-      "source": "ClinicalTrials.gov｜Global",
-      "date": "2026-11",
-      "url": "https://clinicaltrials.gov/study/NCT07899632",
       "lang": "zh-TW"
     }
   ]

@@ -1,17 +1,17 @@
 {
   "module": "funding",
-  "updated": "2026-11-30T23:52:55.705744+00:00",
+  "updated": "2026-12-01T11:21:06.799508+00:00",
   "items": [
     {
-      "title": "STAT+: 從品質評分下修到「全民健保」，聯邦醫療保險優勢計畫面臨監管巨浪",
-      "summary": "聯邦醫療保險優勢計畫產業正迎向一個未來，每年可能從預算中削減數百億美元。",
+      "title": "聯邦醫療保險優勢計畫（Medicare Advantage）面臨監管巨浪，從品質評分下修到「全民健保」",
+      "summary": "聯邦醫療保險優勢計畫產業正迎向一個未來，每年預算恐被削減數百億美元。",
       "source": "STAT News",
       "date": "2026-11-30",
       "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華口服藥",
+      "title": "諾華口",
       "summary": "",
       "source": "BioPharma Dive",
       "date": "2026-11-30",
@@ -20,7 +20,7 @@
     },
     {
       "title": "Vertex 因腎臟藥物延遲而下沉；拜耳達成 3.1B 美元 ADC 交易",
-      "summary": "Some analysts believe the 美國食藥局（FDA） might enforce blood monitoring requirements that could put Vertex&rsquo;s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends.",
+      "summary": "一些分析師認為 美國食藥局（FDA） 可能會強制執行血液監測要求，這可能會使 Vertex 的 IgA 腎病藥物處於商業劣勢。在其他地方，強生公司的收購也帶來了股利。",
       "source": "BioPharma Dive",
       "date": "2026-11-30",
       "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
@@ -56,6 +56,22 @@
       "source": "BioPharma Dive",
       "date": "2026-11-23",
       "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "這10家法國生技新創，有望形塑未來醫療新局",
+      "summary": "盤點10家法國生技新創，它們的創新技術與產品，有望引領未來醫療發展，值得關注。",
+      "source": "Labiotech.eu",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "法國仍然是歐洲領先的生物技術融資中心之一",
+      "summary": "iotech 融資中心 PharmTech.com",
+      "source": "PharmTech.com",
+      "date": "2026-11-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     }
   ]
