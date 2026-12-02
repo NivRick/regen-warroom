@@ -1,53 +1,69 @@
 {
   "module": "funding",
-  "updated": "2026-12-02T08:22:16.740371+00:00",
+  "updated": "2026-12-02T17:56:34.783168+00:00",
   "items": [
     {
-      "title": "強生備受期待的重磅新藥 Icotyde，在克隆氏症治療展現強大潛力",
-      "summary": "最新研究指出，強生預期年銷售額可達百億美元的口服新藥 Icotyde，在治療克隆氏症的效果上，可能不輸注射型生物製劑。",
+      "title": "備受矚目的癌症新藥開發公司 CatalYm 成功募資 1.53 億美元",
+      "summary": "生技公司 CatalYm 宣布完成約 1.53 億美元的新一輪募資，資金將用於推進其備受關注的實驗性癌症新藥臨床試驗。",
+      "source": "STAT News",
+      "date": "2026-12-02",
+      "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "歐尼爾的公司如何搭便車搶下 1,600 萬美元的醫療補助合約",
+      "summary": "各州政府在建立聯邦醫療補助（Medicaid）工作合約的新合規系統時，正紛紛繞過標準招標程序，改採現有合約的附加採購方式。",
+      "source": "STAT News",
+      "date": "2026-12-02",
+      "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "嬌生（J&J）寄予厚望的重磅新藥 Icotyde 在克隆氏症治療展現強大潛力",
+      "summary": "最新研究顯示，嬌生預期年營收可達百億美元以上的口服新藥 Icotyde，在治療克隆氏症的效果上，可能不輸注射型生物製劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
       "lang": "zh-TW"
     },
     {
-      "title": "靈北藥廠透過百億美元併購取得的抗癲癇新藥，傳出關鍵捷報",
-      "summary": "這款由 Longboard Pharmaceuticals 開發的藥物，在減少發展性障礙患者每月發作次數上，效果顯著優於安慰劑。",
+      "title": "靈北（Lundbeck）透過數十億美元交易取得的抗癲癇新藥傳出捷報",
+      "summary": "這款由 Longboard Pharmaceuticals 開發的藥物，在降低發展性障礙患者的每月發作次數上，表現明顯優於安慰劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
       "lang": "zh-TW"
     },
     {
-      "title": "鹽野義砸 15.5 億美元收購 F2G，押注曾遭美國 FDA 拒絕的抗真菌新藥",
-      "summary": "這筆交易讓鹽野義完全掌控了一款在 2023 年遭美國監管機構退件，但近期在後期臨床試驗中表現出色的藥物。",
+      "title": "鹽野義製藥（Shionogi）斥資 15.5 億美元收購 F2G，押注曾遭退件的抗真菌新藥",
+      "summary": "這筆交易讓鹽野義完全掌控了一款曾在 2023 年遭美國監管機構退回，但隨後在後期臨床試驗中表現亮眼的藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
       "lang": "zh-TW"
     },
     {
-      "title": "生醫產業裁員潮雖見緩解，但這股趨勢能持續嗎？",
-      "summary": "融資挑戰、利率走勢的不確定性，以及來自中國日益激烈的競爭，都可能在未來幾個月影響生醫產業的裁員動向。",
+      "title": "生醫製藥業裁潮趨緩，但這股趨勢能持續嗎？",
+      "summary": "資金挑戰、利率的不確定性，以及來自中國日益激烈的競爭，可能會影響未來幾個月該產業的裁員動向。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華口服藥治療難治型皮膚病，臨床數據好壞參半",
-      "summary": "這項結果引發市場質疑，諾華原先預期年銷售額可達 40 億美元的新藥 Rhapsido，能否順利獲准用於治療化膿性汗腺炎。",
+      "title": "諾華（Novartis）口服藥針對難治型皮膚病的療效喜憂參半",
+      "summary": "這些研究結果引發了外界對於諾華旗下寄望未來年營收達 40 億美元的新藥 Rhapsido，能否順利獲准治療化膿性汗腺炎的疑慮。",
       "source": "BioPharma Dive",
       "date": "2026-11-30",
       "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
       "lang": "zh-TW"
     },
     {
-      "title": "福泰製藥腎病新藥傳出延遲審查導致股價下跌；拜耳砸 3.1 億美元布局 ADC 交易",
-      "summary": "部分分析師認為，美國食藥署（FDA）可能會強制要求進行血液監測，這將使福泰的 IgA 腎病變新藥在商業競爭上處於劣勢。",
-      "source": "BioPharma Dive",
+      "title": "2026 年生技募資追蹤：Allink 完成 7,000 萬美元 B 輪募資；Ritzey 揭露 1.125 億美元資金",
+      "summary": "生技新創融資動態頻頻，Allink 順利募集 7,000 萬美元 B 輪資金，Ritzey 也對外公開 1.125 億美元的募資金額。",
+      "source": "Fierce Biotech",
       "date": "2026-11-30",
-      "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     }
   ]
