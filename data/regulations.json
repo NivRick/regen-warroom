@@ -1,113 +1,114 @@
 {
   "module": "regulation",
-  "updated": "2026-12-01T11:20:40.031352+00:00",
+  "updated": "2026-12-02T08:22:12.958323+00:00",
   "items": [
     {
-      "title": "2026年生醫器材申請案的核准狀況",
-      "summary": "2026年生醫器材申請案的核准結果出爐，值得業界關注。",
+      "title": "美國食品藥物管理局（FDA）大查房系列：真實世界證據如何降低生物製劑評估與研究中心（CBER）在法規決策中的不確定性",
+      "summary": "本場次將深入探討美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）的真實世界證據（RWE）計畫，並透過實際案例說明其應用。",
+      "source": "12/10/2026",
+      "date": "2026-12-01",
+      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "已撤回之生物製劑指導原則",
+      "summary": "本頁面列出美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）已正式撤回的指導原則文件清單。",
+      "source": "FDA Biologics",
+      "date": "2026-12-01",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物製劑最新動態",
+      "summary": "提供來自美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）的最新產業動態與相關消息。",
+      "source": "FDA Biologics",
+      "date": "2026-12-01",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "近期發布之生物製劑指導原則文件",
+      "summary": "本頁面整理並列出美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）及跨中心近期最新發布的指導原則文件。",
+      "source": "FDA Biologics",
+      "date": "2026-12-01",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "2026年生物醫學器材產品上市核准清單",
+      "summary": "統整與盤點2026年獲得美國食品藥物管理局（FDA）正式核准上市的各類生物醫學器材產品最新審查資訊。",
       "source": "FDA Biologics",
       "date": "2026-11-30",
       "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals",
       "lang": "zh-TW"
     },
     {
-      "title": "美國食品藥物管理局（FDA）大型研討會：真實世界證據（RWE）系列——生物製品評估與研究",
-      "summary": "",
-      "source": "12/10/2026",
-      "date": "2026-11-30",
-      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "2026年生物許可證申請補充值得注意的批准",
-      "summary": "值得關注的核准清單",
+      "title": "2026年生物製劑藥品許可證申請（BLA）補充案重要核准清單",
+      "summary": "詳細列出2026年獲得美國食品藥物管理局（FDA）核准的生物製劑藥品許可證申請（BLA）重要變更與補充審查案件。",
       "source": "FDA Biologics",
       "date": "2026-11-30",
       "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年生物許可證申請核准",
-      "summary": "",
+      "title": "2026年生物製劑藥品許可證申請（BLA）核准清單",
+      "summary": "完整追蹤與整理2026年度通過美國食品藥物管理局（FDA）審查，獲得生物製劑藥品許可證申請（BLA）核准的重點產品名單。",
       "source": "FDA Biologics",
       "date": "2026-11-30",
       "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-approvals",
       "lang": "zh-TW"
     },
     {
-      "title": "美國食藥局（FDA） CBER 網路研討會：結合人類基因組編輯的人類基因療法產品",
-      "summary": "美國食藥局（FDA） 生物製品評估和研究中心 (CBER) 治療產品辦公室 (OTP) 將於 2 月 29 日星期四下午 1:00 舉辦虛擬公共網路研討會。",
+      "title": "美國食品藥物管理局（FDA）CBER線上研討會：結合人類基因體編輯之人類基因療法產品",
+      "summary": "美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）治療產品辦公室（OTP）將於2月舉辦線上公開研討會，探討基因編輯療法。",
       "source": "02/29/2024",
       "date": "2026-11-25",
       "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
       "lang": "zh-TW"
     },
     {
-      "title": "美國食藥局（FDA） CBER 網路研討會：開發 CAR-T細胞療法 細胞產品的注意事項",
-      "summary": "美國食藥局（FDA） 生物製品評估和研究中心 (CBER) 治療產品辦公室 (OTP) 將於 3 月 7 日星期四下午 1:00 舉辦虛擬公共網路研討會。",
-      "source": "03/07/2024",
-      "date": "2026-11-25",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-considerations-development-car-t-cell-products-03072024",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "美國食藥局（FDA） 藥房學生體驗計劃",
-      "summary": "該課程提供了了解 美國食藥局（FDA） 解決涉及藥物、生物製劑和醫療器材的公共衛生問題的多學科流程的機會。參加 m 的藥學學生獲得 k",
-      "source": "FDA Biologics",
-      "date": "2026-11-25",
-      "url": "http://www.fda.gov/about-fda/scientific-internships-fellowships-trainees-and-non-us-citizens/fda-pharmacy-student-experiential-program",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "CGT 製造在亞洲取得成功需要標準化和靈活性",
-      "summary": "亞洲的 CGT 治療管道正在迅速擴張，但該地區分散的監管、製造和供應鏈格局帶來了一個獨特的挑戰：如何建立足夠標準化、可重複的流程。貼文 es S",
+      "title": "亞洲細胞與基因治療（CGT）製造要成功，標準化與彈性缺一不可",
+      "summary": "亞洲細胞與基因治療（CGT）產品線快速擴張，但因法規、製造與供應鏈高度碎片化，必須兼顧標準化作業與在地彈性才能突圍。",
       "source": "GEN News",
       "date": "2026-11-25",
       "url": "https://www.genengnews.com/topics/bioprocessing/cgt-manufacturing-success-in-asia-requires-standardization-and-flexibility/",
       "lang": "zh-TW"
     },
     {
-      "title": "參與臨床試驗時尋找您的支援團隊",
-      "summary": "美國食藥局（FDA） 生物製品評估和研究中心 (CBER) 治療產品辦公室 (OTP) 將於 10 月 30 日星期三中午 12:00 舉辦公共虛擬網路研討會。 – 下午 1:15等。",
-      "source": "10/30/2024",
-      "date": "2026-11-24",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/finding-your-support-team-while-participating-clinical-trial-10302024",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "再生醫療雙法上路近一年 公會嘆施行細則「荊棘密布」",
-      "summary": "",
-      "source": "民報",
-      "date": "2026-11-19",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93YVAwRjhwek40UkpwejVVbXM5WFVYbDljdGFJdUxCMjRocmlSTFQ0YnlsVmI0VDRFY0IxZXliQnFFY0VqUjRLczVYZHVEZHI4T05yNnpkRksyb3pBeXh6aENDWGY?oc=5"
-    },
-    {
-      "title": "AGC Biologics 歡迎多個細胞治療計畫落腳新橫濱工廠",
-      "summary": "新橫濱工廠的 rapy 項目 GlobeNewswire",
+      "title": "AGC生物製劑（AGC Biologics）橫濱新廠迎來多項細胞治療專案",
+      "summary": "AGC生物製劑（AGC Biologics）位於日本橫濱的全新廠房正式啟用，並已成功吸引多項細胞治療委託開發製造（CDMO）專案進駐。",
       "source": "GlobeNewswire",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC Biologics 在其橫濱新工廠迎來多個細胞治療項目",
-      "summary": "橫濱新廠的 rapy 專案 Market.us",
+      "title": "AGC生物製劑橫濱新廠全面啟動，迎戰細胞治療專案",
+      "summary": "AGC生物製劑（AGC Biologics）積極布局亞洲市場，其橫濱新設施正式投入營運，展現接單承接多項細胞治療專案的實力。",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "亞太地區（APAC）2026年預計首次核准的生醫產品完整清單",
-      "summary": "這份清單盤點了亞太地區到2026年預計首次獲得核准的生醫產品，值得業界關注。",
+      "title": "2026年亞太區首度核准藥物完整清單",
+      "summary": "本文盤點2026年亞太地區獲得藥政單位首度核准的重要新藥與生醫產品清單，掌握區域市場最新動態。",
       "source": "BioPharma APAC",
       "date": "2026-11-14",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "BioCardia的CardiAMP",
-      "summary": "",
+      "title": "百卡亞（BioCardia）公布2026會計年度第三季虧損190萬美元，持續推進日本醫藥品醫療機器綜合機構（PMDA）審查進度",
+      "summary": "百卡亞（BioCardia）公布2026會計年度第三季財報，淨損190萬美元，並積極推進日本醫藥品醫療機器綜合機構（PMDA）的藥證審查程序。",
+      "source": "scanx.trade",
+      "date": "2026-11-12",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFRqekpOQ1dDckkxTHJNai1UOVJVbE5zNmlhdGp4OEwxeXZlTTdkSWk3Q1FmVlA3OERmNUo3aEVMMnV6b3IxQjdBUEFqWUdxYmRIdDN4eGVPLUdiR1ZEdGhsYzFsUjNjRnNsdDktTHI1QW83WkRNWFFndmVuRmoxOXlvanJEVUpCSFJET1Q3a2FqdmtyMmtESHdxQUtDc05QNTJMSHRn?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "百卡亞（BioCardia）CardiAMP完成日本上市前諮商，為首款達成此里程碑的心臟細胞治療",
+      "summary": "百卡亞（BioCardia）的心臟細胞治療產品CardiAMP順利完成日本上市前諮商，創下該國心臟細胞療法首例，加速商業化進程。",
       "source": "Tech Times",
       "date": "2026-11-06",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNi1lNThjSGdMWFRVSUhEOGdjMlN5dUxpVlp0RmxHbmI0TE4tZ3RrU0lIR1QyQVdhTktzT2xfakxoWmZBcHRFNkpSbmt0Ymt3ck9RLVR0ZlBlVWNRYnB0RHhCbEFSOTBuenFTNFRWNTluUmZhU1Y2S25aWGRkWWs5TXFKRWJGNTJSRHI0dGxNRlNhSl9nUlBEcGRDVWNFYUpVRDZsTmtGTHNNcF9hYjVmejJZNWZrTDY2QlJuRnVqNVRrai1SYmt3Y2dqRnU0a3VXaVdYQWt1S3lISlM1MXFKdg?oc=5",
