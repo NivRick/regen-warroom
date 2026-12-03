@@ -1,69 +1,69 @@
 {
   "module": "funding",
-  "updated": "2026-12-02T17:56:34.783168+00:00",
+  "updated": "2026-12-03T13:01:28.532213+00:00",
   "items": [
     {
-      "title": "備受矚目的癌症新藥開發公司 CatalYm 成功募資 1.53 億美元",
-      "summary": "生技公司 CatalYm 宣布完成約 1.53 億美元的新一輪募資，資金將用於推進其備受關注的實驗性癌症新藥臨床試驗。",
+      "title": "STAT+專欄：ImmunityBio腦瘤存活數據的脆弱性",
+      "summary": "億萬富豪醫師陳頌雄旗下的ImmunityBio癌症療法數據引發質疑，專家深入檢視後發現其臨床數據背後隱藏著不確定性與風險。",
+      "source": "STAT News",
+      "date": "2026-12-03",
+      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "STAT+專欄：備受關注的癌症新藥公司 CatalYm 成功募資 1.53 億美元",
+      "summary": "生技公司 CatalYm 宣布完成 1.53 億美元的新一輪募資，資金將用於推動其備受矚目的實驗性癌症新藥臨床試驗。",
       "source": "STAT News",
       "date": "2026-12-02",
       "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "歐尼爾的公司如何搭便車搶下 1,600 萬美元的醫療補助合約",
-      "summary": "各州政府在建立聯邦醫療補助（Medicaid）工作合約的新合規系統時，正紛紛繞過標準招標程序，改採現有合約的附加採購方式。",
+      "title": "STAT+專欄：俠客歐尼爾的公司如何搭便車拿下 1,600 萬美元醫療補助合約",
+      "summary": "各州政府在建置醫療補助（Medicaid）合約系統時，常透過繞過標準招標程序來加速推動，引發業界關注。",
       "source": "STAT News",
       "date": "2026-12-02",
       "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "嬌生（J&J）寄予厚望的重磅新藥 Icotyde 在克隆氏症治療展現強大潛力",
-      "summary": "最新研究顯示，嬌生預期年營收可達百億美元以上的口服新藥 Icotyde，在治療克隆氏症的效果上，可能不輸注射型生物製劑。",
+      "title": "嬌生備受期待的重磅新藥 Icotyde 在克隆氏症治療展現強大潛力",
+      "summary": "最新研究顯示，嬌生預期年營業額可破百億美元口服新藥 Icotyde，在治療克隆氏症的效果上不輸注射型生物製劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
       "lang": "zh-TW"
     },
     {
-      "title": "靈北（Lundbeck）透過數十億美元交易取得的抗癲癇新藥傳出捷報",
-      "summary": "這款由 Longboard Pharmaceuticals 開發的藥物，在降低發展性障礙患者的每月發作次數上，表現明顯優於安慰劑。",
+      "title": "Lundbeck 透過百億美元收購案取得的抗癲癇新藥傳出捷報",
+      "summary": "由 Longboard Pharmaceuticals 開發的抗癲癇新藥，在臨床試驗中展現顯著降低患者每月發作次數的效果，擊敗安慰劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
       "lang": "zh-TW"
     },
     {
-      "title": "鹽野義製藥（Shionogi）斥資 15.5 億美元收購 F2G，押注曾遭退件的抗真菌新藥",
-      "summary": "這筆交易讓鹽野義完全掌控了一款曾在 2023 年遭美國監管機構退回，但隨後在後期臨床試驗中表現亮眼的藥物。",
+      "title": "鹽野義砸 15.5 億美元收購 F2G，押注曾遭美國FDA拒絕的抗真菌新藥",
+      "summary": "這筆交易讓鹽野義完全掌控一款曾在 2023 年遭美國監管機構拒絕，但在後期臨床試驗中表現亮眼的抗真菌藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
       "lang": "zh-TW"
     },
     {
-      "title": "生醫製藥業裁潮趨緩，但這股趨勢能持續嗎？",
-      "summary": "資金挑戰、利率的不確定性，以及來自中國日益激烈的競爭，可能會影響未來幾個月該產業的裁員動向。",
+      "title": "生醫產業裁員潮雖見趨緩，但好景會持續嗎？",
+      "summary": "資金募集挑戰、利率政策的不確定性，以及來自中國日益激烈的競爭，恐將在未來幾個月持續影響生醫產業的裁員動向。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華（Novartis）口服藥針對難治型皮膚病的療效喜憂參半",
-      "summary": "這些研究結果引發了外界對於諾華旗下寄望未來年營收達 40 億美元的新藥 Rhapsido，能否順利獲准治療化膿性汗腺炎的疑慮。",
+      "title": "諾華口服藥治療難治性皮膚病繳出褒貶不一的臨床結果",
+      "summary": "這項最新發現讓諾華備受期待的皮膚病新藥 Rhapsido 增添變數，該藥原被看好未來年銷售額可達 40 億美元。",
       "source": "BioPharma Dive",
       "date": "2026-11-30",
       "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "2026 年生技募資追蹤：Allink 完成 7,000 萬美元 B 輪募資；Ritzey 揭露 1.125 億美元資金",
-      "summary": "生技新創融資動態頻頻，Allink 順利募集 7,000 萬美元 B 輪資金，Ritzey 也對外公開 1.125 億美元的募資金額。",
-      "source": "Fierce Biotech",
-      "date": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     }
   ]
