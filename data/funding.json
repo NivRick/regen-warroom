@@ -1,69 +1,53 @@
 {
   "module": "funding",
-  "updated": "2026-12-03T13:01:28.532213+00:00",
+  "updated": "2026-12-03T21:55:46.843048+00:00",
   "items": [
     {
-      "title": "STAT+專欄：ImmunityBio腦瘤存活數據的脆弱性",
-      "summary": "億萬富豪醫師陳頌雄旗下的ImmunityBio癌症療法數據引發質疑，專家深入檢視後發現其臨床數據背後隱藏著不確定性與風險。",
+      "title": "STAT+：ImmunityBio腦瘤存活數據的脆弱性",
+      "summary": "億萬富豪醫師黃馨祥主導的ImmunityBio癌症治療法備受矚目，但深入檢視其臨床數據後，專家對其療效與數據真實性提出質疑。",
       "source": "STAT News",
       "date": "2026-12-03",
       "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：備受關注的癌症新藥公司 CatalYm 成功募資 1.53 億美元",
-      "summary": "生技公司 CatalYm 宣布完成 1.53 億美元的新一輪募資，資金將用於推動其備受矚目的實驗性癌症新藥臨床試驗。",
-      "source": "STAT News",
-      "date": "2026-12-02",
-      "url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "STAT+專欄：俠客歐尼爾的公司如何搭便車拿下 1,600 萬美元醫療補助合約",
-      "summary": "各州政府在建置醫療補助（Medicaid）合約系統時，常透過繞過標準招標程序來加速推動，引發業界關注。",
-      "source": "STAT News",
-      "date": "2026-12-02",
-      "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "嬌生備受期待的重磅新藥 Icotyde 在克隆氏症治療展現強大潛力",
-      "summary": "最新研究顯示，嬌生預期年營業額可破百億美元口服新藥 Icotyde，在治療克隆氏症的效果上不輸注射型生物製劑。",
+      "title": "嬌生備受期待的重磅新藥Icotyde，在克隆氏症治療展現強大潛力",
+      "summary": "最新研究指出，嬌生預期年營收突破10億美元的口服藥Icotyde，在治療克隆氏症上的效果不亞於注射型生物製劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
       "lang": "zh-TW"
     },
     {
-      "title": "Lundbeck 透過百億美元收購案取得的抗癲癇新藥傳出捷報",
-      "summary": "由 Longboard Pharmaceuticals 開發的抗癲癇新藥，在臨床試驗中展現顯著降低患者每月發作次數的效果，擊敗安慰劑。",
+      "title": "靈北藥廠斥巨資收購抗癲癇新藥，臨床試驗傳捷報",
+      "summary": "由Longboard Pharmaceuticals開發的新藥，在降低發展性障礙患者每月發作次數上，顯著優於安慰劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
       "lang": "zh-TW"
     },
     {
-      "title": "鹽野義砸 15.5 億美元收購 F2G，押注曾遭美國FDA拒絕的抗真菌新藥",
-      "summary": "這筆交易讓鹽野義完全掌控一款曾在 2023 年遭美國監管機構拒絕，但在後期臨床試驗中表現亮眼的抗真菌藥物。",
+      "title": "鹽野義藥品砸15.5億美元收購F2G，押注曾遭退件的抗真菌新藥",
+      "summary": "這筆交易讓鹽野義完全掌控該款曾遭美國監管機構拒絕、但後期臨床試驗表現亮眼的藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
       "lang": "zh-TW"
     },
     {
-      "title": "生醫產業裁員潮雖見趨緩，但好景會持續嗎？",
-      "summary": "資金募集挑戰、利率政策的不確定性，以及來自中國日益激烈的競爭，恐將在未來幾個月持續影響生醫產業的裁員動向。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-01",
-      "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
+      "title": "這10家法國生技新創公司，將形塑未來的醫療面貌",
+      "summary": "盤點10家具備突破性創新潛力的法國生技新創，這些企業有望在未來醫療技術與新藥開發領域扮演關鍵角色。",
+      "source": "Labiotech.eu",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華口服藥治療難治性皮膚病繳出褒貶不一的臨床結果",
-      "summary": "這項最新發現讓諾華備受期待的皮膚病新藥 Rhapsido 增添變數，該藥原被看好未來年銷售額可達 40 億美元。",
-      "source": "BioPharma Dive",
-      "date": "2026-11-30",
-      "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+      "title": "法國持續穩居歐洲生醫創投重鎮",
+      "summary": "法國憑藉完善的研發能量與資本市場支持，持續鞏固其作為歐洲生技產業主要融資與發展樞紐的領先地位。",
+      "source": "PharmTech.com",
+      "date": "2026-11-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     }
   ]

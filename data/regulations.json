@@ -1,69 +1,101 @@
 {
   "module": "regulation",
-  "updated": "2026-12-03T13:01:23.887464+00:00",
+  "updated": "2026-12-03T21:55:36.811661+00:00",
   "items": [
     {
-      "title": "生物製劑領域的最新動態",
-      "summary": "帶您掌握美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）的最新產業動態與政策發展。",
+      "title": "生物相似藥產品資訊",
+      "summary": "本頁面提供已核准的生物相似藥及可互換產品一覽表，生物相似藥的上市有助於提升患者的醫療可近性。",
+      "source": "FDA Biologics",
+      "date": "2026-12-03",
+      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物製劑最新動態",
+      "summary": "掌握美國食品藥物管理局生物製劑評估與研究中心（CBER）發布的最新產業動態與法規消息。",
       "source": "FDA Biologics",
       "date": "2026-12-03",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "CBER採取行動，強化新興科技的法規監督與品質控制",
-      "summary": "美國FDA生物製劑評估暨研究中心（CBER）推出前瞻性計畫，全面強化對前瞻生醫科技的法規審查與品質管控。",
+      "title": "生物製劑標準作業程序與政策（SOPPs）",
+      "summary": "這些標準作業程序與政策（SOPPs）供美國食品藥物管理局（FDA）CBER審查人員執行業務時遵循。",
+      "source": "FDA Biologics",
+      "date": "2026-12-03",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "CBER採取行動，強化新興科技的法規監督與品質管制",
+      "summary": "美國食品藥物管理局（FDA）CBER啟動前瞻性計畫，全面強化前瞻性醫療技術的法規審查與品質管控。",
       "source": "FDA Biologics",
       "date": "2026-12-02",
       "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies",
       "lang": "zh-TW"
     },
     {
-      "title": "關於治療裘馨氏肌肉失養症新藥 Deramiocel 生物製劑藥品許可證申請（BLA）之聲明",
-      "summary": "美國FDA審查後認定現有臨床證據，尚未達到該新藥核准上市所需的法規標準。",
+      "title": "針對杜氏肌肉失養症新藥 Deramiocel 生物製劑藥品許可證申請（BLA）之聲明",
+      "summary": "美國食品藥物管理局（FDA）判定現有臨床數據與證據，尚未達到藥品核准所需的審查標準。",
       "source": "FDA Biologics",
       "date": "2026-12-02",
       "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy",
       "lang": "zh-TW"
     },
     {
-      "title": "治療產品辦公室（OTP）線上座談會：基因療法製造之化學製造管制（CMC）與設施準備度",
-      "summary": "美國FDA生物製劑評估暨研究中心（CBER）治療產品辦公室（OTP）將於10月22日舉辦最新線上座談會，探討CMC法規重點。",
+      "title": "OTP線上座談會：基因療法製程管制（CMC）與廠房就緒準備",
+      "summary": "FDA的OTP將舉辦線上座談會，深入探討基因療法在申請藥證及上市後變更時的CMC與廠房整備關鍵。",
       "source": "10/22/2025",
       "date": "2026-12-02",
       "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes",
       "lang": "zh-TW"
     },
     {
-      "title": "推進兒童細胞與基因療法臨床試驗：探討科學、倫理、法規與實務考量",
-      "summary": "本次工作坊將深入探討兒童族群細胞與基因療法（CGT）臨床試驗所面臨的科學、倫理及法規等關鍵挑戰。",
+      "title": "推進兒童細胞與基因療法臨床試驗：科學、倫理、法規與實務考量",
+      "summary": "本次研討會將探討兒童族群細胞與基因療法（CGT）臨床試驗所面臨的科學、倫理及法規挑戰與因應實務。",
       "source": "04/09/2026",
       "date": "2026-12-02",
       "url": "http://www.fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/advancing-pediatric-cell-and-gene-therapy-clinical-trials-scientific-ethical-regulatory-and",
       "lang": "zh-TW"
     },
     {
-      "title": "治療產品辦公室（OTP）線上座談會：細胞與基因療法產品生物製劑藥品許可證申請（BLA）準備最佳實務",
-      "summary": "美國FDA生物製劑評估暨研究中心（CBER）治療產品辦公室（OTP）將於6月4日舉辦線上座談會，分享BLA送件實戰經驗。",
+      "title": "OTP線上座談會：細胞與基因療法產品藥證申請（BLA）準備最佳實務",
+      "summary": "FDA旗下的OTP將舉辦線上座談會，分享細胞與基因療法產品準備進行生物製劑藥品許可證申請（BLA）的最佳實務經驗。",
       "source": "06/04/2026",
       "date": "2026-12-02",
       "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026",
       "lang": "zh-TW"
     },
     {
-      "title": "FDA科學公開工作坊：應用次世代定序（NGS）檢測生物製劑外來病原－2026年9月23日",
-      "summary": "專家與利害關係人將齊聚一堂，探討次世代定序（NGS）技術在病原檢測上的成熟度與面臨的挑戰。",
-      "source": "09/23/2026",
-      "date": "2026-12-02",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/fda-scientific-public-workshop-next-generation-sequencing-adventitious-agent-detection-biologics",
+      "title": "AGC Biologics橫濱新廠迎來多項細胞治療委託專案",
+      "summary": "合約委託開發製造（CDMO）大廠AGC Biologics宣布，其位於日本橫濱的全新廠房已正式接獲並啟動多項細胞治療相關的開發與製造專案。",
+      "source": "GlobeNewswire",
+      "date": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "FDA大師講座系列－真實世界證據系列：生物製劑評估暨研究中心如何利用真實世界證據降低法規決策的不確定性",
-      "summary": "本場講座將深入解析美國FDA生物製劑評估暨研究中心（CBER）的真實世界證據（RWE）計畫，並分享實際審查案例。",
-      "source": "12/10/2026",
-      "date": "2026-12-01",
-      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+      "title": "2026年亞太區首度核准藥物完整清單",
+      "summary": "本文盤點2026年亞太地區獲得藥證核准的創新醫療產品完整名單，助您快速掌握區域生醫市場的最新法規進展與藥物獲批趨勢。",
+      "source": "BioPharma APAC",
+      "date": "2026-11-14",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "BioCardia公布2026會計年度第三季虧損190萬美元，並持續推進日本藥品醫療機器總合機構（PMDA）審查程序",
+      "summary": "細胞治療公司BioCardia公布最新財報，第三季淨損1,900萬美元，並積極推進旗下心臟細胞治療產品在日本醫藥品醫療機器總合機構（PMDA）的臨床與上市審查進度。",
+      "source": "scanx.trade",
+      "date": "2026-11-12",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFRqekpOQ1dDckkxTHJNai1UOVJVbE5zNmlhdGp4OEwxeXZlTTdkSWk3Q1FmVlA3OERmNUo3aEVMMnV6b3IxQjdBUEFqWUdxYmRIdDN4eGVPLUdiR1ZEdGhsYzFsUjNjRnNsdDktTHI1QW83WkRNWFFndmVuRmoxOXlvanJEVUpCSFJET1Q3a2FqdmtyMmtESHdxQUtDc05QNTJMSHRn?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "BioCardia的CardiAMP完成日本上市前諮商，成為首個達成此里程碑的心臟細胞治療產品",
+      "summary": "再生醫療公司BioCardia宣布，其旗艦心臟細胞治療產品CardiAMP已順利完成日本上市前諮商，創下當地首例心臟細胞療法的紀錄，為進軍日本市場奠定重要基礎。",
+      "source": "Tech Times",
+      "date": "2026-11-06",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNi1lNThjSGdMWFRVSUhEOGdjMlN5dUxpVlp0RmxHbmI0TE4tZ3RrU0lIR1QyQVdhTktzT2xfakxoWmZBcHRFNkpSbmt0Ymt3ck9RLVR0ZlBlVWNRYnB0RHhCbEFSOTBuenFTNFRWNTluUmZhU1Y2S25aWGRkWWs5TXFKRWJGNTJSRHI0dGxNRlNhSl9nUlBEcGRDVWNFYUpVRDZsTmtGTHNNcF9hYjVmejJZNWZrTDY2QlJuRnVqNVRrai1SYmt3Y2dqRnU0a3VXaVdYQWt1S3lISlM1MXFKdg?oc=5",
       "lang": "zh-TW"
     }
   ]

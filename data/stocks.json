@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:02:04.850745+00:00",
+  "updated": "2026-12-03T21:56:08.520033+00:00",
   "stocks": [
     {
       "code": "1784",
@@ -55,20 +55,20 @@
       "code": "6794",
       "name": "向榮生技",
       "tier": "上游",
-      "close": "71.00",
-      "change": "-0.50",
-      "change_pct": -0.7,
-      "date": "115/12/02",
+      "close": "71.90",
+      "change": "+0.90",
+      "change_pct": 1.27,
+      "date": "115/12/03",
       "market": "TWSE"
     },
     {
       "code": "6838",
       "name": "台新藥",
       "tier": "上游",
-      "close": "18.35",
-      "change": "-0.80",
-      "change_pct": -4.18,
-      "date": "115/12/02",
+      "close": "18.40",
+      "change": "+0.05",
+      "change_pct": 0.27,
+      "date": "115/12/03",
       "market": "TWSE"
     },
     {
@@ -165,10 +165,10 @@
       "code": "6949",
       "name": "沛爾生醫",
       "tier": "中游",
-      "close": "39.55",
-      "change": "+0.40",
-      "change_pct": 1.02,
-      "date": "115/12/02",
+      "close": "42.40",
+      "change": "+2.85",
+      "change_pct": 7.21,
+      "date": "115/12/03",
       "market": "TWSE"
     },
     {
@@ -195,10 +195,10 @@
       "code": "6550",
       "name": "北極星藥",
       "tier": "下游",
-      "close": "13.35",
-      "change": "+1.20",
-      "change_pct": 9.88,
-      "date": "115/12/02",
+      "close": "12.95",
+      "change": "-0.40",
+      "change_pct": -3.0,
+      "date": "115/12/03",
       "market": "TWSE"
     },
     {
