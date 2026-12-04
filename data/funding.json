@@ -1,53 +1,45 @@
 {
   "module": "funding",
-  "updated": "2026-12-03T21:55:46.843048+00:00",
+  "updated": "2026-12-04T11:22:55.019366+00:00",
   "items": [
     {
-      "title": "STAT+：ImmunityBio腦瘤存活數據的脆弱性",
-      "summary": "億萬富豪醫師黃馨祥主導的ImmunityBio癌症治療法備受矚目，但深入檢視其臨床數據後，專家對其療效與數據真實性提出質疑。",
+      "title": "意見：國會可以讓醫生更容易與部落患者合作，然後削減資金",
+      "summary": "「信任和條約義務尚未得到履行，國會應該縮小差距，」醫生阿德里安·貝蓋 (Adriann Begay) 和斯里拉姆·沙馬桑德 (Sriram Shamasunder) 寫道。",
+      "source": "STAT News",
+      "date": "2026-12-04",
+      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "STAT+：ImmunityBio 腦腫瘤存活數據的脆弱性",
+      "summary": "ImmunityBio 的大股東、億萬富翁醫生 Patrick Soon-Shiong 對公司的癌症治療有一套理論。仔細觀察就會產生疑問。",
       "source": "STAT News",
       "date": "2026-12-03",
       "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "嬌生備受期待的重磅新藥Icotyde，在克隆氏症治療展現強大潛力",
-      "summary": "最新研究指出，嬌生預期年營收突破10億美元的口服藥Icotyde，在治療克隆氏症上的效果不亞於注射型生物製劑。",
+      "title": "強生有望成為重磅炸彈的 Icotyde 在治療克羅恩病方面顯示出「令人信服」的潛力",
+      "summary": "新的研究結果表明，Icotyde（強生公司預計每年可帶來超過 100 億美元的資金）對於治療難以治療的自體免疫疾病可能與注射生物製劑一樣有效。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
       "lang": "zh-TW"
     },
     {
-      "title": "靈北藥廠斥巨資收購抗癲癇新藥，臨床試驗傳捷報",
-      "summary": "由Longboard Pharmaceuticals開發的新藥，在降低發展性障礙患者每月發作次數上，顯著優於安慰劑。",
+      "title": "靈北 (Lundbeck) 在價值數十億美元的交易中獲得緝獲藥物方面取得重大勝利",
+      "summary": "該藥物由 Longboard Pharmaceuticals 開發，事實證明，在減少發育性腦病和癲癇性腦病患者每月癲癇發作方面，該藥物明顯優於安慰劑。",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
       "lang": "zh-TW"
     },
     {
-      "title": "鹽野義藥品砸15.5億美元收購F2G，押注曾遭退件的抗真菌新藥",
-      "summary": "這筆交易讓鹽野義完全掌控該款曾遭美國監管機構拒絕、但後期臨床試驗表現亮眼的藥物。",
+      "title": "Shionogi 將斥資 1.55B 美元收購 F2G，押注曾經被拒絕的抗真菌藥物",
+      "summary": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing.",
       "source": "BioPharma Dive",
       "date": "2026-12-01",
       "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "這10家法國生技新創公司，將形塑未來的醫療面貌",
-      "summary": "盤點10家具備突破性創新潛力的法國生技新創，這些企業有望在未來醫療技術與新藥開發領域扮演關鍵角色。",
-      "source": "Labiotech.eu",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "法國持續穩居歐洲生醫創投重鎮",
-      "summary": "法國憑藉完善的研發能量與資本市場支持，持續鞏固其作為歐洲生技產業主要融資與發展樞紐的領先地位。",
-      "source": "PharmTech.com",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     }
   ]
