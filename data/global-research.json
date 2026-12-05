@@ -1,242 +1,242 @@
 {
   "module": "research",
-  "updated": "2026-12-05T03:57:01.572185+00:00",
+  "updated": "2026-12-05T19:01:07.610959+00:00",
   "items": [
     {
-      "title": "生醫水膠與動物牙齦組織之評估：對工程化三維牙齦模型的啟示",
-      "summary": "建構三維牙齦模型的首要步驟，是挑選能高度模擬人類天然牙齦細胞外基質的合適基質。",
+      "title": "生醫水膠與動物牙齦組織之評估：對工程化三維牙齦模型的啟發",
+      "summary": "建立三維牙齦模型的首要步驟，是挑選能高度模擬人類天然牙齦細胞外基質的適當基質材料。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105124/",
       "lang": "zh-TW"
     },
     {
-      "title": "工程化人類生物學",
-      "summary": "動物模型長期支撐著臨床前生醫研究，但倫理爭議、高昂成本與物種差異，導致轉譯成效常有落差。",
+      "title": "人工建構人類生理學",
+      "summary": "動物模型長期支撐著臨床前生醫研究，但倫理爭議、高昂成本與物種差異，常導致實驗結果難以對應人類反應。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
       "lang": "zh-TW"
     },
     {
-      "title": "用於腦出血的人类血腦障壁模型：從傳統體外系統到先進微生理平台",
-      "summary": "腦出血（ICH）是致死率最高的出血性中風，長期以來造成全球患者嚴重的死亡與神經失能。",
+      "title": "用於腦出血的人類血腦屏障模型：從傳統體外系統到先進微生理平台",
+      "summary": "腦出血（ICH）是致死率最高的出血性中風，長久以來是全球造成死亡與神經功能障礙的主因。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104993/",
       "lang": "zh-TW"
     },
     {
-      "title": "現代細胞檢測技術：從傳統方法到人工智慧驅動的高內涵分析",
-      "summary": "體外細胞檢測是生醫研究的根本工具，能支援細胞生理、疾病機轉與藥物發現等研究。",
+      "title": "現代生醫研究的細胞檢測分析：從傳統方法到人工智慧驅動的高內涵分析",
+      "summary": "體外細胞檢測是生醫研究的基礎工具，廣泛支援細胞生理學、疾病機制與藥物開發的探索。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43061281/",
       "lang": "zh-TW"
     },
     {
-      "title": "網格引導之公分級自組裝細胞衍生人類真皮",
-      "summary": "全層皮膚缺損仍是重大臨床挑戰，自體植皮雖有效，但受限於供皮來源不足與取皮處傷害。",
+      "title": "網格引導之公分級細胞衍生人類真皮自組裝",
+      "summary": "全層皮膚缺損仍是重大臨床挑戰。自體皮膚移植雖有效，但受限於供皮來源不足與取皮處傷害。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105801/",
       "lang": "zh-TW"
     },
     {
-      "title": "依序遞送嗜酸性球陽離子蛋白與介白素-4以增強心肌梗塞治療效果",
-      "summary": "嗜酸性球透過陽離子蛋白（ECP）與介白素-4（IL-4）保護心臟免受心肌梗塞（MI）後傷害。",
+      "title": "依序遞送嗜酸性球陽離子蛋白與介白素-4以提升其心肌梗塞治療效果",
+      "summary": "嗜酸性球透過陽離子蛋白（ECP）與介白素-4（IL-4）保護心臟免受心肌梗塞後損傷，本研究對此進行了工程化優化。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105795/",
       "lang": "zh-TW"
     },
     {
-      "title": "類器官運算之基準測試框架",
-      "summary": "類器官運算利用實驗室培養的神經類器官之功能性神經網路，來重現人腦資訊處理的關鍵面向。",
+      "title": "類器官運算之基準評估框架",
+      "summary": "類器官運算利用實驗室培養的神經類器官之功能性神經網絡，來模擬人類大腦資訊處理的核心機制。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43034668/",
       "lang": "zh-TW"
     },
     {
-      "title": "首次在綿羊身上使用由細胞組裝之細胞外基質（CAM）製成的編織同種異體血管移植物作為動靜脈分流管：先驅研究",
-      "summary": "可靠的血管通道對接受血液透析的患者至關重要，目前的動靜脈分流管多採用合成材質。",
+      "title": "首次在綿羊身上使用細胞組裝細胞外基質（CAM）製成的編織同種異體血管移植物作為動靜脈分流管：先導性研究",
+      "summary": "可靠的血管通路對血液透析患者至關重要，目前的動靜脈分流管多採用膨化聚四氟乙烯材質。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008593/",
       "lang": "zh-TW"
     },
     {
-      "title": "階層式支架的空間橋接：協同間質幹細胞與雪旺細胞互動以促進骨再生",
-      "summary": "本研究探討利用三維微環境中的細胞時空分佈與細胞外基質互動，透過階層式支架協同間質幹細胞與雪旺細胞，為骨組織再生帶來全新突破。",
+      "title": "階層式支架的空間橋樑協調間質幹細胞與雪旺細胞互動以促進骨再生。",
+      "summary": "本研究探討三維微環境中多種細胞與細胞外基質的時空分佈與互動機制，為骨組織工程提供創新治療策略與臨床應用潛力。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43003067/",
       "lang": "zh-TW"
     },
     {
-      "title": "源自誘導多能幹細胞的軟骨前驅細胞：作為軟骨工程極具潛力的細胞來源及其與間質幹細胞之比較",
-      "summary": "針對關節軟骨再生能力有限的臨床挑戰，本研究比較誘導多能幹細胞與間質幹細胞在藻酸鹽水膠中的表現，證實其為軟骨工程的新興細胞來源。",
+      "title": "源自誘導多能幹細胞的軟骨前驅細胞作為軟骨工程具潛力的細胞來源：與未修飾及胜肽功能化藻膠水膠中間質幹細胞之比較。",
+      "summary": "針對關節軟骨再生能力有限的臨床難題，本研究比較誘導多能幹細胞與間質幹細胞在軟骨工程中的表現，為組織工程尋找更佳細胞來源。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43066995/",
       "lang": "zh-TW"
     },
     {
-      "title": "具控制降解特性之電噴膠體化果膠/海藻酸鈉微載體：應用於實驗室規模三維懸浮培養",
-      "summary": "微載體懸浮培養是可擴充性細胞製造的核心技術，本研究開發具控制降解特性的微載體，有效克服傳統細胞量產系統的瓶頸。",
+      "title": "具控制降解特性之電噴明膠功能化果膠/海藻酸鈉微載體應用於桌上型三維懸浮培養。",
+      "summary": "以微載體為基礎的懸浮培養是可擴展細胞製造的核心技術，本研究開發新型微載體以克服傳統系統限制，提升細胞量產效率。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43056836/",
       "lang": "zh-TW"
     },
     {
-      "title": "梅納反應交聯半互穿澱粉/明膠薄膜：評估其應用於組織工程之物理化學、機械與生物學特性",
-      "summary": "天然多醣-蛋白質水膠是組織工程中具生物相容性的合成生醫材料替代方案，本研究透過最佳化交聯技術提升其材料與生物特性。",
+      "title": "梅納反應交聯半互穿澱粉/明膠薄膜對其組織工程應用之物理化學、機械與生物學特性的影響。",
+      "summary": "天然多醣-蛋白質水膠是組織工程中合成生醫材料的良好替代方案，本研究優化其交聯特性，以提升生物相容性與機械強度。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43038951/",
       "lang": "zh-TW"
     },
     {
-      "title": "氟化油的重複再利用：應用於液-液界面培養與上皮組織工程",
-      "summary": "液-液界面培養為依附性細胞生長提供替代平台，本研究探討重複利用氟化油於上皮組織工程的可行性，提升製程效率與永續性。",
+      "title": "重複使用氟化油進行液-液介面培養與上皮組織工程。",
+      "summary": "液-液介面（LLI）培養為依附型細胞的生長與組織提供替代平台，本研究探討重複使用氟化油的可行性，以降低生醫製程成本。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008468/",
       "lang": "zh-TW"
     },
     {
-      "title": "心肌再生中既有心肌細胞的增生：訊號傳遞路徑與臨床前治療策略（綜論）",
-      "summary": "心肌梗塞後功能性心肌細胞大量流失易導致心臟衰竭，本研究綜論既有心肌細胞增生的訊號傳遞路徑，並探討相關的臨床前心臟再生治療策略。",
+      "title": "心肌再生中既有心肌細胞的增生：訊號傳遞路徑與臨床前治療策略（綜述）。",
+      "summary": "心肌梗塞後功能性心肌細胞大量流失會導致心臟衰竭，本研究回顧既有心肌細胞增生的訊號路徑與臨床前治療策略，為心臟再生醫學帶來新契機。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43136027/",
       "lang": "zh-TW"
     },
     {
-      "title": "SU9516促進人類誘導多能幹細胞的肌源性分化",
-      "summary": "人類誘導多能幹細胞（hiPSCs）是藥物篩檢與疾病建模的重要平台，本研究發現小分子SU9516能有效促進其分化為肌肉細胞。",
+      "title": "SU9516促進人類誘導多能幹細胞的肌源性分化。",
+      "summary": "人類誘導多能幹細胞（hiPSCs）是藥物篩檢與疾病建模的重要平台，本研究發現SU9516能有效促進其分化，助推再生醫學發展。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43065762/",
       "lang": "zh-TW"
     },
     {
-      "title": "毛果芸香鹼干擾基底外側杏仁核的自發性節律性抑制突發放電，進而促進過度興奮狀態",
-      "summary": "癲癇發作源自興奮與抑制活性失衡，本研究探討藥物如何干擾腦區神經元的抑制性放電，進一步引發神經系統的過度興奮機制。",
+      "title": "毛果芸香鹼破壞基底外側杏仁核的自發性節律性抑制陣發，促進向高興奮性轉變。",
+      "summary": "癲癇發作源於興奮與抑制活動失衡，本研究探討毛果芸香鹼對大腦神經網路的影響，有助於深入理解癲癇病理機制與開發新藥。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42994720/",
       "lang": "zh-TW"
     },
     {
-      "title": "恢復與活化相關的分泌型醣蛋白叢生蛋白（clusterin）缺失，可減輕由腫瘤導向的T細胞功能失調，並改善轉譯減少與蛋白質恆定壓力。",
-      "summary": "利用嵌合抗原受體T細胞療法（CAR-T）或TCR基改T細胞來對抗癌症，目前被視為極具潛力的創新治療策略。",
+      "title": "恢復與活化相關的叢生蛋白流失，可減緩由轉譯降低及蛋白質恆定壓力所導致的腫瘤導向T細胞功能失常",
+      "summary": "利用嵌合抗原受體T細胞療法（CAR-T）或T細胞受體（TCR）基改T細胞，是癌症治療極具潛力的新方向。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025794/",
       "lang": "zh-TW"
     },
     {
-      "title": "整合生物材料、分泌體與細胞外囊泡平台用於牙周再生：轉譯生技綜述。",
-      "summary": "牙周炎會破壞牙齒支持組織，有效再生需要高度協調的生物反應。",
+      "title": "結合生物材料、分泌體與細胞外微粒平台的牙周再生：轉譯生技綜述",
+      "summary": "牙周病會破壞牙齒支撐組織，其成功再生需要協調一致的生物機制與創新的生醫材料平台來修復。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134661/",
       "lang": "zh-TW"
     },
     {
-      "title": "CRISPR-Cas在轉譯研究中的應用：從分子機制到人類疾病治療（綜述）。",
-      "summary": "常間回文重複簇（CRISPR）與Cas系統是生醫研究中的革命性工具，廣泛應用於人類疾病治療。",
+      "title": "CRISPR-Cas於轉譯研究：從分子機制到人類疾病治療應用",
+      "summary": "基因編輯工具CRISPR-Cas系統是生醫研究領域的革命性技術，正加速推動各類人類疾病的創新治療。",
       "source": "PubMed",
       "date": "2026-12-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43102055/",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一/二期臨床試驗] 評估胎盤間質幹細胞來源之細胞外囊泡（XoGlo Pro）治療新冠肺炎（COVID-19）症狀之安全性與療效",
-      "summary": "本試驗由Kimera Labs主辦，旨在評估新藥臨床試驗（IND）中細胞外囊泡治療新冠症狀的安全性與臨床療效。",
+      "title": "[第一/二期臨床試驗] 評估胎盤間質幹細胞源性細胞外微粒XoGlo Pro治療新冠肺炎症狀之安全性與療效",
+      "summary": "狀態：尚未招募｜主辦：Kimera Labs Inc.｜進行新藥臨床試驗，以安全性為主要評估指標，臨床療效為次要指標。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07664696",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一/二期臨床試驗] 前列腺特異性膜抗原（PSMA）特異性嵌合抗原受體T細胞療法（CAR-T）",
-      "summary": "本臨床試驗由深圳吉諾免疫醫學研究所主辦，旨在評估標靶PSMA之CAR-T細胞療法的可行性、安全性與療效。",
+      "title": "[第一/二期臨床試驗] 前列腺特異性膜抗原嵌合抗原受體T細胞療法",
+      "summary": "狀態：尚未招募｜主辦：深圳吉諾免疫醫療研究所｜本臨床試驗旨在評估標靶前列腺特異性膜抗原之細胞治療的可行性、安全性與療效。",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT04429451",
       "lang": "zh-TW"
     },
     {
-      "title": "[第三期臨床] 評估Emapalumab治療兒童與成人次發性噬血細胞性淋巴組織球增多症或嵌合抗原受體T細胞療法相關病症之療效與安全性開放性多中心試驗",
-      "summary": "瑞典孤兒生物維特（Swedish Orphan Biovitrum）發起第三期臨床試驗，評估標靶藥物Emapalumab治療次發性噬血細胞性淋巴組織球增多症（sHLH）的療效與安全性。",
-      "source": "ClinicalTrials.gov｜United Kingdom, Canada, France",
+      "title": "[第 3 期] 一項開放標籤、多中心試驗，旨在評估 Emapalumab 治療繼發性噬血細胞性淋巴組織細胞增多症或嵌合抗原受體治療後高發炎兒童和成人的療效和安全性",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦單位：Swedish Orphan Biovitrum｜這項 3 期多中心、開放標籤試驗的目的是前瞻性評估 emapalumab 在患有淋巴瘤或 Epstein-Barr 病毒相關淋巴組織增生症相關繼發性噬血細胞性淋巴組織細胞增多症 (sHLH) 的參與者中的相關淋巴組織增生症相關繼發性噬血細胞性淋巴組織細胞增多症 (sHLH) 的參與者中的相關淋巴組織增生症相關繼發性噬血細胞性淋巴組織細胞增多症 (sHLH) 的參與者中的相關淋巴組織增生症相關繼發性噬血細胞性淋巴組織細胞增多症 (sHLH) 的參與者中的相關淋巴組織增生症相關繼發性噬血細胞性淋巴組織細胞增多症 (sHLH) 的參與者中的相關淋巴組織增生症相關繼發性噬血細胞性淋巴組織細胞增多症 (sHLH) 的參與者中的相關性淋巴組織增生症",
+      "source": "ClinicalTrials.gov｜Turkey (Türkiye), Israel, United States",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07961343",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床] Axatilimab合併嵌合抗原受體T細胞療法（CAR-T）治療高風險淋巴瘤",
-      "summary": "Northside醫院啟動第一期臨床試驗，探討新型抗體Axatilimab結合嵌合抗原受體T細胞療法（CAR-T），針對高風險淋巴瘤患者的治療潛力與安全性。",
+      "title": "[第一階段] Axatilimab + CAR-T細胞療法 治療高風險淋巴瘤",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：Northside Hospital, Inc.｜Axatilimab + CAR-T細胞療法 in High-Risk Lymphoma",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07638982",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床] 同種造血幹細胞移植後使用Imetelstat維持治療高風險骨髓惡性腫瘍",
-      "summary": "威斯康辛大學麥迪遜分校發起第一期臨床試驗，測試端粒酶抑制劑Imetelstat作為同種造血幹細胞移植後維持療法的安全性與可行性。",
+      "title": "[第一階段] 同種異體幹細胞移植後高風險髓系腫瘤患者使用伊美司他維持治療",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：威斯康辛大學麥迪遜分校｜本臨床試驗的目的是了解 imetelstat 在接受同種異體血液幹細胞移植 (allo-SCT) 的高危險群骨髓惡性腫瘤參與者中使用是否安全。\n\n參與者將透過以下方式收到 imetelstat",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07909733",
       "lang": "zh-TW"
     },
     {
-      "title": "[不適用] 造血幹細胞移植後針對患者與照顧者雙人組存在主義困擾之意義中心心理治療：可行性與接受度評估",
-      "summary": "梅約診所（Mayo Clinic）進行臨床研究，評估「意義中心心理治療」在造血幹細胞移植後，協助患者與照顧者調適心理壓力與生活品質的可行性。",
+      "title": "[NA] 以意義為中心的心理治療，用於解決造血幹細胞移植後患者/護理人員二人組的生存困擾：可行性和可接受性",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：梅奧診所｜本研究的目的是了解意義中心心理治療（MCP-Dyad）是否實用、可接受，並且對幹細胞移植後復健期間的倖存者和照護者有幫助。 MCP-Dyad 是一個以意義為中心的支援計劃。這是",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07595146",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床] 4SCAR19U T細胞療法針對B細胞惡性腫瘍之應用",
-      "summary": "深圳吉因加醫學研究所發起第一期臨床試驗，評估通用型4SCAR19U T細胞療法治療B細胞惡性腫瘍的可行性、安全性和療效表現。",
+      "title": "[第一階段] 4SCAR19U T 細胞標靶 B 細胞惡性腫瘤",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦單位：深圳市基因免疫醫學研究院｜本研究的目的是評估使用新型 CD19 特異性 CAR-T細胞療法 細胞產品 4SCAR19U T 細胞，針對 CD19 陽性血液惡性腫瘤的通用 CAR-T細胞療法 細胞療法的可行性、安全性和有效性。該研究還旨在了解",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT05995015",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床試驗] 基因改造樹突細胞疫苗治療多發性骨髓瘤",
-      "summary": "本研究旨在評估基因改造樹突細胞疫苗治療多發性骨髓瘤的可行性、安全 性以及實際療效，為癌症患者帶來新的免疫治療選擇。",
+      "title": "[第一期臨床試驗] 基因改造樹突細胞疫苗治療多發性骨髓腫瘤",
+      "summary": "深圳乾元的這項第一期臨床試驗旨在評估基因改造樹突細胞疫苗治療多發性骨髓瘤的可行性、安全性和療效。",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT06435910",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床試驗] Belinostat併用氮雜胞苷或普拉曲沙治療復發或難治型T細胞淋巴瘤",
-      "summary": "這是一項第一期臨床試驗，主要測試標靶藥物belinostat合併氮雜胞苷或普拉曲沙治療復發或難治型T細胞淋巴瘤的安全性與最佳劑量。",
+      "title": "[第一期臨床試驗] Belinostat併用Azacitidine或Pralatrexate治療復發或難治型T細胞淋巴瘤",
+      "summary": "希望之城醫療中心正在進行一項第一期臨床試驗，測試標靶藥物併用療法治療復發或難治型T細胞淋巴瘤的安全性與最佳劑量。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07691450",
       "lang": "zh-TW"
     },
     {
-      "title": "[早期第一期臨床試驗] 應用先進造影技術（四維電腦斷層與雙能量電腦斷層）協助第一至三期非小細胞肺癌放射治療之腫瘤定位",
-      "summary": "本早期第一期臨床試驗旨在評估先進造影技術在非小細胞肺癌放射治療中，精準定位肺部腫瘤位置的可行性與臨床價值。",
+      "title": "[早期第一期] 運用先進造影技術（4DCT與雙能量CT）定位早期至中期非小細胞肺癌之放射治療",
+      "summary": "俄勒岡健康與科學大學奈特癌症研究所將評估利用先進四維電腦斷層掃描等造影技術，精準定位肺部腫瘤以提升放射治療效果的可行性。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-05",
       "url": "https://clinicaltrials.gov/study/NCT07972497",
       "lang": "zh-TW"
     },
     {
-      "title": "中國細胞治療發展速度快，但背後藏有隱憂",
-      "summary": "中國能快速推進首次人體細胞治療臨床試驗，但過快的起步可能會讓後續的量產製造變得更加複雜。CTMC執行長Jason Bock深入解析其中的關鍵原因。",
+      "title": "中國細胞治療審查速度快，背後藏有隱憂",
+      "summary": "中國能加速全球首創的細胞治療臨床試驗審查，但起步太快可能會讓後續的量產與商業化製造變得很棘手，CTMC執行長說明箇中原因。",
       "source": "GEN News",
       "date": "2026-12-02",
       "url": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch/",
@@ -244,95 +244,95 @@
     },
     {
       "title": "2027年將改變醫學發展的11項關鍵臨床試驗",
-      "summary": "本文盤點了預計在2027年對全球醫學界產生深遠影響的11項重要臨床試驗，有望為多種難治疾病帶來全新突破。",
+      "summary": "本文盤點了將在2027年對全球醫學界產生深遠影響的11項重要臨床試驗，預計將引領未來疾病治療的新趨勢。",
       "source": "Nature",
       "date": "2026-12-02",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oSW9UZzNSVUlzdFBXQlVRNlpDRDk0WXJVUzFGMW9ja2tQb1FiUDRucktCTUFIQUNjWWlYUUUzMHYwNVlGd2xBVkpDRmxnSnoyN1J6MGFoQk16T1FFOV9N?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "美國食品藥物管理局（FDA）授予新一代嵌合抗原受體T細胞療法（CAR-T）突破性治療認證，用於治療復發型或難治型大B細胞淋巴瘤",
-      "summary": "美國食品藥物管理局（FDA）已正式授予一款針對復發或難治型大B細胞淋巴瘤的新型嵌合抗原受體T細胞療法（CAR-T）突破性治療認證，有望加速該療法的審查與臨床應用。",
+      "title": "美國食品藥物管理局（FDA）授予新型嵌合抗原受體T細胞療法（CAR-T）突破性治療認證，用於治療復發或難治型大B細胞淋巴瘤",
+      "summary": "針對復發或難治型大B細胞淋巴瘤，美國食品藥物管理局（FDA）正式授予一款全新嵌合抗原受體T細胞療法（CAR-T）突破性治療認證，為血癌患者帶來新希望。",
       "source": "Oncodaily",
       "date": "2026-12-02",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YXpiaXVsV3RCSnYyb3g1T2FyYm80cFNSbjQtNTY5N0wxOHkxc2tWQXdVb3pSTDRZTERTeG9obXI5RzNuSzczcGR2Y1E4MWZtX05BcTAxMlV1bGJaTXB2Qm0zQkE4NlNfaHc?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一/二期臨床試驗] SumMET：評估[225Ac]Ac-FL-261治療c-MET過度表現實體瘤患者之研究",
-      "summary": "這是首次在人體進行的多中心開放標籤第一/二期臨床試驗，由Full-Life Technologies主辦，評估放射標記藥物安全性。",
-      "source": "ClinicalTrials.gov｜Australia, United States, China",
+      "title": "[第一/二期臨床試驗] SumMET：[225Ac]Ac-FL-261治療c-MET過度表現實體瘤患者之研究",
+      "summary": "狀態：招募中｜主辦：Full-Life Technologies UK Limited｜這是一項首次應用於人體的多中心開放標籤試驗，旨在評估放射性標記藥物的安全性與療效。",
+      "source": "ClinicalTrials.gov｜China, Australia, United States",
       "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07873450",
       "lang": "zh-TW"
     },
     {
-      "title": "[第二期臨床試驗] 紫杉醇高分子微胞併用ivonescimab治療復發或難治型小細胞肺癌",
-      "summary": "這是一項多中心、開放標籤的第二期臨床試驗，旨在評估紫杉醇高分子微胞合併ivonescimab治療復發或難治型小細胞肺癌（SCLC）的療效與安全性。",
+      "title": "[第二期臨床試驗] 紫杉醇高分子膠束合併Ivonescimab治療復發或難治型小細胞肺癌",
+      "summary": "這是一項多中心、開放標籤的第二期臨床試驗，旨在評估新型雙特異性抗體合併化療治療復發或難治型小細胞肺癌（SCLC）的療效與安全性。",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07819591",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床試驗] 靜脈注射單劑量BX-U001治療難治型類風濕性關節炎的安全性與耐受性",
-      "summary": "這是一項隨機、安慰劑對照、雙盲的第一期臨床試驗，旨在評估單劑量BX-U001靜脈注射治療難治型類風濕性關節炎（RA）的安全性和耐受性。",
+      "title": "[第一期臨床試驗] 單次靜脈輸注BX-U001治療難治型類風濕性關節炎的安全性與耐受性",
+      "summary": "Baylx Inc.即將展開隨機、雙盲、安慰劑對照的第一期臨床試驗，評估間質幹細胞新藥BX-U001治療難治型類風濕性關節炎的安全性。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT03828344",
       "lang": "zh-TW"
     },
     {
-      "title": "[第二期臨床試驗] 肺癌介入治療措施的療效與安全性評估",
-      "summary": "這項第二期臨床試驗由上海市肺科醫院主辦，主要目的在於深入了解特定介入治療措施在肺癌患者身上的實際療效與安全性表現。",
+      "title": "[第二期臨床試驗] 肺癌患者之新穎介入治療措施評估",
+      "summary": "由上海市肺科醫院主辦的第二期臨床試驗，旨在評估特定介入治療措施在肺癌患者身上的療效與安全性表現。",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07968376",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床試驗] 培養之異體成人臍帶或胎盤間質幹細胞治療皮膚潰瘍之安全性",
-      "summary": "本試驗由骨科與再生醫學基金會主辦，將評估靜脈注射異體幹細胞治療皮膚潰瘍的安全性與療效。",
-      "source": "ClinicalTrials.gov｜United States, Greece",
+      "title": "[第一期臨床試驗] 培養之同種異體成人臍帶或胎盤來源間質幹細胞治療皮膚潰瘍之安全性",
+      "summary": "狀態：尚未招募｜主辦：The Foundation for Orthopaedics and Regenerative Medicine｜本試驗將研究靜脈輸注幹細胞治療皮膚潰瘍的安全性與療效。",
+      "source": "ClinicalTrials.gov｜Greece, United States",
       "date": "2026-12",
       "url": "https://clinicaltrials.gov/study/NCT05158127",
       "lang": "zh-TW"
     },
     {
       "title": "[第三期臨床試驗] SHR-A1811聯合Adebrelimab作為第一線治療HER2過度表現之非鱗狀非小細胞肺癌研究",
-      "summary": "本隨機、開放標籤、多中心第三期臨床試驗，由蘇州盛迪亞生物製藥主辦，評估新藥組合治療肺癌之療效。",
+      "summary": "狀態：尚未招募｜主辦：蘇州盛迪亞生物醫藥｜這是一項隨機、開放標籤、多中心的第三期臨床試驗，旨在比較新藥組合的療效。",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12",
       "url": "https://clinicaltrials.gov/study/NCT07896005",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床] 雙特異性CD19/CD20標靶嵌合抗原受體T細胞（CAR-T）治療復發或難治型CD19陽性血液惡性腫瘍",
-      "summary": "羅斯韋爾帕克癌症研究所展開第一期臨床試驗，測試雙特異性CD19/CD20 CAR-T細胞療法治療復發難治性血液惡性腫瘍的安全性與最大耐受劑量。",
+      "title": "[第一階段] 具有 4-1BB 和突變 CD28 共刺激結構域的雙特異性 CD19/CD20 靶向嵌合抗原受體 (CAR) 修飾 T 細胞用於治療復發或難治性 CD19+ 血液惡性腫瘤患者",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：Roswell Park Cancer Institute｜確定具有 4-1BB 和突變 CD28 共刺激結構域 (20-19 Tan BB06z) 的 CD19/CD20 雙特異性 CAR-T細胞療法 細胞在復發劑量或難治性 CD19+ 侵襲性血液毒性腫瘤和最大毒性腫瘤和最大毒性腫瘤 (DMT)",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12",
       "url": "https://clinicaltrials.gov/study/NCT07701889",
       "lang": "zh-TW"
     },
     {
-      "title": "[未分類] 比較兩種膝關節大型軟骨與骨軟骨缺損治療方法的臨床研究",
-      "summary": "本研究的主要目的在於比較基質誘導自體軟骨細胞植入術（MACT）與其他療法的療效差異，以找出最佳的膝關節軟骨缺損治療方案。",
+      "title": "[不適用] 比較兩種膝關節大型軟骨與骨軟骨缺損治療方法的臨床研究",
+      "summary": "這項由瑞士醫院主辦的研究主要目的，是比較基質自體軟骨細胞植入術（MACT）與其他療法治療膝關節軟骨缺損的實際療效。",
       "source": "ClinicalTrials.gov｜Switzerland",
       "date": "2026-12",
       "url": "https://clinicaltrials.gov/study/NCT05651997",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期臨床] Sipuleucel-T（Sip-T）聯合N-803治療轉移性雄性素阻抗型攝護腺癌",
-      "summary": "華盛頓大學醫學院進行第一期臨床試驗，評估自體細胞免疫療法Sipuleucel-T搭配免疫調節劑N-803，治療轉移性雄性素阻抗型攝護腺癌的安全性與劑量反應。",
+      "title": "[第 1 階段] Sipuleucel-T (Sip-T) 合併 N-803 治療轉移性雄性素路徑調節抗藥性 (mAPMR) 前列腺癌",
+      "summary": "狀態：NOT_YET_RECRUITING｜主辦：華盛頓大學醫學院｜這項 Ib 期單中心開放標籤降級研究採用改良的 3+3 設計來確定標準護理 Sip-T 和 N-803 聯合治療轉移性雄激素治療的安全性、耐受性和推薦的 II 期劑量 (RP2D)",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-11-30",
       "url": "https://clinicaltrials.gov/study/NCT07756593",
       "lang": "zh-TW"
     },
     {
-      "title": "針對胰臟癌的新藥Daraxonrasib：患者該了解的美國食品藥物管理局（FDA）審查進展與最新臨床試驗",
-      "summary": "本文解析針對胰臟癌的新藥Daraxonrasib，帶領患者深入了解美國食品藥物管理局（FDA）核准現況及最新臨床試驗進展。",
+      "title": "治療胰臟癌新藥Daraxonrasib：患者該了解的美國食品藥物管理局（FDA）審查與最新臨床試驗進展",
+      "summary": "本文深入解析胰臟癌新藥Daraxonrasib的最新臨床試驗數據，以及患者最關心的美國食品藥物管理局（FDA）審查與上市動態。",
       "source": "Memorial Sloan Kettering Cancer Center",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVW44aHFtT0xweVk4WjItWElHNnA4RU1EbFBUUmZhTGEyakJFRGtpdVlLQmprQVFzeTNlZ2hURzFMV2ZNZjkzd25PRGk3MWdLdXhxaXRWRDdoM2VLTS1VWm1FQjRpSDRPQ2NuM2dkRklaQnY5N1RKQTZtNjF2Y0ZxVXE1T0E4bHZoamZuSmc3dWxhcWVDMlJQMUxoOWZMVXNrUFQ1QXBB?oc=5",
@@ -340,23 +340,23 @@
     },
     {
       "title": "新型細胞治療在自體免疫疾病臨床試驗中展現良好安全性",
-      "summary": "最新研究指出，一款創新細胞治療應用於自體免疫疾病時，在臨床試驗中展現出令人鼓舞的安全性，為患者帶來新希望。",
+      "summary": "最新研究指出，一款創新的細胞治療應用於自體免疫疾病時，在臨床試驗中展現出令人鼓舞的安全性，備受醫界期待。",
       "source": "ANCA Vasculitis News",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0E5dGhQeUY0bzFUdW0xRlE2Nm1ZMmNBMmxDQjVsQVRWbkFEZzA5aHZfQVAxTG9yeXJLTGVaZHZjU0JPUFRuYlowZUdSVjU3WmJLbEJacTZ6cThVYmRqZG5GSExQcDgxSnV2YlN3TzNYWjdKRE5tWVN6b00wZFRfeUlRcjNWMzcyUGhYRm42SmMtU0dKXzltMHptRk1odw?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "[第三期臨床] SAGA 2.0試驗：先進影像導引標準劑量對比劑量強化放射治療新診斷神經膠母細胞瘤",
-      "summary": "梅約診所（Mayo Clinic）展開第三期臨床試驗，比較先進影像導引的標準劑量與加強劑量放射治療，對於新確診神經膠母細胞瘤患者的治療成效。",
+      "title": "[第 3 期] 先進影像導引標準與劑量強化放射治療新診斷膠質母細胞瘤，SAGA 2.0 試驗",
+      "summary": "狀態：招募中｜主辦單位：梅奧診所｜這項臨床試驗研究了先進影像引導的標準劑量與劑量強化放射治療（RT）和劑量強化加速放射治療在治療新診斷的膠質母細胞瘤患者中的效果如何。放射治療使用 h",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-11-13",
       "url": "https://clinicaltrials.gov/study/NCT07935889",
       "lang": "zh-TW"
     },
     {
-      "title": "漸凍症（ALS）研究與臨床試驗的最新進展為何？",
-      "summary": "本文整理了目前漸凍症（ALS）研究與相關臨床試驗的最新動態，為關注神經退化性疾病的患者與大眾提供第一手資訊。",
+      "title": "肌萎縮性脊髓側索硬化症（ALS）研究與臨床試驗最新進展解析",
+      "summary": "本文整理了針對漸凍症（ALS）的最新研究突破與臨床試驗進展，為患者及家屬提供前沿的醫療資訊。",
       "source": "Mass General Brigham",
       "date": "2026-11-11",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEJ6NlNTcjl6d3hCM19OTkpNb0t6RDhTTUJsejkyWXFNOVBuVWw4NXBTNGZTQm9tMWlZazFON1RZSDJQcGx5d09YQktZOUk1OWNXall4R29FWDRDZHMxNzJxTXlpdzRPS3JybXR2azNGd1k2ZWFFVjNHQXdHSTMwdEpZUzQ4NEpndG5NUVoxbWd5X0NXRzE4VUhIQWFYTXloS3N3MUQ3Qk5zdw?oc=5",
