@@ -1,101 +1,93 @@
 {
   "module": "regulation",
-  "updated": "2026-12-08T00:11:19.621649+00:00",
+  "updated": "2026-12-08T07:57:33.649320+00:00",
   "items": [
     {
+      "title": "生物製劑最新動態",
+      "summary": "掌握生物製劑評估暨研究中心（CBER）發布的最新產業動態與監管消息。",
+      "source": "FDA Biologics",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "ProQuad 疫苗",
+      "summary": "默沙東（Merck）麻疹、腮腺炎、德國麻疹及水痘四合一活病毒疫苗（ProQuad）效力補充申請之核准函與最終核准標示。",
+      "source": "FDA Biologics",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "麻疹、腮腺炎及德國麻疹混合活疫苗",
+      "summary": "麻疹、腮腺炎及德國麻疹混合活疫苗（俗稱 M-M-R II）的產品核准資訊。",
+      "source": "FDA Biologics",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/measles-mumps-and-rubella-virus-vaccine-live",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Estar Technologies Ltd - 716831",
+      "summary": "關於試用醫療器材豁免（IDE）與上市前核准（PMA）申請之劣質醫療器材警示。",
+      "source": "11/04/2026",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-11042026",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "近期發布之生物製劑指導方針文件",
+      "summary": "本頁面列出生物製劑評估暨研究中心（CBER）與跨中心近期發布的法規指導方針。",
+      "source": "FDA Biologics",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "已撤回之指導方針 | 生物製劑",
+      "summary": "本頁面展示生物製劑評估暨研究中心（CBER）已撤回的法規指導方針文件。",
+      "source": "FDA Biologics",
+      "date": "2026-12-06",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+      "lang": "zh-TW"
+    },
+    {
       "title": "生物相似藥產品資訊",
-      "summary": "本頁面提供已核准的生物相似藥及可互換產品一覽表，生物相似藥的上市有助於提升患者的醫療可近性。",
+      "summary": "本頁面包含已核准之生物相似藥與可互換性產品一覽表，生物相似藥的核准能提升患者取得醫療照護的可近性。",
       "source": "FDA Biologics",
       "date": "2026-12-03",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑最新動態",
-      "summary": "掌握美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）的最新消息與動態。",
-      "source": "FDA Biologics",
-      "date": "2026-12-03",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "生物製劑標準作業程序（SOPPs）",
-      "summary": "這些標準作業程序與政策（SOPPs）供FDA生物製劑研究與審查中心（CBER）人員執行業務時使用。",
-      "source": "FDA Biologics",
-      "date": "2026-12-03",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "CBER採取行動，強化新興科技的法規監督與品質控制",
-      "summary": "FDA生物製劑評估與研究中心（CBER）啟動前瞻性計畫，全面強化新興生醫技術的監管力道與品質把關。",
-      "source": "FDA Biologics",
-      "date": "2026-12-02",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "針對杜顯型肌肉失養症新藥 Deramiocel 生物製劑藥品許可證申請（BLA）之聲明",
-      "summary": "美國食品藥物管理局（FDA）認定現有臨床證據尚不足以達到藥品核准所需的標準。",
-      "source": "FDA Biologics",
-      "date": "2026-12-02",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "OTP線上座談會：基因療法製造之化學製造管制（CMC）及BLA廠房整備與上市後變更",
-      "summary": "FDA生物製劑評估與研究中心（CBER）治療產品辦公室（OTP）將於10月22日舉辦最新線上座談會。",
-      "source": "10/22/2025",
-      "date": "2026-12-02",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "推進兒童細胞與基因療法臨床試驗：科學、倫理、法規與實務考量",
-      "summary": "本工作坊將深入探討兒童族群細胞與基因療法（CGT）臨床試驗所面臨的各項關鍵議題與挑戰。",
-      "source": "04/09/2026",
-      "date": "2026-12-02",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/advancing-pediatric-cell-and-gene-therapy-clinical-trials-scientific-ethical-regulatory-and",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "OTP線上座談會：細胞與基因療法產品BLA送件準備最佳實務",
-      "summary": "FDA生物製劑評估與研究中心（CBER）治療產品辦公室（OTP）將於6月4日舉辦線上座談會分享送件經驗。",
-      "source": "06/04/2026",
-      "date": "2026-12-02",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "AGC生物製劑公司橫濱新廠迎來多項細胞治療專案",
-      "summary": "CDMO大廠AGC生物製劑（AGC Biologics）宣佈其位於日本橫濱的全新廠房，已正式承接並展開多項細胞治療相關的開發專案，積極搶攻亞洲再生醫療市場。",
+      "title": "AGC Biologics 新的橫濱廠區迎來多項細胞治療專案",
+      "summary": "AGC Biologics 位於日本的全新橫濱廠區正式啟用，並成功吸引並承接了多項細胞治療相關的開發專案，擴大亞太區委託開發製造（CDMO）業務。",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC生物製劑橫濱新廠正式投入營運，引進多項細胞治療案",
-      "summary": "合約開發製造組織（CDMO）AGC生物製劑（AGC Biologics）的橫濱新據點傳出捷報，成功吸引多項細胞治療專案進駐，展現其在亞太區的生醫代工實力。",
+      "title": "AGC Biologics 橫濱新廠區大展身手，接獲多起細胞治療案",
+      "summary": "跨國生技委託開發製造廠 AGC Biologics 宣布，其位於日本橫濱的新據點已順利導入多個細胞治療專案，展現其在先進療法製造領域的實力。",
       "source": "GlobeNewswire",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年亞太地區首次核准藥物完整清單",
-      "summary": "本文整理並列出2026年亞太地區獲得藥政單位首次核准上市的創新療法與藥物完整清單，供生醫產業人士追蹤最新法規與市場動態。",
+      "title": "2026年亞太區所有首發核准：完整清單",
+      "summary": "全面盤點2026年亞太地區（APAC）獲得首度核准的創新醫藥與生醫產品完整名單。",
       "source": "BioPharma APAC",
       "date": "2026-11-14",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "BioCardia公布2026會計年度第3季虧損190萬美元，並持續推進日本醫藥品醫療機器綜合機構（PMDA）審查進度",
-      "summary": "幹細胞治療公司BioCardia公布最新財務報告，2026會計年度第3季淨損190萬美元，同時積極推進其在日本醫藥品醫療機器綜合機構（PMDA）的臨床與藥證審查程序。",
-      "source": "scanx.trade",
-      "date": "2026-11-12",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFRqekpOQ1dDckkxTHJNai1UOVJVbE5zNmlhdGp4OEwxeXZlTTdkSWk3Q1FmVlA3OERmNUo3aEVMMnV6b3IxQjdBUEFqWUdxYmRIdDN4eGVPLUdiR1ZEdGhsYzFsUjNjRnNsdDktTHI1QW83WkRNWFFndmVuRmoxOXlvanJEVUpCSFJET1Q3a2FqdmtyMmtESHdxQUtDc05QNTJMSHRn?oc=5",
+      "title": "2036年組織工程支架技術市場規模、市佔率與趨勢分析",
+      "summary": "最新市場研究報告指出，隨著再生醫療與組織工程的蓬勃發展，全球生醫支架（Scaffold）技術市場在2036年前將持續迎來顯著的規模成長與技術創新。",
+      "source": "Future Market Insights",
+      "date": "2026-11-09",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12V2FOdWZkVlU4N0NNSmVQeXQ2MkllbGd1R05fUVBEdXpXY0h5UEU0QjlKUVV4MkU2ZTVoQ0lWTDdfa211SUtoSDhhQWxtUl82aXBWMXhMUF9PdENxWmdoRlpOeFptZmxjYjc1U0FleFFVaml4NW9MNXFoUQ?oc=5",
       "lang": "zh-TW"
     }
   ]
