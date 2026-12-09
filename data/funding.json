@@ -1,50 +1,58 @@
 {
   "module": "funding",
-  "updated": "2026-12-08T22:10:57.735986+00:00",
+  "updated": "2026-12-09T07:18:06.936655+00:00",
   "items": [
     {
-      "title": "STAT+：英國與美國達成藥價協議，但瑞典等歐洲國家認為這是一筆爛交易",
-      "summary": "瑞典等歐洲國家擔憂，英國與美國達成的藥價協議可能會適得其反，對整體生醫產業帶來負面影響。",
+      "title": "眾議院政府撥款法案擬限制白宮掌控研究補助",
+      "summary": "科學界人士擔憂，針對特定經費禁令的延期可能會遭到擱置，影響學術研究補助的自主性。",
+      "source": "STAT News",
+      "date": "2026-12-08",
+      "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "英國與美國達成藥價協議，但瑞典認為這是一筆爛交易",
+      "summary": "瑞典等歐洲國家認為英國與美國達成的藥價協議可能帶來反效果，引發業界對藥價政策的熱烈討論。",
       "source": "STAT News",
       "date": "2026-12-08",
       "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+：一個「讓美國再次健康（MAHA）」非營利組織如何從鄉村醫院基金拿到10萬美元",
-      "summary": "在美國國會急於避免政府關門之際，一個鮮為人知的MAHA非營利組織竟獲得了鄉村醫療基金的補助。",
+      "title": "一個「讓美國再次健康」（MAHA）非營利組織如何獲得百萬美元農村醫院補助",
+      "summary": "在國會忙於避免政府關門之際，一個鮮為人知的MAHA非營利組織竟意外分得農村醫療基金的一杯羹。",
       "source": "STAT News",
       "date": "2026-12-08",
       "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+：Anthropic、Google、Microsoft與OpenAI共同資助行為科學研究",
-      "summary": "大型AI實驗室紛紛投入資金贊助行為科學研究，同時遠距醫療在夏威夷正迅速崛起成為熱門領域。",
+      "title": "Anthropic、Google、微軟與OpenAI將共同資助行為科學研究",
+      "summary": "各大AI巨頭聯手資助行為科學研究，同時夏威夷也正崛起成為遠距醫療（telehealth）的熱門據點。",
       "source": "STAT News",
       "date": "2026-12-08",
       "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "專家觀點：十年前我的癌症治療登上新聞頭條，但這差點無法實現",
-      "summary": "癌症患者Celine Ryan回憶十年前接受自身免疫細胞治療的驚險歷程，感嘆這項突破性療法險些擦身而過。",
+      "title": "觀點：十年前我的癌症治療登上新聞頭條，但這差點沒發生",
+      "summary": "被稱為4095號病人的Celine Ryan回憶，在2015年透過自體細胞療法成功對抗癌症的驚險歷程。",
       "source": "STAT News",
       "date": "2026-12-08",
       "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+：在奧茲醫生協助下，MAHA非營利組織從鄉村醫療基金獲得10萬美元",
-      "summary": "未曾從事直接公衛工作的MAHA中心獲得聯邦資金，將用於改造西維吉尼亞州的醫院飲食。",
+      "title": "在名醫奧茲博士協助下，MAHA非營利組織獲百萬美元農村健康基金",
+      "summary": "過去未曾涉足公共衛生業務的MAHA中心，獲得聯邦資金用於改造西維吉尼亞州的醫院飲食。",
       "source": "STAT News",
       "date": "2026-12-08",
       "url": "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "嬌生公布最新銷售預測，呼籲投資人放眼長遠",
-      "summary": "嬌生（J&J）2027年營運展望未達市場預期，但看好旗下17項潛力新藥，預期未來將迎來更快速的成長。",
+      "title": "嬌生（J&J）公布最新銷售預期，呼籲投資人看長遠",
+      "summary": "嬌生（J&J）2027年營運展望不如預期，但看好旗下17項潛力新藥能帶動後續的高速成長。",
       "source": "BioPharma Dive",
       "date": "2026-12-08",
       "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
@@ -52,23 +60,23 @@
     },
     {
       "title": "Ultragenyx創辦執行長將卸任，轉戰全新基因療法新創公司",
-      "summary": "帶領Ultragenyx成長為擁有數款上市基因療法大廠的Emil Kakkis宣布卸任，將迎接全新挑戰。",
+      "summary": "帶領公司從無到有、成功推出多款上市基因療法（gene therapy）的執行長Emil Kakkis宣布卸任。",
       "source": "BioPharma Dive",
       "date": "2026-12-07",
       "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
       "lang": "zh-TW"
     },
     {
-      "title": "這10家法國生技新創公司，將形塑未來的醫療面貌",
-      "summary": "本文盤點了10家具備發展潛力的法國生技新創公司，其創新技術與研發成果有望引領未來醫療產業的變革與發展。",
+      "title": "這10家法國生醫新創公司 準備改寫未來醫療面貌",
+      "summary": "盤點10家極具潛力的法國生醫新創，這些企業在創新療法與技術上展現強大爆發力，備受市場矚目，有望引領未來醫療產業的變革發展。",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "法國依然是歐洲主要的生醫創投重鎮之一",
-      "summary": "法國持續展現其在歐洲生醫產業融資與生技發展中的核心地位，吸引大量資金投入。",
+      "title": "法國持續穩居歐洲生醫產業募資重鎮",
+      "summary": "法國在歐洲生醫產業中扮演關鍵角色，憑藉優渥的創新環境與資金支援，持續吸引大量創投與投資目光，穩坐歐洲生醫募資重鎮地位。",
       "source": "PharmTech.com",
       "date": "2026-11-10",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",

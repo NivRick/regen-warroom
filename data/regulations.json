@@ -1,90 +1,82 @@
 {
   "module": "regulation",
-  "updated": "2026-12-08T22:10:46.537464+00:00",
+  "updated": "2026-12-09T07:17:51.747649+00:00",
   "items": [
     {
-      "title": "生醫生技公司 BioXtek 涉及未經核准的新藥與生物製劑許可申請違規。",
-      "summary": "美國FDA針對BioXtek LLC發出警告，涉及未經核准的新藥、無牌生物製劑及生物製劑許可申請（BLA）相關違規。",
-      "source": "02/11/2026",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "Germaphobix 醫療器材臨床試驗免責與上市前核准申請案。",
-      "summary": "本文涵蓋Germaphobix公司的醫療器材臨床試驗免責（IDE）與上市前核准申請（PMA）相關監管資訊。",
-      "source": "02/10/2026",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "生物相似藥產品資訊與核准一覽表。",
-      "summary": "本頁面提供已核准的生物相似藥與可互換性產品對照圖表，生物相似藥的核准有助於提升患者的治療可近性。",
-      "source": "FDA Biologics",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "水痘活性疫苗 VARIVAX 產品核准資訊。",
-      "summary": "提供水痘活性病毒疫苗（又稱VARIVAX）的官方產品核准與相關藥證資訊。",
-      "source": "FDA Biologics",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "喬治亞州幹細胞中心因違反人體細胞與組織產品法規遭警告。",
-      "summary": "Ageless再生醫學中心及喬治亞州幹細胞中心因違反人體細胞、組織及細胞產品（HCT/Ps）的相關法規與優良製造規範遭點名。",
-      "source": "10/28/2026",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "生物製劑最新動態與發展。",
-      "summary": "匯集來自美國FDA生物製劑評估與研究中心（CBER）的最新生醫產業監管新聞與政策動態。",
+      "title": "生物製劑最新動態",
+      "summary": "帶您掌握生物製劑評估暨研究中心（CBER）的最新官方消息與產業動態。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "默沙東麻疹、腮腺炎、德國麻疹與水痘四合一疫苗效力補充申請獲准。",
-      "summary": "默沙東（Merck）旗下麻疹、腮腺炎、德國麻疹與水痘混合活性疫苗（ProQuad）之療效補充申請，已獲得官方核准函與最終標示核准。",
+      "title": "ProQuad疫苗",
+      "summary": "默沙東（Merck）麻疹、腮腺炎、德國麻疹與水痘四合一混合疫苗效力補充申請之核准函及最終核准標籤。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
       "lang": "zh-TW"
     },
     {
-      "title": "麻疹、腮腺炎與德國麻疹混合活性疫苗產品核准資訊。",
-      "summary": "提供麻疹、腮腺炎與德國麻疹混合活性疫苗（又稱M-M-R II）的產品上市核准與官方資訊。",
+      "title": "麻疹、腮腺炎及德國麻疹活病毒疫苗",
+      "summary": "麻疹、腮腺炎、德國麻疹活病毒疫苗（又稱 M-M-R II）的產品核准相關資訊。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/measles-mumps-and-rubella-virus-vaccine-live",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC Biologics 日本橫濱新廠迎來多項細胞治療專案",
-      "summary": "CDMO大廠AGC Biologics旗下的橫濱新廠近期動作頻頻，成功吸引並承接了多項先進細胞治療開發專案，擴大亞太市場佈局。",
+      "title": "Estar Technologies Ltd - 716831",
+      "summary": "關於研究用醫療器材豁免（IDE）及上市前核准（PMA）申請之劣質醫療器材警告。",
+      "source": "11/04/2026",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-11042026",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "近期發布之生物製劑指引文件",
+      "summary": "本頁面列出生物製劑評估暨研究中心（CBER）及跨中心近期發布的法規指引文件。",
+      "source": "FDA Biologics",
+      "date": "2026-12-07",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "已撤回之指引｜生物製劑",
+      "summary": "本頁面展示生物製劑評估暨研究中心（CBER）已正式撤回的法規指引文件。",
+      "source": "FDA Biologics",
+      "date": "2026-12-06",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物相似藥產品資訊",
+      "summary": "本頁面包含已獲核准的生物相似藥及可互換生物製劑清單，生物相似藥的核准能提升患者取得醫療照護的可近性。",
+      "source": "FDA Biologics",
+      "date": "2026-12-03",
+      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects at Its New Yokohama Facility",
+      "summary": "rapy Projects at Its New Yokohama Facility Market.us",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC Biologics 橫濱新據點進駐多項細胞治療專案",
-      "summary": "AGC Biologics 宣布其位於日本橫濱的全新生產基地正式啟用，並已順利導入多項細胞治療合作專案，強化區域代工能量。",
+      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects to New Yokohama Site",
+      "summary": "rapy Projects to New Yokohama Site GlobeNewswire",
       "source": "GlobeNewswire",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年亞太區首度核准藥物完整清單",
-      "summary": "本文盤點2026年亞太地區獲得藥證核准的創新醫療產品完整名單，助您快速掌握亞太生醫市場最新法規核准動態。",
+      "title": "亞太地區2026年首發新藥全紀錄",
+      "summary": "全面盤點2026年亞太地區獲得首發核准的創新藥物與生醫產品完整名單，掌握區域市場最新發展趨勢。",
       "source": "BioPharma APAC",
       "date": "2026-11-14",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
