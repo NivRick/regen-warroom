@@ -1,98 +1,98 @@
 {
   "module": "regulation",
-  "updated": "2026-12-10T01:12:03.276254+00:00",
+  "updated": "2026-12-10T10:56:41.572511+00:00",
   "items": [
     {
-      "title": "英國推出生物製造技術開發商法規支援服務",
-      "summary": "英國藥物及保健產品管理局（MHRA）正式推出全新支援服務，旨在協助開發創新生物製藥技術的企業加速法規審查與上市。",
+      "title": "英國為生物製造技術開發商推出監管支援服務",
+      "summary": "英國監管機構藥品和保健品監管局 (MHRA) 為致力於新型生物製藥製造技術的開發商推出了一項支援服務，理由是希望加強該國作為生物製藥中心的地位。",
       "source": "GEN News",
       "date": "2026-12-09",
       "url": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2/",
       "lang": "zh-TW"
     },
     {
-      "title": "生醫生技公司 BioXtek LLC 接獲官方警告信",
-      "summary": "該公司涉及未經核准的新藥、無照生物製劑及生物製劑藥證申請（BLA）相關違規事項，遭主管機關點名。",
+      "title": "BioXtek LLC 遭FDA發出警告信",
+      "summary": "美國食品藥物管理局（FDA）針對未經核准的新藥、未取得授權的生物製劑及生物製劑許可申請（BLA）違規事項進行裁罰。",
       "source": "02/11/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
       "lang": "zh-TW"
     },
     {
-      "title": "醫療器材商 Germaphobix 官網與合規資訊更新",
-      "summary": "內容涉及醫療器材臨床試驗豁免（IDE）以及上市前核准申請（PMA）的相關法規與審查動態。",
+      "title": "Germaphobix 醫療器材法規遵循案",
+      "summary": "涉及醫療器材試驗豁免（IDE）與上市前核准申請（PMA）相關法規的合規性審查與違規糾正。",
       "source": "02/10/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
       "lang": "zh-TW"
     },
     {
-      "title": "生物相似性藥品資訊專區上線",
-      "summary": "本頁面提供已核准的生物相似性藥品（Biosimilar）與可互換性藥品對照表，有助於提升患者用藥可近性。",
+      "title": "生物相似藥產品資訊與市佔分析",
+      "summary": "提供已核准的生物相似藥與可互換性產品清單，幫助提升患者對先進醫療照護的取得率與可近性。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
       "lang": "zh-TW"
     },
     {
-      "title": "水痘活性疫苗 VARIVAX 產品資訊",
-      "summary": "提供水痘活性病毒疫苗（Varicella Virus Vaccine Live）的最新產品核准與藥證相關資訊。",
+      "title": "水痘疫苗 VARIVAX 產品資訊更新",
+      "summary": "發布活性減毒水痘病毒疫苗（Varicella Virus Vaccine Live）的最新產品審查與藥證核准資訊。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
       "lang": "zh-TW"
     },
     {
-      "title": "喬治亞州幹細胞中心因法規違規遭警告",
-      "summary": "Ageless 再生醫學中心因違反人類細胞、組織與細胞產品（HCT/Ps）相關法規與優良製造規範遭主管機關調查。",
+      "title": "喬治亞州幹細胞中心因違規遭FDA警告",
+      "summary": "美國生醫機構涉及違反人體細胞、組織與細胞產品（HCT/Ps）的相關法規與生產品質管制規範（CFR）。",
       "source": "10/28/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑評估與研究中心最新動態",
-      "summary": "由美國食品藥物管理局生物製劑評估與研究中心（CBER）發布的最新生醫法規與產業動態消息。",
+      "title": "生物製劑與先進療法最新動態",
+      "summary": "由美國FDA生物製劑評估與研究中心（CBER）發布的最新法規動態、政策更新與產業重大消息。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "默沙東麻疹腮腺炎德國麻疹水痘混合疫苗效能補充件獲批",
-      "summary": "默沙東（Merck）旗下麻疹、腮腺炎、德國麻疹與水痘混合疫苗（ProQuad）獲得官方核准函與最新中文仿單標籤。",
+      "title": "默沙東麻腮風水痘四合一疫苗效力擴增核准",
+      "summary": "默沙東（Merck）旗下麻疹、腮腺炎、德國麻疹與水痘混合疫苗（ProQuad）獲得FDA效力補充申請核准。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
       "lang": "zh-TW"
     },
     {
-      "title": "麻疹腮腺炎德國麻疹活性混合疫苗產品資訊",
-      "summary": "提供麻疹、腮腺炎與德國麻疹活性病毒疫苗（俗稱 M-M-R II）的產品核證與最新審查資訊。",
+      "title": "麻腮風三合一活性疫苗（M-M-R II）產品資訊",
+      "summary": "提供知名麻疹、腮腺炎與德國麻疹混合疫苗（Live MMR II）的官方產品核准資訊與臨床使用說明。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/measles-mumps-and-rubella-virus-vaccine-live",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC Biologics 橫濱新廠迎來多項細胞治療專案",
-      "summary": "CDMO大廠 AGC Biologics 位於日本橫濱的全新廠房近期動作頻頻，成功吸引並承接了多項細胞治療開發專案。",
+      "title": "AGC Biologics 在其橫濱新工廠迎來多個細胞治療項目",
+      "summary": "橫濱新廠的 rapy 專案 Market.us",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC Biologics 橫濱新廠區導入多項細胞治療專案",
-      "summary": "AGC Biologics 宣布其日本橫濱的新廠區已正式迎接多項細胞治療專案進駐，擴大亞洲生技委託製造市場布局。",
+      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects to New Yokohama Site",
+      "summary": "新橫濱工廠的 rapy 項目 GlobeNewswire",
       "source": "GlobeNewswire",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年亞太區首度核准新藥完整名單出爐",
-      "summary": "本文整理了2026年亞太地區首次獲得藥證核准的創新藥物與生醫產品完整清單，掌握區域市場最新核准趨勢。",
+      "title": "Every First Approval in APAC, 2026: The Full List",
+      "summary": "",
       "source": "BioPharma APAC",
       "date": "2026-11-14",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
