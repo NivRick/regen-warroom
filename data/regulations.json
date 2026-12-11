@@ -1,50 +1,50 @@
 {
   "module": "regulation",
-  "updated": "2026-12-11T04:00:26.323500+00:00",
+  "updated": "2026-12-11T11:51:38.077092+00:00",
   "items": [
     {
       "title": "生物製劑最新動態",
-      "summary": "掌握美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）的最新官方動態與政策發展。",
+      "summary": "帶您快速掌握美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）的最新官方動態與政策發展。",
       "source": "FDA Biologics",
       "date": "2026-12-10",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑作業程序（SOPPs）",
-      "summary": "詳細解析美國FDA生物製劑評估與研究中心（CBER）內部人員執行業務所遵循的標準作業程序與政策。",
+      "title": "生物製劑作業程序與政策（SOPPs）",
+      "summary": "解析美國FDA生物製劑評估與研究中心（CBER）內部人員執行審查與研究時所遵循的標準作業程序與政策規範。",
       "source": "FDA Biologics",
       "date": "2026-12-10",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
-      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
-      "summary": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that 美國食藥局（FDA）-approved β3-adrenergic agonists—which stimulate this process—could improve patient outcomes.\nThe post  Factor",
+      "title": "研究發現脂解作用是敗血症的關鍵保護因子與潛在治療標靶",
+      "summary": "研究顯示脂解作用是敗血症的重要保護因子，動物模型與電子病歷分析證實美國食品藥物管理局（FDA）已核准相關藥物具備治療潛力。",
       "source": "GEN News",
       "date": "2026-12-10",
       "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
       "lang": "zh-TW"
     },
     {
-      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
-      "summary": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially pointing to therapeutic strategie",
+      "title": "皮膚細胞地圖繪製完成，有望成為對抗異位性皮膚炎與乾癬的新策略",
+      "summary": "研究團隊繪製出高解析度的的人類皮膚分子地圖，揭示了傳統顯微鏡無法看見的免疫微環境，可能藏有治療皮膚疾病的關鍵線索。",
       "source": "GEN News",
       "date": "2026-12-10",
       "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
       "lang": "zh-TW"
     },
     {
-      "title": "BioXtek LLC 違規案（715478）",
-      "summary": "涉及未經核准的新藥、未取得授權的生物製劑產品，以及生物製劑藥證申請（BLA）的法規違規案件。",
+      "title": "BioXtek LLC 違規案",
+      "summary": "美國FDA針對未經核准的新藥、未取得許可的生物製劑及生物製劑藥品許可證申請（BLA）相關違規事項進行警告。",
       "source": "02/11/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
       "lang": "zh-TW"
     },
     {
-      "title": "Germaphobix 違規案（720555）",
-      "summary": "探討涉及醫療器材試驗免責（IDE）與上市前核准申請（PMA）相關的法規與合規議題。",
+      "title": "Germaphobix 違規案",
+      "summary": "美國FDA針對醫療器材臨床試驗豁免（IDE）及上市前核准申請（PMA）相關法規遵循與違規事項進行稽查。",
       "source": "02/10/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
@@ -52,7 +52,7 @@
     },
     {
       "title": "生物相似藥產品資訊",
-      "summary": "提供已核准的生物相似藥與可互換性產品對照表，幫助病患更容易取得高品質的醫療照護。",
+      "summary": "提供美國FDA核准的生物相似藥（Biosimilar）及可互換性產品清單，幫助病患更容易取得高品質的醫療照護。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
@@ -60,50 +60,26 @@
     },
     {
       "title": "水痘疫苗 VARIVAX",
-      "summary": "提供活性減毒水痘病毒疫苗的最新產品核准資訊與相關法規細節。",
+      "summary": "提供活性減毒水痘病毒疫苗（Varicella Virus Vaccine Live）的官方藥品核准資訊與相關細節。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
       "lang": "zh-TW"
     },
     {
-      "title": "Ageless 再生與健康醫學中心違規案（703400）",
-      "summary": "針對人類細胞、組織及細胞產品（HCT/Ps）的法規遵循異常與法規查核重點解析。",
+      "title": "Ageless Center of Regenerative & Wellness Medicine Inc. 等機構違規案",
+      "summary": "美國FDA針對人類細胞、組織暨細胞產品（HCT/Ps）的相關法規遵循與違規事項進行查核與警告。",
       "source": "10/28/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
       "lang": "zh-TW"
     },
     {
-      "title": "麻疹腮腺炎德國麻疹水痘混合疫苗 ProQuad",
-      "summary": "默沙東（Merck）麻疹、腮腺炎、德國麻疹及水痘混合疫苗療效補充申請之核准函與最終核准仿單。",
+      "title": "麻疹、腮腺炎、德國麻疹及水痘混合疫苗 ProQuad",
+      "summary": "公布默沙東（Merck）旗下麻疹、腮腺炎、德國麻疹及水痘混合疫苗（MMRV）效力增修補充申請的核准函與最終核准標籤。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects at Its New Yokohama Facility",
-      "summary": "rapy Projects at Its New Yokohama Facility Market.us",
-      "source": "Market.us",
-      "date": "2026-11-17",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects to New Yokohama Site",
-      "summary": "rapy Projects to New Yokohama Site GlobeNewswire",
-      "source": "GlobeNewswire",
-      "date": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "Every First Approval in APAC, 2026: The Full List",
-      "summary": "",
-      "source": "BioPharma APAC",
-      "date": "2026-11-14",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
       "lang": "zh-TW"
     }
   ]
