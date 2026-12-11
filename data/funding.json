@@ -1,85 +1,93 @@
 {
   "module": "funding",
-  "updated": "2026-12-10T10:57:05.197538+00:00",
+  "updated": "2026-12-11T04:00:39.055457+00:00",
   "items": [
     {
-      "title": "諾華執行長認為，嵌合抗原受體T細胞療法（CAR-T）試驗中的死亡案例不太可能是由藥物製造過程引起",
-      "summary": "諾華表示，其自體免疫疾病CAR-T療法研究中發生的三起死亡案例，並非由治療的",
+      "title": "生醫快訊：賽諾菲大砍研發預算、諾華嵌合抗原受體T細胞療法（CAR-T）傳出爭議等產業動態",
+      "summary": "諾華認為其自體免疫疾病CAR-T療法臨床試驗中的三起死亡病例，可能與免疫抑制劑交互作用有關。",
+      "source": "STAT News",
+      "date": "2026-12-10",
+      "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "臨床結果不如預期！Voyager喊停阿茲海默症tau蛋白標靶新藥開發",
+      "summary": "Voyager的tau蛋白標靶抗體新藥未能減緩腦部病變，迫使公司黯然終止該項目的後續開發。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-10",
+      "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Dianthus挑戰Argenx備受矚目；Cytokinetics因合作案導致股價重挫",
+      "summary": "最新數據顯示Dianthus的自體免疫新藥潛力恐超越Argenx，同時Cytokinetics因新合作案引發市場關注與股價波動。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-10",
+      "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "諾華執行長認為：嵌合抗原受體T細胞療法（CAR-T）臨床試驗死亡病例，與藥物製造過程無關",
+      "summary": "諾華表示，針對自體免疫疾病進行的CAR-T療法研究中，發生三起死亡患者，主因並非來自藥物的製造過程。",
       "source": "STAT News",
       "date": "2026-12-09",
       "url": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "賽諾菲透過「研發重置」削減藥品管道",
-      "summary": "高層週三對華爾街分析師表示，該公司正在削減約五分之一的臨床研究，不會對常見腦部疾病進行新的投資，並計劃加速在中國的交易。",
+      "title": "賽諾菲啟動研發大重整，大幅刪減藥物開發管線",
+      "summary": "賽諾菲將大砍約五分之一的臨床研究，放棄常見腦部疾病的新投資，並計畫加速推動特定核心專案。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
       "lang": "zh-TW"
     },
     {
-      "title": "基因治療生物技術首次推出 MASH 標靶治療",
-      "summary": "Source Bio 正在開發一種基因療法，可以持久提高荷爾蒙 FGF21 的水平，FGF21 是一種藥物標靶，也是近期至少另外三家製藥公司收購 MASH 療法的重點。",
+      "title": "專攻代謝相關脂肪性肝炎（MASH），新型基因療法生技公司華麗登場",
+      "summary": "Source Bio推出可持久提升FGF21荷爾蒙濃度的基因療法，成為業界競相追逐的熱門新藥標靶。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
       "lang": "zh-TW"
     },
     {
-      "title": "羅氏將收購多發性硬化症製藥商 Progentos，交易金額可能超過 10 億美元",
-      "summary": "Progentos 的交易價值可能高達 14.5 億美元，延續了羅氏下半年收購的趨勢。",
+      "title": "羅氏大手筆！擬砸逾十億美元收購多發性硬化症新藥公司Progentos",
+      "summary": "羅氏這筆上看14.5億美元的收購案，延續了該公司在今年下半年積極進行企業併購的強勁趨勢。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
       "lang": "zh-TW"
     },
     {
-      "title": "針對“黑暗基因組”，Enara 為新癌症藥物籌集了 1.17 億美元",
-      "summary": "Enara 正在製造雙特異性 T 細胞接合劑（在腫瘤製藥商中很流行），它可以瞄準以前未被發現的癌症標靶。",
+      "title": "瞄準「黑暗基因體」，Enara成功募資1.17億美元開發癌症新藥",
+      "summary": "Enara正在開發目前癌症藥廠最夯的雙特異性T細胞激活劑（BiTE），專門鎖定過去未被發現的全新癌症標靶。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+：眾議院的政府資助法案將遏制白宮控制研究撥款的努力",
-      "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
-      "source": "STAT News",
-      "date": "2026-12-08",
-      "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "強生公司發布最新銷售預測，要求投資人長遠考慮",
-      "summary": "這家製藥巨頭的 2027 年前景未達預期。但強生公司預計，在 17 種藥物的推動下，此後的成長速度將更快，該公司相信年銷售額可達 50 億美元。",
+      "title": "嬌生（J&J）公布最新銷售預期，向投資人喊話看長線",
+      "summary": "嬌生2027年的營運展望雖未達市場預期，但該生醫巨頭預估，在17款具潛力新藥的帶動下，之後的成長速度將會更快。",
       "source": "BioPharma Dive",
       "date": "2026-12-08",
       "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
       "lang": "zh-TW"
     },
     {
-      "title": "Ultragenyx 創始執行長離職，領導新基因治療新創公司",
-      "summary": "埃米爾·卡吉斯 (Emil Kakkis) 帶領 Ultragenyx 從新創公司崛起為擁有多種已上市基因療法的製藥商，在經歷了該公司特別動蕩的一年後，他即將辭職。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-07",
-      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+      "title": "2026年生技募資追蹤：Vivace完成1.4億美元E輪募資；Georgiamune獲9500萬美元B輪資金",
+      "summary": "Vivace完成1.4億美元E輪募資，Georgiamune也成功獲得9500萬美元B輪資金，展現生技市場活力。",
+      "source": "Fierce Biotech",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "這10家法國生醫新創公司有望引領未來醫療趨勢",
-      "summary": "盤點10家具備突破性技術的法國生醫新創，涵蓋前瞻醫療與創新療法，這些企業的發展將有潛力徹底改變未來疾病治療的面貌。",
+      "title": "這10家法國生醫新創公司，將形塑未來的醫療樣貌",
+      "summary": "盤點10家具備創新潛力的法國生醫新創，這些企業有望引領未來醫療技術的變革與發展。",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "法國持續穩居歐洲生醫產業募資重鎮",
-      "summary": "法國在歐洲生醫產業中扮演關鍵角色，憑藉完善的創新環境與投資動能，持續吸引大量資金挹注，穩坐歐洲生醫募資核心樞紐地位。",
-      "source": "PharmTech.com",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     }
   ]
