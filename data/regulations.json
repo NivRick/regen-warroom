@@ -1,50 +1,50 @@
 {
   "module": "regulation",
-  "updated": "2026-12-11T11:51:38.077092+00:00",
+  "updated": "2026-12-12T03:51:54.806852+00:00",
   "items": [
     {
+      "title": "生物製劑作業程序（SOPPs）",
+      "summary": "美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）內部人員執行業務時所遵循的標準作業程序與政策。",
+      "source": "FDA Biologics",
+      "date": "2026-12-11",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+      "lang": "zh-TW"
+    },
+    {
       "title": "生物製劑最新動態",
-      "summary": "帶您快速掌握美國食品藥物管理局（FDA）生物製劑評估與研究中心（CBER）的最新官方動態與政策發展。",
+      "summary": "掌握美國FDA生物製劑評估與研究中心（CBER）所發布的最新產業消息與法規動態。",
       "source": "FDA Biologics",
       "date": "2026-12-10",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑作業程序與政策（SOPPs）",
-      "summary": "解析美國FDA生物製劑評估與研究中心（CBER）內部人員執行審查與研究時所遵循的標準作業程序與政策規範。",
-      "source": "FDA Biologics",
-      "date": "2026-12-10",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "研究發現脂解作用是敗血症的關鍵保護因子與潛在治療標靶",
-      "summary": "研究顯示脂解作用是敗血症的重要保護因子，動物模型與電子病歷分析證實美國食品藥物管理局（FDA）已核准相關藥物具備治療潛力。",
+      "title": "研究發現：脂解作用是對抗敗血症的關鍵保護機制與潛在標靶",
+      "summary": "最新研究指出，脂解作用（lipolysis）在敗血症中扮演關鍵保護因子。透過動物模型與電子病歷分析，顯示現有獲美國食品藥物管理局（FDA）核准的藥物具備開發潛力。",
       "source": "GEN News",
       "date": "2026-12-10",
       "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
       "lang": "zh-TW"
     },
     {
-      "title": "皮膚細胞地圖繪製完成，有望成為對抗異位性皮膚炎與乾癬的新策略",
-      "summary": "研究團隊繪製出高解析度的的人類皮膚分子地圖，揭示了傳統顯微鏡無法看見的免疫微環境，可能藏有治療皮膚疾病的關鍵線索。",
+      "title": "皮膚細胞地圖繪製完成 助攻異位性皮膚炎與牛皮癬新療法",
+      "summary": "研究團隊成功繪製出人體皮膚的高解析度分子地圖，揭開過去顯微鏡下看不到的免疫微環境，這可能有助於找到治療濕疹與牛皮癬（psoriasis）的全新策略。",
       "source": "GEN News",
       "date": "2026-12-10",
       "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
       "lang": "zh-TW"
     },
     {
-      "title": "BioXtek LLC 違規案",
-      "summary": "美國FDA針對未經核准的新藥、未取得許可的生物製劑及生物製劑藥品許可證申請（BLA）相關違規事項進行警告。",
+      "title": "BioXtek LLC 公司 - 715478",
+      "summary": "涉及未經核准的新藥、未授權的生物製劑產品，以及生物製劑藥品許可證申請（BLA）的合規警示。",
       "source": "02/11/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
       "lang": "zh-TW"
     },
     {
-      "title": "Germaphobix 違規案",
-      "summary": "美國FDA針對醫療器材臨床試驗豁免（IDE）及上市前核准申請（PMA）相關法規遵循與違規事項進行稽查。",
+      "title": "Germaphobix 公司 - 720555",
+      "summary": "探討醫療器材試驗豁免（IDE）與上市前核准申請（PMA）相關法規與合規要求。",
       "source": "02/10/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
@@ -52,34 +52,58 @@
     },
     {
       "title": "生物相似藥產品資訊",
-      "summary": "提供美國FDA核准的生物相似藥（Biosimilar）及可互換性產品清單，幫助病患更容易取得高品質的醫療照護。",
+      "summary": "本頁面提供已核准的生物相似藥與可互換性生物製劑對照表，上市後有助於提高病患的醫療可近性。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
       "lang": "zh-TW"
     },
     {
-      "title": "水痘疫苗 VARIVAX",
-      "summary": "提供活性減毒水痘病毒疫苗（Varicella Virus Vaccine Live）的官方藥品核准資訊與相關細節。",
+      "title": "VARIVAX 水痘疫苗",
+      "summary": "提供活性減毒水痘病毒疫苗的產品核准與相關資訊。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
       "lang": "zh-TW"
     },
     {
-      "title": "Ageless Center of Regenerative & Wellness Medicine Inc. 等機構違規案",
-      "summary": "美國FDA針對人類細胞、組織暨細胞產品（HCT/Ps）的相關法規遵循與違規事項進行查核與警告。",
+      "title": "喬治亞州幹細胞中心等多家企業 - 703400",
+      "summary": "針對人類細胞、組織及細胞產品（HCT/Ps）的法規遵循與違規事項調查。",
       "source": "10/28/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
       "lang": "zh-TW"
     },
     {
-      "title": "麻疹、腮腺炎、德國麻疹及水痘混合疫苗 ProQuad",
-      "summary": "公布默沙東（Merck）旗下麻疹、腮腺炎、德國麻疹及水痘混合疫苗（MMRV）效力增修補充申請的核准函與最終核准標籤。",
+      "title": "ProQuad 麻腮風水痘四合一疫苗",
+      "summary": "默沙東（Merck）麻腮風水痘四合一疫苗效能增補案之官方核准函與最終核准標籤內容。",
       "source": "FDA Biologics",
       "date": "2026-12-07",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "AGC生醫全新橫濱廠區 積極接單多項細胞治療專案",
+      "summary": "AGC生醫旗下的橫濱最新廠房傳出捷報，已順利承接多個細胞治療（cell therapy）相關的委託開發與製造（CDMO）專案，持續擴大亞洲市場版圖。",
+      "source": "Market.us",
+      "date": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "AGC生醫新橫濱廠區 迎來多項細胞治療專案",
+      "summary": "CDMO大廠AGC生醫（AGC Biologics）位於日本橫濱的新廠區正式啟用，並成功吸引多項細胞治療（cell therapy）開發專案進駐，展現其在亞太區的產能佈局實力。",
+      "source": "BioSpace",
+      "date": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNREVfU3l3MTBNVklpS0Zub25DdUctNUdlUUI5Mzl5S3R2YWxCQjlFV3BCdDJicjhrbE1UNzZlV0VCUE9OaXlzd2RVN1FITW9zc3F1enNtWHdueG9VcnREZUFPYkhQWEpTSHoyNEh1VDVra3BSX1M2NTRzR2d1WlQyb3V2dmszbzljZ1NPdjZKcTk0OW9oZnNOOV9rTDZGdkU3OXV6clljOEhuZ3ZybUNKQnJ3YWM?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "亞太地區2026年首次核准清單總覽",
+      "summary": "本文盤點預計於2026年在亞太地區首次獲得藥證核准的創新療法與醫藥產品清單，為生醫產業投資人與生技公司提供未來市場的重要趨勢指標。",
+      "source": "BioPharma APAC",
+      "date": "2026-11-14",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
       "lang": "zh-TW"
     }
   ]
