@@ -1,125 +1,109 @@
 {
   "module": "funding",
-  "updated": "2026-12-12T03:52:07.732290+00:00",
+  "updated": "2026-12-12T12:02:07.542606+00:00",
   "items": [
     {
       "title": "國會通過臨時撥款法案，精簡版醫療包裹方案內容解析",
-      "summary": "美國參議院通過了一項短期政府撥款法案，排除了重大的跨黨派醫療方案，改為將部分健康相關措施延長三個月。",
+      "summary": "美國參議院通過了一項短期政府撥款法案，排除了重大的兩黨醫療改革方案，改為將部分關鍵醫療專案延長三個月。",
       "source": "STAT News",
       "date": "2026-12-12",
       "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "BioNTech與創辦人新創公司合作破局",
-      "summary": "生技大廠BioNTech決定不再與共同創辦人的新創公司Arife共享信使核糖核酸（mRNA）技術，讓該新創的未來發展充滿變數。",
+      "title": "BioNTech與創辦人新創公司的合作計畫宣告破局",
+      "summary": "生技大廠BioNTech決定不再與創辦人的新創公司Arife共享信使核糖核酸（mRNA）技術，這讓該新創的未來發展充滿變數。",
       "source": "STAT News",
       "date": "2026-12-11",
       "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "Pharmalittle：英國藥品回扣政策、諾沃諾德高層異動等生醫焦點",
-      "summary": "英國正考慮削減藥廠對國民保健署（NHS）的藥品回扣，以換取更多的產業投資，同時業界也關注諾和諾德（Novo Nordisk）的領導層調整。",
+      "title": "業界快訊：英國藥價回扣政策調整與諾沃諾德高層人事變動",
+      "summary": "英國正考慮削減藥廠對國民保健署（NHS）的藥價回扣，藉此換取藥廠擴大在當地的投資。",
       "source": "STAT News",
       "date": "2026-12-11",
       "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "Niroda Therapeutics獲巨額募資，挑戰Vertex非鴉片類止痛藥市場",
-      "summary": "專注於開發非鴉片類止痛新藥的生技公司Niroda Therapeutics於週五正式成立，帶著巨額資金準備迎戰競爭對手。",
+      "title": "Niroda Therapeutics獲1.95億美元資金成立，開發新型止痛藥挑戰Vertex",
+      "summary": "專注於開發非鴉片類止痛藥的新創生技公司Niroda Therapeutics於週五正式亮相，企圖挑戰藥廠Vertex的市場地位。",
       "source": "STAT News",
       "date": "2026-12-11",
       "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "醫療保健執行長薪酬大增19%，高管總共抱走43億美元",
-      "summary": "醫療保健產業高管賺取了龐大個人財富，其中有六位高階主管的年薪突破一億美元，推動整體薪酬水準顯著跳升。",
+      "title": "醫療保健執行長薪酬大漲19%，高階主管總計帶走43億美元",
+      "summary": "醫療保健產業高層賺進巨額個人財富，其中有6位主管的年薪突破1億美元。",
       "source": "STAT News",
       "date": "2026-12-11",
       "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "OrbiMed支持的Pinnacle完成反向併購，諾和基金會迎來新執行長",
-      "summary": "Pinnacle與Artiva的結合為生技業反向併購熱潮再添一筆，同時Alumis傳出裁員，MBX則在資本市場傳出捷報。",
+      "title": "OrbiMed支持的Pinnacle透過反向併購上市，諾沃基金任命新執行長",
+      "summary": "Pinnacle與Artiva的結合為生技界反向併購再添熱潮；同時Alumis傳出裁員，MBX則在資本市場傳出捷報。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
       "lang": "zh-TW"
     },
     {
-      "title": "表觀遺傳學公司Epicrispr透過特殊目的收購公司（SPAC）上市",
-      "summary": "這筆交易將為這家新創公司注入2.02億美元資金，用於推進針對常見肌肉萎縮症的單次基因療法臨床開發。",
+      "title": "表觀遺傳學公司Epicrispr將透過特殊目的收購公司（SPAC）上市",
+      "summary": "這筆交易將為該新創公司注入2.02億美元資金，用以推進針對常見肌肉失養症的一次性基因療法。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
       "lang": "zh-TW"
     },
     {
-      "title": "本週圖表解析：生醫產業併購與首次公開募股（IPO）年度總結",
-      "summary": "儘管下半年市場放緩，2026年企業併購支出仍創下七年新高，展現生醫投資市場的韌性與回報。",
+      "title": "本週圖表專題：生醫產業併購與首次公開募股（IPO）年度回顧",
+      "summary": "儘管下半年市場放緩，但2026年企業併購支出仍創下七年來的最高紀錄，苦守寒窯的新創公司終於迎來收成期。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
       "lang": "zh-TW"
     },
     {
-      "title": "Voyager因臨床試驗結果不如預期，決定終止阿茲海默症tau蛋白新藥開發",
-      "summary": "Voyager的tau蛋白標靶抗體新藥VY7523未能有效延緩腦部病變，迫使公司宣佈停止該項目的後續開發。",
+      "title": "Voyager因臨床結果不如預期，決定終止阿茲海默症tau蛋白新藥開發",
+      "summary": "Voyager的tau蛋白標靶抗體新藥「VY7523」未能有效減緩腦部病變，迫使公司宣佈停止該項目的後續開發。",
       "source": "BioPharma Dive",
       "date": "2026-12-10",
       "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
       "lang": "zh-TW"
     },
     {
-      "title": "Dianthus自體免疫新藥潛力受矚目，Cytokinetics因合作案股價下跌",
-      "summary": "最新研究數據顯示，Dianthus的自體免疫療法療效可能超越Argenx的熱門藥物，市場競爭備受關注。",
+      "title": "Dianthus挑戰Argenx自體免疫療法；Cytokinetics因合作案導致股價下跌",
+      "summary": "最新研究顯示，Dianthus的自體免疫療法療效可能超越備受關注的Argenx藥物，同時生技市場也關注其他合作案的最新動態。",
       "source": "BioPharma Dive",
       "date": "2026-12-10",
       "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
       "lang": "zh-TW"
     },
     {
-      "title": "賽諾菲（Sanofi）啟動研發大重整，宣佈大幅精簡藥物開發管線",
-      "summary": "賽諾菲計畫砍掉約五分之一的臨床研究，不再投資常見腦部疾病，並加速特定核心項目的推進。",
+      "title": "賽諾菲（Sanofi）啟動研發重整，大幅精簡新藥開發管線",
+      "summary": "該公司決定大砍約五分之一的臨床研究項目，不再投資常見腦部疾病，並計畫加速核心藥物的開發進程。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
       "lang": "zh-TW"
     },
     {
-      "title": "聚焦代謝功能障礙相關脂肪性肝炎（MASH）新藥，全新基因療法生技公司亮麗登場",
-      "summary": "Source Bio推出一款能持久提升FGF21荷爾蒙濃度的基因療法，搶攻MASH治療市場。",
+      "title": "聚焦代謝性脂肪肝炎（MASH），新型基因療法生技公司亮眼登場",
+      "summary": "Source Bio推出一款基因療法，能持久提升FGF21荷爾蒙濃度，該標靶目前也是其他三家生技公司積極搶進的熱門領域。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
       "lang": "zh-TW"
     },
     {
-      "title": "羅氏（Roche）大手筆收購多發性硬化症新創Progentos，交易金額上看逾14億美元",
-      "summary": "這起潛在總金額達14.5億美元的併購案，延續了羅氏今年下半年積極出手收購的佈局策略。",
+      "title": "羅氏（Roche）擬砸逾十億美元收購多發性硬化症新藥公司Progentos",
+      "summary": "這起潛在交易金額高達14.5億美元的收購案，延續了羅氏在今年下半年積極進行企業併購的市場趨勢。",
       "source": "BioPharma Dive",
       "date": "2026-12-09",
       "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "2026生技募資追蹤：Priothera完成9,000萬美元B輪募資，全力推進急性 myeloid 白血病（AML）第三期臨床",
-      "summary": "Priothera成功募得9,000萬美元B輪資金，將用於支持其急性 myeloid 白血病（AML）藥物的第三期臨床試驗。",
-      "source": "Fierce Biotech",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "引領未來醫學趨勢：這10家法國生技新創備受矚目",
-      "summary": "盤點10家具備潛力的法國生技新創公司，其創新技術有望形塑未來醫療產業的面貌。",
-      "source": "Labiotech.eu",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
       "lang": "zh-TW"
     }
   ]
