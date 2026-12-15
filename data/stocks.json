@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T08:08:15.399761+00:00",
+  "updated": "2026-12-15T16:21:43.977099+00:00",
   "stocks": [
+    {
+      "code": "1784",
+      "name": "訊聯",
+      "tier": "上游",
+      "close": "44.30",
+      "change": "-0.05",
+      "change_pct": -0.11,
+      "date": "115/12/15",
+      "market": "OTC"
+    },
     {
       "code": "4170",
       "name": "鑫品生醫",
@@ -20,6 +30,26 @@
       "change_pct": -6.89,
       "date": "115/12/15",
       "market": "ESB"
+    },
+    {
+      "code": "6461",
+      "name": "益得",
+      "tier": "上游",
+      "close": "25.10",
+      "change": "-0.40",
+      "change_pct": -1.57,
+      "date": "115/12/15",
+      "market": "OTC"
+    },
+    {
+      "code": "6712",
+      "name": "長聖",
+      "tier": "上游",
+      "close": "138.00",
+      "change": "+0.50",
+      "change_pct": 0.36,
+      "date": "115/12/15",
+      "market": "OTC"
     },
     {
       "code": "6794",
@@ -92,6 +122,16 @@
       "market": "ESB"
     },
     {
+      "code": "6986",
+      "name": "和迅",
+      "tier": "上游",
+      "close": "29.80",
+      "change": "-0.95",
+      "change_pct": -3.09,
+      "date": "115/12/15",
+      "market": "OTC"
+    },
+    {
       "code": "6748",
       "name": "亞果生醫",
       "tier": "中游",
@@ -132,6 +172,26 @@
       "market": "TWSE"
     },
     {
+      "code": "3118",
+      "name": "進階",
+      "tier": "下游",
+      "close": "28.60",
+      "change": "-0.75",
+      "change_pct": -2.56,
+      "date": "115/12/15",
+      "market": "OTC"
+    },
+    {
+      "code": "3224",
+      "name": "三顧",
+      "tier": "下游",
+      "close": "29.95",
+      "change": "+0.05",
+      "change_pct": 0.17,
+      "date": "115/12/15",
+      "market": "OTC"
+    },
+    {
       "code": "6550",
       "name": "北極星藥",
       "tier": "下游",
@@ -140,6 +200,16 @@
       "change_pct": 9.93,
       "date": "115/12/14",
       "market": "TWSE"
+    },
+    {
+      "code": "6662",
+      "name": "樂斯科",
+      "tier": "下游",
+      "close": "28.05",
+      "change": "-0.05",
+      "change_pct": -0.18,
+      "date": "115/12/15",
+      "market": "OTC"
     },
     {
       "code": "6814",

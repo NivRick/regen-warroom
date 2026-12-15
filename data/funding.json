@@ -1,106 +1,90 @@
 {
   "module": "funding",
-  "updated": "2026-12-15T08:07:38.923352+00:00",
+  "updated": "2026-12-15T16:20:44.898353+00:00",
   "items": [
     {
-      "title": "生醫快訊：傳阿斯特捷利康將收購Rhythm、英國發布mRNA癌症療法新規等產業動態",
-      "summary": "阿斯特捷利康（AstraZeneca）正洽談收購Rhythm Pharmaceuticals，此舉將有助於強化其減肥用GLP-1藥物的開發布局。",
+      "title": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
       "source": "STAT News",
-      "date": "2026-12-14",
-      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "Cabaletta Bio自體免疫疾病臨床試驗傳出患者死亡，暫停嵌合抗原受體T細胞療法（CAR-T）試驗",
-      "summary": "一名自體免疫疾病患者在接受Cabaletta Bio的嵌合抗原受體T細胞療法（CAR-T）後不幸死亡，為該療法的安全性再添隱憂。",
+      "title": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+      "summary": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio.",
       "source": "STAT News",
-      "date": "2026-12-14",
-      "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
+      "date": "2026-12-15",
+      "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "Oruka乾癬新藥展現一年僅需注射一次的潛力，市場反應極佳",
-      "summary": "最新臨床數據超越華爾街預期及艾伯維（AbbVie）暢銷生物製劑Skyrizi的水準，推升Oruka的市場氣勢。",
+      "title": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
+      "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments",
+      "source": "STAT News",
+      "date": "2026-12-15",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie&rsquo;s blockbuster biologic Skyrizi, lifting Oruka&rsquo;s market value past $7 billion.",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
       "lang": "zh-TW"
     },
     {
-      "title": "患者不幸過世，Cabaletta暫停自體免疫細胞療法臨床測試",
-      "summary": "這起事件對細胞療法領域是一大打擊，該領域近期已有多項計畫因嚴重的安全性考量而放慢腳步。",
+      "title": "Cabaletta halts testing of autoimmune 細胞治療 after patient death",
+      "summary": "The news represents the latest big setback for a field that&rsquo;s now seen several programs slowed by serious safety concerns.",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年美國血液學會年會（ASH）：Carvykti優勢顯現、Disc蓄勢待發及Jakafi接班人選",
-      "summary": "分析師對基利德藥物能否挑戰領先的多發性骨髓瘤細胞療法抱持觀望，同時多款新藥與接班產品也備受業界關注。",
+      "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
+      "summary": "Some analysts came away from ASH skeptical a Gilead drug can compete with the leading multiple myeloma 細胞治療. Meanwhile, a few emerging medicines could change how myelofibrosis is treated.",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
       "lang": "zh-TW"
     },
     {
-      "title": "從風險到就緒：在藥證申請前建立安全性實證",
-      "summary": "探討早期風險評估如何協助細胞與基因療法（CGT）開發商，有效避免主管機關審查延遲。",
+      "title": "From risk to readiness: Building safety evidence before submission",
+      "summary": "How early risk assessments can help cell and 基因療法 developers avoid regulatory delays.",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國血液學會年會（ASH）亮點：Incyte新藥表現亮眼、糞便移植奏效及前NIH院長柯林斯發言",
-      "summary": "血液學會年會釋出多項重要數據，包括Incyte治療骨髓纖維化新藥展現潛力、糞便移植的意外療效，以及對研究資金的關切。",
-      "source": "STAT News",
-      "date": "2026-12-13",
-      "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "美國血液學會年會（ASH）熱議：Beam鐮刀型紅血球疾病療法備受期待，多發性骨髓瘤治療現曙光",
-      "summary": "血液學會年會開幕即傳捷報，Beam的鐮刀型紅血球疾病療法數據亮眼，並引發多發性骨髓瘤是否有機會治癒的熱烈討論。",
-      "source": "STAT News",
-      "date": "2026-12-12",
-      "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "奧比麥德（OrbiMed）背書的 Pinnacle 進行反向併購；諾沃基金（Novo Foundation）任命新執行長",
-      "summary": "Pinnacle 與 Artiva 的結合為生技業反向併購再添熱潮。另一方面，Alumis 傳出裁員，而 MBX 則取得佳績。",
+      "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+      "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
       "lang": "zh-TW"
     },
     {
-      "title": "表觀遺傳學公司 Epicrispr 將透過特殊目的收購公司（SPAC）管道上市",
-      "summary": "這筆交易將為這家新創公司挹注 2.02 億美元資金，用於推進治療常見肌肉失養症的一次性基因療法。",
+      "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+      "summary": "The deal will stock the startup with $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy.",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
       "lang": "zh-TW"
     },
     {
-      "title": "本週圖表專欄：生技產業年度併購與首次公開募股（IPO）總結",
-      "summary": "儘管下半年有所放緩，2026 年的企業併購支出仍創下七年來的新高，同時耐心等待的新創公司也迎來豐碩成果。",
+      "title": "This week in charts: the year in biotech M&A and IPOs",
+      "summary": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups that waited out the sector&rsquo;s downturn.",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年生技募資追蹤：Priothera 獲得 9000 萬美元 B 輪募資以支持急性 myeloid 白血病（AML）第三期臨床試驗",
-      "summary": "Priothera 成功募得 9000 萬美元 B 輪資金，全力推進急性 myeloid 白血病（AML）的第三期臨床試驗。",
-      "source": "Fierce Biotech",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "這 10 家法國生技新創公司，將形塑未來的醫療面貌",
-      "summary": "盤點 10 家最具潛力的法國生技新創，它們的創新技術有望引領未來醫療產業的新趨勢。",
+      "title": "These 10 french biotech startups could shape tomorrow’s medicine",
+      "summary": "hape tomorrow’s medicine Labiotech.eu",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
