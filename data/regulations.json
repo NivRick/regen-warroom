@@ -1,50 +1,50 @@
 {
   "module": "regulation",
-  "updated": "2026-12-14T10:20:27.556559+00:00",
+  "updated": "2026-12-15T08:07:25.629845+00:00",
   "items": [
     {
-      "title": "生物製劑作業程序（SOPPs）",
-      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）內部人員執行業務時所遵循的標準作業程序與政策。",
+      "title": "生物製劑標準作業程序與政策（SOPPs）",
+      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）員工執行業務時所遵循的標準作業程序與政策。",
       "source": "FDA Biologics",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
+      "title": "OTP 準則網路研討會：細胞與基因治療產品的效價保證",
+      "summary": "FDA CBER 治療產品辦公室（OTP）將於 12 月舉辦線上公開研討會，探討細胞與基因治療產品的效價保證。",
+      "source": "12/10/2026",
+      "date": "2026-12-14",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
+      "lang": "zh-TW"
+    },
+    {
       "title": "生物製劑最新動態",
-      "summary": "掌握美國FDA生物製劑評估暨研究中心（CBER）所發布的最新產業消息與法規動態。",
+      "summary": "提供美國食品藥物管理局生物製劑評估暨研究中心（CBER）發布的最新產業消息與動態。",
       "source": "FDA Biologics",
       "date": "2026-12-10",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "研究發現：脂解作用是敗血症的關鍵保護因子與新藥標靶",
-      "summary": "最新研究指出，脂解作用在敗血症中扮演重要的保護角色。透過動物模型與電子病歷分析，有望為美國食品藥物管理局（FDA）已核准藥物開發出全新的治療標靶。",
+      "title": "研究發現脂肪分解是敗血症的關鍵保護因子與潛在治療標靶",
+      "summary": "最新研究指出，脂肪分解在敗血症中扮演關鍵保護角色。動物實驗與電子病歷分析顯示，這有望成為未來的新藥開發標靶。",
       "source": "GEN News",
       "date": "2026-12-10",
       "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
       "lang": "zh-TW"
     },
     {
-      "title": "皮膚細胞地圖繪製完成，有望為異位性皮膚炎與乾癬提供新療法",
-      "summary": "研究團隊成功繪製出人體皮膚的高解析度分子地圖，揭開過去在顯微鏡下看不見的免疫微環境，這項發現未來可望成為對抗濕疹與乾癬等皮膚疾病的潛在治療策略。",
-      "source": "GEN News",
-      "date": "2026-12-10",
-      "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "BioXtek LLC 公司違規信函 - 715478",
-      "summary": "涉及未經核准的新藥、未取得許可的生物製劑，以及生物製劑藥品許可證申請（BLA）相關違規事項。",
+      "title": "BioXtek LLC 公司法規警示",
+      "summary": "涉及未經核准的新藥、未取得許可的生物製劑產品，以及生物製劑藥證申請（BLA）相關合規問題。",
       "source": "02/11/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
       "lang": "zh-TW"
     },
     {
-      "title": "Germaphobix 公司違規信函 - 720555",
-      "summary": "涉及醫療器材臨床試驗豁免（IDE）以及上市前核准申請（PMA）的相關法規遵循問題。",
+      "title": "Germaphobix 公司法規警示",
+      "summary": "涉及試用醫療器材免責條款（IDE）以及醫療器材上市前核准申請（PMA）的相關法規遵循與違規事項。",
       "source": "02/10/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
@@ -52,58 +52,42 @@
     },
     {
       "title": "生物相似藥產品資訊",
-      "summary": "提供已核准的生物相似藥與可互換性藥品清單，上市後有助於患者取得更好的醫療照護資源。",
+      "summary": "本頁面包含已核准的生物相似藥與可互換性產品清單，上市後有助於提升患者取得醫療照護的可近性。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
       "lang": "zh-TW"
     },
     {
-      "title": "水痘疫苗 VARIVAX",
-      "summary": "提供活性減毒水痘病毒疫苗的產品核准與相關資訊。",
+      "title": "水痘疫苗（VARIVAX）",
+      "summary": "提供活性減毒水痘病毒疫苗的產品核准資訊與相關審查細節。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
       "lang": "zh-TW"
     },
     {
-      "title": "喬治亞州幹細胞中心等相關機構違規信函 - 703400",
-      "summary": "針對人類細胞、組織暨細胞產品（HCT/Ps）的法規遵循與製程違規稽查紀錄。",
+      "title": "喬治亞州幹細胞中心法規警示",
+      "summary": "針對人類細胞、組織及細胞產品（HCT/Ps）的相關法規遵循狀況與違規偏差事項進行查核與警示。",
       "source": "10/28/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
       "lang": "zh-TW"
     },
     {
-      "title": "麻腮風水痘四合一疫苗 ProQuad",
-      "summary": "默沙東（Merck）麻腮風水痘四合一活性減毒疫苗療效補充申請之核准函與最終核准仿單。",
-      "source": "FDA Biologics",
-      "date": "2026-12-07",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "AGC生醫橫濱新廠擴大營運，搶攻細胞治療商機",
-      "summary": "AGC Biologics位於日本橫濱的全新設施正式投入營運，並已順利承接多項細胞治療開發案，展現其在亞太區強大的代工實力。",
+      "title": "AGC Biologics 全新橫濱廠區正式承接多項細胞治療專案",
+      "summary": "AGC Biologics 持續擴充位在亞洲的產能，其全新的橫濱廠區已成功吸引並承接多項細胞治療相關的開發專案。",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC生醫橫濱新廠迎來多項細胞治療專案",
-      "summary": "生醫委託開發暨製造組織（CDMO）大廠AGC Biologics的日本橫濱新廠傳出捷報，近期成功引進多項細胞治療合作專案，持續擴大亞洲市場佈局。",
-      "source": "BioSpace",
+      "title": "AGC Biologics 迎來多項細胞治療專案進駐全新橫濱廠區",
+      "summary": "全球委託開發暨製造機構（CDMO）大廠 AGC Biologics 宣布，其位於日本的全新橫濱廠區已正式迎來多項細胞治療開發專案。",
+      "source": "GlobeNewswire",
       "date": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNREVfU3l3MTBNVklpS0Zub25DdUctNUdlUUI5Mzl5S3R2YWxCQjlFV3BCdDJicjhrbE1UNzZlV0VCUE9OaXlzd2RVN1FITW9zc3F1enNtWHdueG9VcnREZUFPYkhQWEpTSHoyNEh1VDVra3BSX1M2NTRzR2d1WlQyb3V2dmszbzljZ1NPdjZKcTk0OW9oZnNOOV9rTDZGdkU3OXV6clljOEhuZ3ZybUNKQnJ3YWM?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "2026年亞太區首度核准藥物完整清單出爐",
-      "summary": "本文盤點預計於2026年在亞太地區首次獲得藥證核准的創新藥物與療法完整名單，助您精準掌握未來生醫市場的關鍵商機與法規動向。",
-      "source": "BioPharma APAC",
-      "date": "2026-11-14",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1ltc3VBRGl0ODljazdpWDVhSnl6dEJrUldGOF9JMURpaUZjejJ3eXRmcnpEY2JDU2Vjb1YweVVhSldEWGl6QlRxSEdVdmNMeVYxeWNiV1hzZnFzSXBNVkU4MkF0a0liTkVtcVoyR3prUllwVjRTQTFWYlBOeTBSRm1fQWFfUTBCV0NXSnFmbkZqSF9kU3Y2aF9Qbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
       "lang": "zh-TW"
     }
   ]

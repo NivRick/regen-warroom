@@ -1,122 +1,106 @@
 {
   "module": "funding",
-  "updated": "2026-12-14T10:20:45.699723+00:00",
+  "updated": "2026-12-15T08:07:38.923352+00:00",
   "items": [
     {
-      "title": "From risk to readiness: Building safety evidence before submission",
-      "summary": "How early risk assessments can help cell and 基因療法 developers avoid regulatory delays.",
+      "title": "生醫快訊：傳阿斯特捷利康將收購Rhythm、英國發布mRNA癌症療法新規等產業動態",
+      "summary": "阿斯特捷利康（AstraZeneca）正洽談收購Rhythm Pharmaceuticals，此舉將有助於強化其減肥用GLP-1藥物的開發布局。",
+      "source": "STAT News",
+      "date": "2026-12-14",
+      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Cabaletta Bio自體免疫疾病臨床試驗傳出患者死亡，暫停嵌合抗原受體T細胞療法（CAR-T）試驗",
+      "summary": "一名自體免疫疾病患者在接受Cabaletta Bio的嵌合抗原受體T細胞療法（CAR-T）後不幸死亡，為該療法的安全性再添隱憂。",
+      "source": "STAT News",
+      "date": "2026-12-14",
+      "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Oruka乾癬新藥展現一年僅需注射一次的潛力，市場反應極佳",
+      "summary": "最新臨床數據超越華爾街預期及艾伯維（AbbVie）暢銷生物製劑Skyrizi的水準，推升Oruka的市場氣勢。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-14",
+      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "患者不幸過世，Cabaletta暫停自體免疫細胞療法臨床測試",
+      "summary": "這起事件對細胞療法領域是一大打擊，該領域近期已有多項計畫因嚴重的安全性考量而放慢腳步。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-14",
+      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "2026年美國血液學會年會（ASH）：Carvykti優勢顯現、Disc蓄勢待發及Jakafi接班人選",
+      "summary": "分析師對基利德藥物能否挑戰領先的多發性骨髓瘤細胞療法抱持觀望，同時多款新藥與接班產品也備受業界關注。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-14",
+      "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "從風險到就緒：在藥證申請前建立安全性實證",
+      "summary": "探討早期風險評估如何協助細胞與基因療法（CGT）開發商，有效避免主管機關審查延遲。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-      "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+      "title": "美國血液學會年會（ASH）亮點：Incyte新藥表現亮眼、糞便移植奏效及前NIH院長柯林斯發言",
+      "summary": "血液學會年會釋出多項重要數據，包括Incyte治療骨髓纖維化新藥展現潛力、糞便移植的意外療效，以及對研究資金的關切。",
       "source": "STAT News",
       "date": "2026-12-13",
       "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
-      "summary": "The ASH meeting kicked off with promising data on Beam's sickle 細胞治療 and a debate over whether multiple myeloma might be considered curable.",
+      "title": "美國血液學會年會（ASH）熱議：Beam鐮刀型紅血球疾病療法備受期待，多發性骨髓瘤治療現曙光",
+      "summary": "血液學會年會開幕即傳捷報，Beam的鐮刀型紅血球疾病療法數據亮眼，並引發多發性骨髓瘤是否有機會治癒的熱烈討論。",
       "source": "STAT News",
       "date": "2026-12-12",
       "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
-      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay",
-      "source": "STAT News",
-      "date": "2026-12-12",
-      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-      "summary": "BioNTech is no longer going to share 信使RNA（mRNA） technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
-      "source": "STAT News",
-      "date": "2026-12-11",
-      "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
-      "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
-      "source": "STAT News",
-      "date": "2026-12-11",
-      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
-      "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
-      "source": "STAT News",
-      "date": "2026-12-11",
-      "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-      "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
+      "title": "奧比麥德（OrbiMed）背書的 Pinnacle 進行反向併購；諾沃基金（Novo Foundation）任命新執行長",
+      "summary": "Pinnacle 與 Artiva 的結合為生技業反向併購再添熱潮。另一方面，Alumis 傳出裁員，而 MBX 則取得佳績。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
       "lang": "zh-TW"
     },
     {
-      "title": "表觀遺傳學公司 Epicrispr 將透過特殊目的收購公司（SPAC）合併上市",
-      "summary": "這筆交易將為這家新創公司注入 2.02 億美元資金，用於推進針對常見型肌失養症的一劑型基因療法。",
+      "title": "表觀遺傳學公司 Epicrispr 將透過特殊目的收購公司（SPAC）管道上市",
+      "summary": "這筆交易將為這家新創公司挹注 2.02 億美元資金，用於推進治療常見肌肉失養症的一次性基因療法。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
       "lang": "zh-TW"
     },
     {
-      "title": "本週圖表專欄：生技產業併購與首次公開募股（IPO）的年度回顧",
-      "summary": "儘管下半年有所放緩，2026 年生技公司的併購支出仍創下七年來的新高，同時也讓有耐心的早期新創公司迎來豐碩成果。",
+      "title": "本週圖表專欄：生技產業年度併購與首次公開募股（IPO）總結",
+      "summary": "儘管下半年有所放緩，2026 年的企業併購支出仍創下七年來的新高，同時耐心等待的新創公司也迎來豐碩成果。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
       "lang": "zh-TW"
     },
     {
-      "title": "臨床數據不如預期！Voyager 決定終止開發針對阿茲海默症的 tau 蛋白標靶藥物",
-      "summary": "Voyager 的 tau 蛋白標靶抗體「VY7523」未能減緩大腦病變的生長，迫使公司不得不中斷開發計畫。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-10",
-      "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "Dianthus 挑戰 Argenx 備受矚目；Cytokinetics 因合作協議股價重挫",
-      "summary": "最新研究結果讓分析師認為 Dianthus 的自體免疫療法可能優於備受關注的 Argenx 藥物，而其他消息則牽動生技股表現。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-10",
-      "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "賽諾菲（Sanofi）啟動研發大重整，大砍旗下新藥開發管線",
-      "summary": "該公司將大砍約五分之一的臨床研究，不再對常見腦部疾病進行新投資，並計畫加速中國市場的發展。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-09",
-      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "2026 年生技募資追蹤：Priothera 完成 9,000 萬美元 B 輪募資，全力推進急性骨髓性白血病（AML）第三期臨床試驗",
-      "summary": "Priothera 成功募得 9,000 萬美元 B 輪資金，將全力支持急性骨髓性白血病（AML）的第三期臨床試驗。",
+      "title": "2026年生技募資追蹤：Priothera 獲得 9000 萬美元 B 輪募資以支持急性 myeloid 白血病（AML）第三期臨床試驗",
+      "summary": "Priothera 成功募得 9000 萬美元 B 輪資金，全力推進急性 myeloid 白血病（AML）的第三期臨床試驗。",
       "source": "Fierce Biotech",
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "這 10 家法國生技新創公司，將形塑未來醫療的新面貌",
-      "summary": "盤點 10家具備潛力的法國生技新創，牠們的創新技術有望引領未來醫療發展趨勢。",
+      "title": "這 10 家法國生技新創公司，將形塑未來的醫療面貌",
+      "summary": "盤點 10 家最具潛力的法國生技新創，它們的創新技術有望引領未來醫療產業的新趨勢。",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
