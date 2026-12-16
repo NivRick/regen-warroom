@@ -1,114 +1,106 @@
 {
   "module": "funding",
-  "updated": "2026-12-16T04:55:46.390157+00:00",
+  "updated": "2026-12-16T10:02:38.204453+00:00",
   "items": [
     {
-      "title": "STAT+專欄：美國血液學會年會亮點：阿斯特捷利康力推嵌合抗原受體T細胞療法（CAR-T）潛能，諾沃急性鐮刀型紅血球貧血症新藥展現潛力",
-      "summary": "年度最大血液學醫學會議重要成果發表，聚焦阿斯特捷利康的CAR-T療法佈局及諾沃的新藥臨床進展。",
+      "title": "STAT+：ASH 亮點：阿斯特捷利康旨在幫助 CAR-T細胞療法 發揮其潛力，Novo 鐮狀細胞藥物顯示出前景",
+      "summary": "年度最大血液學會議的亮點。",
       "source": "STAT News",
       "date": "2026-12-15",
       "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：參議員桑德斯計畫利用美國食品藥物管理局（FDA）撥款法案，強推藥價調降與機構改革",
-      "summary": "美國參議員桑德斯積極運作，計畫透過FDA預算審查機制，實施藥價改革並重組該監管機構。",
+      "title": "STAT+：伯尼桑德斯計劃利用 美國食藥局（FDA） 資助法案推動藥品降價和機構改革",
+      "summary": "桑德斯計劃推動 美國食藥局（FDA） 改革並降低藥品價格。",
       "source": "STAT News",
       "date": "2026-12-15",
       "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：聯邦醫療保險（Medicare）減重藥物試辦計畫五個月燒掉近9億美元，吸引110萬名銀髮族",
-      "summary": "美國政府推出Medicare減重藥物試辦計畫，短短數月吸引百萬長者參與，面臨高額財政支出壓力。",
+      "title": "STAT+：Medicare 的肥胖藥物試驗在五個月內耗資近 9 億美元，吸引了 110 萬名老年人",
+      "summary": "政府預計將斥資數十億美元在醫療保險試點計劃中提供減肥藥物。",
       "source": "STAT News",
       "date": "2026-12-15",
       "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：生醫短訊：我們正在關注阿斯特捷利康收購Rhythm、百施特美（BMS）臨床受挫等產業動態",
-      "summary": "阿斯特捷利康宣布以101億美元天價，收購專攻罕見肥胖症藥物的Rhythm製藥，擴大罕見疾病市場版圖。",
+      "title": "STAT+：Pharmalittle：我們正在閱讀有關阿斯特捷利康收購 Rhythm、百時美施貴寶遭遇挫折等的報道",
+      "summary": "阿斯特捷利康同意以 101 億美元收購 Rhythm Pharmaceuticals，該公司生產治療罕見肥胖症的藥物",
       "source": "STAT News",
       "date": "2026-12-15",
       "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：阿斯特捷利康砸101億美元現金收購Rhythm製藥",
-      "summary": "阿斯特捷利康斥巨資買下罕見肥胖症新藥開發商Rhythm，持續擴充旗下罕見疾病產品線。",
+      "title": "STAT+：阿斯特捷利康將以 10.1B 美元預付款收購 Rhythm Pharmaceuticals",
+      "summary": "阿斯特捷利康 (AstraZeneca) 斥資 101 億美元收購了治療罕見肥胖症藥物的製造商 Rhythm Pharmaceuticals，以擴大其罕見疾病產品組合。",
       "source": "STAT News",
       "date": "2026-12-15",
       "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：研究人員利用人工智慧（AI）審查百萬篇論文，諾貝爾獎得主的研究成果遭質疑",
-      "summary": "AI篩查發現數百篇同行評審論文涉嫌造假，數據疑似由亂數產生器偽裝成真實實驗結果，引發學術震撼。",
-      "source": "STAT News",
-      "date": "2026-12-15",
-      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "阿斯特捷利康斥資100億美元收購Rhythm，全力押注罕見疾病市場",
-      "summary": "這項大型併購案讓阿斯特捷利康繼2020年收購亞力士藥廠（Alexion）後再添利器，預估每年可帶來超過5億美元營收。",
+      "title": "阿斯特捷利康 (AstraZeneca) 以 10B 美元收購 Rhythm，加倍押注罕見疾病",
+      "summary": "高層在電話會議上表示，此次收購為阿斯特捷利康帶來了藥品特許經營權，該特許經營權建立在 2020 年收購 Alexion 的基礎上，年銷售額可能超過 50 億美元。",
       "source": "BioPharma Dive",
       "date": "2026-12-15",
       "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
       "lang": "zh-TW"
     },
     {
-      "title": "Oruka乾癬新藥展現「一年打一次」的潛力，股價大漲迎來重大勝利",
-      "summary": "最新臨床數據超越華爾街預期，表現甚至媲美艾伯維（AbbVie）的重磅生物製劑Skyrizi，激勵Oruka股價飆升。",
+      "title": "Oruka 打出“本壘打”，銀屑病藥物顯示出每年一次給藥的潛力",
+      "summary": "新的研究結果超出了華爾街的預期以及艾伯維重磅生物製劑 Skyrizi 的相關基準，使 Oruka 的市值突破了 70 億美元。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
       "lang": "zh-TW"
     },
     {
-      "title": "因患者死亡，Cabaletta暫停自體免疫細胞療法臨床試驗",
-      "summary": "此事件為近期細胞治療領域再添重大挫折，顯示該領域的臨床開發正因嚴重的安全性疑慮而頻頻受阻。",
+      "title": "Cabaletta 在患者死亡後停止了自身免疫細胞療法的測試",
+      "summary": "這項消息代表了該領域的最新重大挫折，目前該領域的多個項目因嚴重的安全問題而放緩。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
       "lang": "zh-TW"
     },
     {
-      "title": "ASH 2026年會觀察：Carvykti優勢、Disc再出發及Jakafi接班人",
-      "summary": "分析師對Gilead藥物能否挑戰多發性骨髓瘤細胞治療龍頭持保留態度，同時多款新興醫藥產品備受關注。",
+      "title": "美國血液學會年會（ASH）觀察：Carvykti優勢穩固、Disc蓄勢待發及Jakafi接班人崛起",
+      "summary": "分析師對基利德（Gilead）新藥能否挑戰領先的多發性骨髓腫瘤細胞治療持保留態度，同時多款新藥也備受市場矚目。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
       "lang": "zh-TW"
     },
     {
-      "title": "從風險到就緒：在藥證申請前建立安全性實證",
-      "summary": "探討早期風險評估如何協助細胞與基因療法開發商，有效避免法規審查延遲。",
+      "title": "從風險到就緒：在遞交申請前建立安全性證據",
+      "summary": "探討細胞與基因療法開發商如何透過早期風險評估，有效避免法規審查延遲。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
       "lang": "zh-TW"
     },
     {
-      "title": "OrbiMed支持的Pinnacle反向併購上市；諾沃基金（Novo Foundation）迎新執行長",
-      "summary": "Pinnacle與Artiva的結合為生技業反向併購熱潮再添一例，同時Alumis進行裁員，MBX則傳出佳績。",
+      "title": "奧博資本（OrbiMed）背書的Pinnacle透過反向併購上市；諾沃基金會（Novo Foundation）迎來新執行長",
+      "summary": "Pinnacle與Artiva的合併為生技反向併購再添熱潮，同時Alumis傳出裁員，MBX則傳出捷報。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
       "lang": "zh-TW"
     },
     {
-      "title": "表觀遺傳學公司Epicrispr將透過特殊目的收購公司（SPAC）掛牌上市",
-      "summary": "這筆交易將為該新創公司注入2.02億美元資金，用於推進針對常見肌肉萎縮症的一次性基因療法。",
+      "title": "表觀遺傳學公司Epicrispr將透過特殊目的收購公司（SPAC）合併上市",
+      "summary": "這筆交易將為該新創公司注入2.02億美元資金，用於推進針對常見肌肉萎縮症的單次基因療法。",
       "source": "BioPharma Dive",
       "date": "2026-12-11",
       "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
       "lang": "zh-TW"
     },
     {
-      "title": "這10家法國生技新創公司，將形塑未來的醫療樣貌",
-      "summary": "Labiotech.eu盤點了10家具備潛力、有望引領未來醫療發展的法國生技新創企業。",
+      "title": "這10家法國生技新創將形塑未來醫療的樣貌",
+      "summary": "Labiotech.eu盤點10家具備強大潛力、有望引領未來醫療發展的法國生技新創公司。",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
