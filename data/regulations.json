@@ -1,10 +1,18 @@
 {
   "module": "regulation",
-  "updated": "2026-12-15T16:20:13.990895+00:00",
+  "updated": "2026-12-16T04:55:27.510541+00:00",
   "items": [
     {
+      "title": "FDA焦點講座：真實世界證據系列——生物製劑評估暨研究中心如何運用真實世界證據降低法規決策的不確定性",
+      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）舉辦專場講座，透過實際案例探討真實世界證據（RWE）在法規審查中的應用。",
+      "source": "01/28/2027",
+      "date": "2026-12-15",
+      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+      "lang": "zh-TW"
+    },
+    {
       "title": "生物製劑最新動態",
-      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）發布最新產業動態與法規資訊。",
+      "summary": "掌握美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）發布的最新產業動態與政策消息。",
       "source": "FDA Biologics",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
@@ -12,39 +20,31 @@
     },
     {
       "title": "生物製劑作業程序（SOPPs）",
-      "summary": "介紹美國FDA生物製劑研究暨審查單位（CBER）內部人員執行業務時所遵循的標準作業程序與政策。",
+      "summary": "彙整美國食品藥物管理局（FDA）生物製劑研究暨審查中心（CBER）內部人員執行審查任務時所遵循的标准作業程序與政策。",
       "source": "FDA Biologics",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
-      "title": "OTP指導原則網路研討會：細胞與基因治療產品效力保證",
-      "summary": "美國FDA CBER與治療產品辦公室（OTP）將舉辦線上公聽會，探討細胞治療與基因治療產品的效力保證。",
+      "title": "OTP指導原則網路研討會：細胞及基因療法產品的效價保證",
+      "summary": "美國食品藥物管理局（FDA）治療產品辦公室（OTP）舉辦公開網路研討會，深入解析細胞治療與基因療法產品的效價保證關鍵指導原則。",
       "source": "12/10/2026",
       "date": "2026-12-14",
       "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
       "lang": "zh-TW"
     },
     {
-      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
-      "summary": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that 美國食藥局（FDA）-approved β3-adrenergic agonists—which stimulate this process—could improve patient outcomes.\nThe post  Factor",
-      "source": "GEN News",
-      "date": "2026-12-10",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "BioXtek LLC 公司違規信函",
-      "summary": "涉及未經核准的新藥、未取得許可的生物製劑，以及生物製劑藥證申請（BLA）相關法規違規。",
+      "title": "BioXtek LLC - 715478",
+      "summary": "涉及未經核准的新藥、未取得授權的生物製劑產品，以及生物製劑藥證（BLA）相關的違規警示與法規執行案件。",
       "source": "02/11/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
       "lang": "zh-TW"
     },
     {
-      "title": "Germaphobix 公司法規警告",
-      "summary": "美國FDA針對醫療器材研究豁免（IDE）及上市前核准申請（PMA）發布的違規與法規遵循通知。",
+      "title": "Germaphobix - 720555",
+      "summary": "涉及醫療器材臨床試驗免除（IDE）與上市前核准申請（PMA）相關法規的合規查核與警示案件。",
       "source": "02/10/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
@@ -52,39 +52,31 @@
     },
     {
       "title": "生物相似藥產品資訊",
-      "summary": "提供已核准的生物相似藥與可互換性產品清單，上市後可望提升患者的醫療可近性。",
+      "summary": "提供已核准的生物相似藥（Biosimilar）與可互換性產品對照表，幫助提升患者取得醫療照護的可近性。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
       "lang": "zh-TW"
     },
     {
-      "title": "水痘疫苗（VARIVAX）",
-      "summary": "提供活性減毒水痘病毒疫苗的產品核准與相關資訊。",
+      "title": "VARIVAX",
+      "summary": "提供水痘活性病毒疫苗（即VARIVAX）的產品核准資訊與相關法規細節。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
       "lang": "zh-TW"
     },
     {
-      "title": "喬治亞州幹細胞中心等相關機構違規通知",
-      "summary": "針對人類細胞、組織及細胞產品（HCT/Ps）的法規遵循狀況與違規事項進行查核與糾正。",
-      "source": "10/28/2026",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects at Its New Yokohama Facility",
-      "summary": "rapy Projects at Its New Yokohama Facility Market.us",
+      "title": "AGC Biologics 日本橫濱新廠迎來多項細胞治療專案",
+      "summary": "生醫委託開發暨製造組織（CDMO）大廠AGC Biologics宣布，其位於日本橫濱的全新廠房已正式承接多項細胞治療專案，擴大在亞洲市場的布局。",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC Biologics Welcomes Multiple 細胞治療 Projects to New Yokohama Site",
-      "summary": "rapy Projects to New Yokohama Site GlobeNewswire",
+      "title": "AGC Biologics 新橫濱據點順利引進多項細胞治療專案",
+      "summary": "AGC Biologics旗下的日本橫濱新據點展現強勁動能，成功吸引並展開多個細胞治療相關合作專案，全面提升公司的先進療法製造實力。",
       "source": "GlobeNewswire",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
