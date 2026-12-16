@@ -1,34 +1,50 @@
 {
   "module": "regulation",
-  "updated": "2026-12-16T10:02:00.510274+00:00",
+  "updated": "2026-12-16T20:08:12.648842+00:00",
   "items": [
     {
-      "title": "FDA焦點講座：真實世界證據系列——生物製劑評估暨研究中心如何運用真實世界證據降低法規決策的不確定性",
-      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）舉辦專題講座，透過真實世界證據（RWE）的實際案例，探討如何加速法規審查與決策。",
+      "title": "細胞和基因治療產品的效力保證|產業指南",
+      "summary": "This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or 基因療法 (CGT) product.",
+      "source": "FDA Biologics",
+      "date": "2026-12-16",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物製品的新動態",
+      "summary": "生物製品評估與研究中心的最新消息",
+      "source": "FDA Biologics",
+      "date": "2026-12-16",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "蚯蚓來源新藥開發，關鍵在於提升生物製程技術",
+      "summary": "一項針對 41 項研究的最新系統性文獻回顧發現，蚯蚓萃取化合物在抗菌、抗發炎與溶血栓方面深具潛力，但目前尚無藥物完成臨床驗證，關鍵在於製程技術的突破。",
+      "source": "GEN News",
+      "date": "2026-12-16",
+      "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "美國食藥局（FDA） 大回合 - 真實世界證據系列：利用生物製品評估和研究中心的真實世界證據減少監管決策的不確定性",
+      "summary": "本次會議將重點介紹 美國食藥局（FDA） 生物製品評估和研究中心 (CBER) 的真實世界證據 (RWE) 計劃，其中 RWE 案例研究說明了使用真實世界數據 (RWD) 的統計和流行病學方面",
       "source": "01/28/2027",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑最新動態",
-      "summary": "掌握美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）發布的最新產業動態與政策消息。",
-      "source": "FDA Biologics",
-      "date": "2026-12-15",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "生物製劑標準作業程序與政策（SOPPs）",
-      "summary": "本專區收錄美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）內部人員執行審查與研究時所遵循的標準作業程序與政策。",
+      "title": "生物製品程序 (SOPP)",
+      "summary": "美國食藥局（FDA） 生物製品研究和審查中心 (CBER) 的工作人員在履行職責時使用這些標準作業程序和政策 (SOPP)。它們在這裡向公眾開放，因為 CBER 致力於成為",
       "source": "FDA Biologics",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
-      "title": "OTP指導原則線上研討會：細胞",
-      "summary": "",
+      "title": "OTP 指導網路研討會：細胞和基因治療產品的效力保證",
+      "summary": "美國食藥局（FDA） 生物製品評估與研究中心 (CBER) 治療產品辦公室 (OTP) 將於 2026 年 12 月 3 日星期四下午 1:00 舉辦虛擬公共網路研討會。 ET 讨论最近定稿的指导文件“效力保证",
       "source": "12/10/2026",
       "date": "2026-12-14",
       "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
@@ -44,14 +60,14 @@
     },
     {
       "title": "Germaphobix - 720555",
-      "summary": "Investigational Device Exemptions (IDE)/Premarket Approval Application (PMA)",
+      "summary": "研究設備豁免 (IDE)/上市前核准申請 (PMA)",
       "source": "02/10/2026",
       "date": "2026-12-08",
       "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
       "lang": "zh-TW"
     },
     {
-      "title": "生物相似藥產品訊息",
+      "title": "Biosimilar Product Information",
       "summary": "此頁麵包含已批准的生物相似藥和可互換產品的圖表。生物相似藥產品的批准可以透過增加藥物選擇的數量並潛在地降低成本來改善患者獲得護理的機會。",
       "source": "FDA Biologics",
       "date": "2026-12-08",
@@ -59,16 +75,16 @@
       "lang": "zh-TW"
     },
     {
-      "title": "瓦力瓦克斯",
-      "summary": "水痘病毒活疫苗也稱為 的產品核准資訊。",
-      "source": "FDA Biologics",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
+      "title": "AGC Biologics 旗下全新橫濱廠區迎來多項細胞治療專案",
+      "summary": "生醫委託開發暨製造組織（CDMO）AGC Biologics 的日本橫濱新廠正式啟用，並成功吸引多項細胞治療專案進駐，展現其在亞洲市場的強大佈局與製造實力。",
+      "source": "Market.us",
+      "date": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "AGC生醫（AGC Biologics）橫濱新廠迎來多項細胞治療專案",
-      "summary": "全球委託開發暨製造組織（CDMO）大廠AGC生醫宣佈，其位於日本橫濱的全新廠房已正式承接多項細胞治療專案，將積極拓展亞洲先進療法的生產與代工市場。",
+      "title": "AGC Biologics 新橫濱據點順利接單，進駐多項細胞治療專案",
+      "summary": "AGC Biologics 位於日本的橫濱全新廠區傳出捷報，近期已順利承接多個細胞治療開發專案，進一步擴大其在再生醫療與先進治療領域的業務版圖。",
       "source": "GlobeNewswire",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLVRrQUxyTUlDYm9MNVRSdVExOHJGNU9jNmVDWVFycThtdXRPcVYyRWwyQjNVcFA4cGd0TkQyUUVZRWpaZjZSeUhpeF82Z3M5QTlHR2NsZEFmRUpIdzFwMDh6SkpBV3NJakVRVUM4SHNnNGc3NU9leE9pLURXc2ZXM3Q5b05XQzV1WjVDSzVCVzlWVWoyMngyeUlaN0ZfQ0lDT1RVa2ZiOWNJVGN2WW4tblFJVUt2R2pkMG5tQUNCVmtYWmlBdThwNFdHV1BPVVRqRXFBdEthcnhPdWhqZ0FZ?oc=5",
