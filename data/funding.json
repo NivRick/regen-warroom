@@ -1,106 +1,90 @@
 {
   "module": "funding",
-  "updated": "2026-12-17T02:56:26.155559+00:00",
+  "updated": "2026-12-17T17:04:01.340337+00:00",
   "items": [
     {
-      "title": "聯邦醫療保險（Medicare）減重藥試辦計畫上路，但普及率不均",
-      "summary": "最新數據顯示，從七月到十一月底，有一百一十萬名銀髮族領取了三百六十萬張類升糖素胜肽-1（GLP-1）減重藥處方箋。",
+      "title": "葛蘭素史克攜手RA Capital成立中國新公司，押注競爭性肺病分子",
+      "summary": "葛蘭素史克（GSK）宣布以高達14億美元收購Clement Therapeutics，取得該公司呼吸道新藥的全球權利。",
+      "source": "STAT News",
+      "date": "2026-12-17",
+      "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "嬌生 respalded 的 Airfield 獲得2.85億美元募資，並引進中國肺病新藥",
+      "summary": "挾著今年大型創投募資的氣勢，該公司加入眾多生技行列，競相尋找治療慢性阻塞性肺病（COPD）的更好療法。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-17",
+      "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "聯邦醫療保險肥胖藥物試驗全面展開，但普及率不均",
+      "summary": "最新數據顯示，從7月到11月底，已有110萬名高齡長者領取了360萬劑GLP-1減重藥處方，但各地區發展並不均衡。",
       "source": "STAT News",
       "date": "2026-12-16",
       "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "製藥快訊：葛蘭素史克（GSK）數據授權交易、美國食品藥物管理局（FDA）使用者付費系統等熱門話題",
-      "summary": "即將上任的參議院衛生委員會主席桑德斯（Bernie Sanders）計畫推動改革，針對資助美國食品藥物管理局（FDA）的使用者付費系統進行結構性調整。",
+      "title": "生醫快訊：關注葛蘭素史克數據授權交易與美國食品藥物管理局使用者付費制度",
+      "summary": "參議院衛生委員會準主席桑德斯計畫推動改革，針對資助美國食品藥物管理局（FDA）運作的使用者付費系統進行結構性調整。",
       "source": "STAT News",
       "date": "2026-12-16",
       "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "渴望數據來訓練免疫系統人工智慧（AI）模型，葛蘭素史克（GSK）與Onyx Bio達成合作",
-      "summary": "葛蘭素史克（GSK）與Onyx Bio簽署數據授權協議，取得健康人與自體免疫疾病患者的免疫反應數據，以加速人工智慧模型開發。",
-      "source": "STAT News",
-      "date": "2026-12-16",
-      "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "葛蘭素史克（GSK）併購低調新創公司，取得慢性阻塞性肺病（COPD）新藥",
-      "summary": "葛蘭素史克（GSK）以高達14億美元的潛在金額收購Clement Therapeutics，獲得針對兩個熱門肺病標的的雙效抗體新藥。",
+      "title": "葛蘭素史克收購低調新創公司，取得慢性阻塞性肺病新藥",
+      "summary": "葛蘭素史克以最高14億美元收購Clement Therapeutics，獲得針對兩個熱門肺病標靶的雙效抗體新藥。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "lang": "zh-TW"
     },
     {
-      "title": "Alkermes睡眠新藥數據亮眼，股價應聲大漲",
-      "summary": "針對「特發性嗜睡症」的研究結果讓分析師信心大增，確立了Alkermes在該領域的領先開發商地位。",
+      "title": "Alkermes因睡眠新藥數據亮眼，股價應聲大漲",
+      "summary": "一項針對「特發性嗜睡症」的研究結果，讓分析師更加確信Alkermes在該領域的領先地位。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
       "lang": "zh-TW"
     },
     {
-      "title": "Adicet 大裁員並喊停自體免疫細胞療法",
-      "summary": "Adicet 考量嚴峻的募資環境，決定暫停紅斑性狼瘡的早期研究，轉而聚焦於體內（in vivo）癌症細胞療法。",
+      "title": "Adicet 裁員並放棄自體免疫細胞療法",
+      "summary": "Adicet 以充滿挑戰的融資環境為由，擱置了有希望的狼瘡早期研究結果，專注於尚未進入臨床的「體內」癌細胞療法。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國血液學會（ASH）年會亮點：阿斯特捷利康（AstraZeneca）助攻嵌合抗原受體T細胞療法（CAR-T）發揮潛力，諾沃（Novo）鐮刀型紅血球疾病新藥展現潛力",
-      "summary": "盤點年度最大血液學盛會的關鍵突破，聚焦創新細胞治療與罕病新藥的臨床進展。",
-      "source": "STAT News",
-      "date": "2026-12-15",
-      "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "桑德斯計畫利用美國食品藥物管理局（FDA）撥款法案，力推藥價調降與機構改革",
-      "summary": "參議員桑德斯計畫推動美國食品藥物管理局（FDA）改革，並積極爭取降低藥品價格以減輕患者負擔。",
-      "source": "STAT News",
-      "date": "2026-12-15",
-      "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "聯邦醫療保險（Medicare）減重藥試辦計畫五個月燒掉近九億美元，吸引一百一十萬名銀髮族",
-      "summary": "政府在聯邦醫療保險的減重藥試辦計畫中支出龐大，未來恐需投入高達數十億美元經費。",
-      "source": "STAT News",
-      "date": "2026-12-15",
-      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "阿斯特捷利康砸百億美元併購 Rhythm，重押罕見疾病領域",
-      "summary": "這起併購案讓阿斯特捷利康獲得一項具備潛力的藥物系列，有望繼 2020 年併購亞力克（Alexion）後，創造每年超過 50 億美元的銷售額。",
+      "title": "阿斯特捷利康 (AstraZeneca) 以 10B 美元收購 Rhythm，加倍押注罕見疾病",
+      "summary": "高層在電話會議上表示，此次收購為阿斯特捷利康帶來了藥品特許經營權，該特許經營權建立在 2020 年收購 Alexion 的基礎上，年銷售額可能超過 50 億美元。",
       "source": "BioPharma Dive",
       "date": "2026-12-15",
       "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
       "lang": "zh-TW"
     },
     {
-      "title": "Oruka 乾癬新藥展現一年打一次的潛力，股價大漲",
-      "summary": "最新的臨床試驗結果超越華爾街預期，表現甚至比艾伯維（AbbVie）的暢銷生物製劑 Skyrizi 更亮眼，激勵 Oruka 表現強勁。",
+      "title": "Oruka 打出“本壘打”，銀屑病藥物顯示出每年一次給藥的潛力",
+      "summary": "新的研究結果超出了華爾街的預期以及艾伯維重磅生物製劑 Skyrizi 的相關基準，使 Oruka 的市值突破了 70 億美元。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
       "lang": "zh-TW"
     },
     {
-      "title": "Cabaletta 因患者死亡，暫停自體免疫細胞療法臨床試驗",
-      "summary": "這項消息對細胞治療領域是一大重挫，目前該領域已有好幾個研發計畫因為嚴重的安全性疑慮而放慢腳步。",
+      "title": "Cabaletta 在患者死亡後停止了自身免疫細胞療法的測試",
+      "summary": "這項消息代表了該領域的最新重大挫折，目前該領域的多個項目因嚴重的安全問題而放緩。",
       "source": "BioPharma Dive",
       "date": "2026-12-14",
       "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
       "lang": "zh-TW"
     },
     {
-      "title": "這 10 家法國生技新創公司，將形塑未來的醫療面貌",
-      "summary": "盤點 10 家備受矚目的法國生技新創公司，其創新技術與研發成果有望引領未來醫學發展趨勢。",
+      "title": "這 10 家法國生物技術新創公司可能會塑造明天的醫學",
+      "summary": "希望明天的醫學 Labiotech.eu",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",

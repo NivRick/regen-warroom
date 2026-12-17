@@ -1,82 +1,82 @@
 {
   "module": "regulation",
-  "updated": "2026-12-17T02:56:10.494855+00:00",
+  "updated": "2026-12-17T17:03:33.637061+00:00",
   "items": [
     {
-      "title": "細胞與基因治療產品效價保證：產業界指導原則",
-      "summary": "美國食品藥物管理局（FDA）發布最新指導原則，提供科學與風險導向策略，協助確保人類細胞治療與基因療法產品的效價品質。",
+      "title": "捐贈者感染原篩檢與HIV檢驗試劑完整清單",
+      "summary": "提供各類捐贈者篩檢試劑的相關連結，並為每種試劑提供詳細的商品名等資訊表格。",
+      "source": "FDA Biologics",
+      "date": "2026-12-17",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/complete-list-donor-screening-assays-infectious-agents-and-hiv-diagnostic-assays",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物製劑最新動態",
+      "summary": "提供美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）的最新消息。",
+      "source": "FDA Biologics",
+      "date": "2026-12-17",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "工作坊、會議與研討會（生物製劑）",
+      "summary": "提供",
+      "source": "FDA Biologics",
+      "date": "2026-12-16",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/workshops-meetings-conferences-biologics",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物相似藥產品訊息",
+      "summary": "此頁麵包含已批准的生物相似藥和可互換產品的圖表。生物相似藥產品的批准可以透過增加藥物選擇的數量並潛在地降低成本來改善患者獲得護理的機會。",
+      "source": "FDA Biologics",
+      "date": "2026-12-16",
+      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "細胞和基因治療指南",
+      "summary": "此頁麵包含細胞和基因治療指南的清單。",
+      "source": "FDA Biologics",
+      "date": "2026-12-16",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "細胞和基因治療產品的效力保證|產業指南",
+      "summary": "This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or 基因療法 (CGT) product.",
       "source": "FDA Biologics",
       "date": "2026-12-16",
       "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑最新動態",
-      "summary": "提供來自生物製劑評估暨研究中心（CBER）的最新產業動態與法規消息。",
-      "source": "FDA Biologics",
-      "date": "2026-12-16",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "蚯蚓來源新藥開發有賴更先進的生物製程技術",
-      "summary": "最新系統性文獻回顧指出，蚯蚓萃取物在抗菌、抗發炎及溶栓治療極具潛力，但因缺乏高品質的生物製程技術，目前尚無藥物成功上市。",
+      "title": "蚯蚓藥物取決於更好的生物加工",
+      "summary": "一項針對 41 項研究進行的新系統性綜述發現，蚯蚓衍生的化合物具有抗菌、抗發炎和抗凝血作用，但尚未在人體中進行過測試，且不一致的萃取和純化方法仍然存在問題。",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
       "lang": "zh-TW"
     },
     {
-      "title": "FDA大師講座：真實世界證據系列——降低生物製劑中心的法規決策不確定性",
-      "summary": "探討FDA生物製劑評估暨研究中心（CBER）的真實世界證據（RWE）計畫，並透過實際案例分析其在法規決策中的應用。",
+      "title": "美國食藥局（FDA） 大回合 - 真實世界證據系列：利用生物製品評估和研究中心的真實世界證據減少監管決策的不確定性",
+      "summary": "本次會議將重點介紹 美國食藥局（FDA） 生物製品評估和研究中心 (CBER) 的真實世界證據 (RWE) 計劃，其中 RWE 案例研究說明了使用真實世界數據 (RWD) 的統計和流行病學方面",
       "source": "01/28/2027",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑標準作業程序與政策（SOPPs）",
-      "summary": "本網頁列出FDA生物製劑研究暨審查中心（CBER）內部人員執行業務時所遵循的標準作業程序與政策。",
+      "title": "生物製品程序 (SOPP)",
+      "summary": "美國食藥局（FDA） 生物製品研究和審查中心 (CBER) 的工作人員在履行職責時使用這些標準作業程序和政策 (SOPP)。它們在這裡向公眾開放，因為 CBER 致力於成為",
       "source": "FDA Biologics",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
-      "title": "OTP指導原則網路研討會：細胞與基因治療產品效價保證",
-      "summary": "FDA治療產品辦公室（OTP）將舉辦公開網路研討會，詳細說明細胞與基因治療產品的效價保證規範與產業因應之道。",
-      "source": "12/10/2026",
-      "date": "2026-12-14",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-potency-assurance-cellular-and-gene-therapy-products-12102026",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "BioXtek LLC公司合規警告",
-      "summary": "涉及未經核准的新藥、未取得授權的生物製劑產品，以及生物製劑許可申請（BLA）相關違規事項。",
-      "source": "02/11/2026",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "Germaphobix公司合規警告",
-      "summary": "涉及試用醫療器材免責條款（IDE）與上市前核准申請（PMA）之相關法規遵循案件。",
-      "source": "02/10/2026",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "生物相似藥產品資訊",
-      "summary": "本頁面提供已核准的生物相似藥與可互換性產品清單，上市後有助於提升患者取得醫療照護的可近性。",
-      "source": "FDA Biologics",
-      "date": "2026-12-08",
-      "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "AGC Biologics 新的橫濱廠區迎來多項細胞治療專案",
-      "summary": "生醫委託開發暨製造組織（CDMO）AGC Biologics 的日本橫濱新廠區近期正式啟用，並成功吸引多項細胞治療專案進駐，擴大亞洲市場佈局。",
+      "title": "AGC Biologics 在其橫濱新工廠迎來多個細胞治療項目",
+      "summary": "橫濱新廠的 rapy 專案 Market.us",
       "source": "Market.us",
       "date": "2026-11-17",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUFDc2VfU2FHME5mSW53MXc0LWpkN05XSnlwUy1neDJCNnFXMHdVTVhnR0NZZFFYSXQwVnEweWp0RXFXa0l5cHJUSkdkdkdqa2k0dnRsOU1XVnZsMkt0ald6SmdrY1IyM2ZydWRUMTRVdGlnZUpTQUdmMTltZTdVUGRyODh5Qmo3cFFyVnBsMU44RlBPaVJWNDBNV2h0YmxSWVlndUl1TEE5QXQ3aDlIajdRWmhvQQ?oc=5",
