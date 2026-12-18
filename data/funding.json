@@ -1,74 +1,82 @@
 {
   "module": "funding",
-  "updated": "2026-12-18T01:52:36.726532+00:00",
+  "updated": "2026-12-18T16:37:13.903920+00:00",
   "items": [
     {
-      "title": "葛蘭素史克（GSK）與 RA Capital 投資中國新創公司，押注肺部疾病新藥",
-      "summary": "葛蘭素史克（GSK）砸下高達 14 億美元收購 Clement Therapeutics，取得肺部疾病新藥的全球權益，展現對中國生醫市場的強烈信心。",
+      "title": "本週圖表：哪些生技創投公司合作最多？",
+      "summary": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the last six years. New visualizations show which investors have most frequently joined forces during that time.",
+      "source": "BioPharma Dive",
+      "date": "2026-12-18",
+      "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "Tenaya 卸下基因療法工作； EyePoint 裁員更多",
+      "summary": "Tenaya 的目標是與兩種心臟病基因療法合作，為關鍵測試做好準備。在其他地方，默克（Merck）加強了其膽固醇藥物的宣傳，輝瑞公司（Pfizer）再次利用了 Novavax 的疫苗技術。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-18",
+      "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "STAT+：GSK、RA Capital 的中國「NewCo」押注於肺部疾病分子競爭",
+      "summary": "葛蘭素史克 (GSK) 昨天下午宣布將收購 Clement Therapeutics。此次收購價值高達 14 億美元，葛蘭素史克將獲得一種名為 CMT-133 的呼吸系統藥物的全球權利。",
       "source": "STAT News",
       "date": "2026-12-17",
       "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "莫德納（Moderna）與默沙東（MSD）合作的癌症疫苗在膀胱癌治療展現早期療效",
-      "summary": "最新臨床試驗中期分析顯示，該款mRNA癌症疫苗不僅對黑色素瘤有效，在膀胱癌治療上也傳出好消息，激勵投資人信心。",
+      "title": "Moderna 和默克疫苗顯示膀胱癌活性的“早期信號”",
+      "summary": "intismeran 突破臨時研究門檻的消息向投資者表明，它不僅可以治療黑色素瘤，而且還使兩家公司的股價上漲了數十億美元。",
       "source": "BioPharma Dive",
       "date": "2026-12-17",
       "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
       "lang": "zh-TW"
     },
     {
-      "title": "嬌生（J&J）背書的 Airfield 獲得 2.85 億美元募資，並引進中國肺病新藥",
-      "summary": "Airfield 獲得今年規模最大的創投募資之一，將攜手中國肺部新藥，全力投入慢性阻塞性肺病（COPD）的新療法開發競賽。",
+      "title": "Airfield 在強生 (J&J) 的支持下，以 2.85 億美元和來自中國的肺部藥物啟動",
+      "summary": "憑藉今年最大的一輪創投，該公司與許多生技公司一起競相尋找更好的慢性阻塞性肺病治療方法。",
       "source": "BioPharma Dive",
       "date": "2026-12-17",
       "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
       "lang": "zh-TW"
     },
     {
-      "title": "葛蘭素史克（GSK）收購低調新創公司，搶標慢性阻塞性肺病（COPD）新藥",
-      "summary": "葛蘭素史克（GSK）以高達 14 億美元的潛在金額收購 Clement Therapeutics，獲取針對兩大熱門肺病標的的雙效抗體新藥。",
+      "title": "葛蘭素史克透過收購秘密新創公司取得慢性阻塞性肺病藥物",
+      "summary": "葛蘭素史克 (GSK) 可能以 14 億美元收購 Clement Therapeutics，從而獲得針對兩種流行肺部疾病目標的雙管抗體藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "lang": "zh-TW"
     },
     {
-      "title": "阿基ermes（Alkermes）睡眠新藥傳佳音，股價應聲大漲",
-      "summary": "針對「特發性嗜睡症」的臨床研究成果表現亮眼，讓分析師更加確信 Alkermes 在該領域的領導地位，帶動股價攀升。",
+      "title": "Alkermes 公佈安眠藥新數據",
+      "summary": "一項針對「特發性嗜睡症」的研究結果至少對一些分析師來說強化了這一點：Alkermes 是這個被貼上數十億美元機會標籤的市場中的領先開發商。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
       "lang": "zh-TW"
     },
     {
-      "title": "Adicet 裁員並暫停自體免疫細胞治療研發",
-      "summary": "面對艱困的募資環境，Adicet 決定暫時放下紅斑性狼瘡的早期臨床成果，轉骨聚焦於體內（in vivo）癌症細胞治療。",
+      "title": "Adicet 裁員並放棄自體免疫細胞療法",
+      "summary": "Adicet 以充滿挑戰的融資環境為由，擱置了有希望的狼瘡早期研究結果，專注於尚未進入臨床的「體內」癌細胞療法。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
       "lang": "zh-TW"
     },
     {
-      "title": "阿斯特捷利根（AstraZeneca）砸 100 億美元收購 Rhythm，加碼罕見疾病領域",
-      "summary": "這筆重大收購案延續了 AstraZeneca 2020 年對亞力士（Alexion）的併購布局，預估未來每年可創造超過 5 億美元的銷售額。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-15",
-      "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+      "title": "法國仍然是歐洲領先的生物技術融資中心之一",
+      "summary": "iotech 融資中心 PharmTech.com",
+      "source": "PharmTech.com",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "Oruka 乾癬新藥試驗告捷，有望實現一年僅需注射一次的潛力",
-      "summary": "Oruka 的最新臨床數據不僅超越華爾街預期，更挑戰艾伯維（AbbVie）暢銷生物製劑的標竿，推升公司聲勢大漲。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-14",
-      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "這10家法國生技新創公司，將形塑明天的醫療未來",
-      "summary": "法國生技產業潛力無限！本文盤點了10家具備突破性創新實力的法國生技新創公司，它們的技術有望徹底改變未來醫療趨勢與疾病治療方式。",
+      "title": "這 10 家法國生物技術新創公司可能會塑造明天的醫學",
+      "summary": "希望明天的醫學 Labiotech.eu",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",

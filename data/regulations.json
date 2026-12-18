@@ -1,74 +1,74 @@
 {
   "module": "regulation",
-  "updated": "2026-12-18T01:52:19.549153+00:00",
+  "updated": "2026-12-18T16:36:34.288339+00:00",
   "items": [
     {
-      "title": "依據21 CFR 640.120核准之例外與替代程序",
-      "summary": "美國食品藥物管理局（FDA）生物製品評估暨研究中心（CBER）主任可針對法規核准相關例外或替代程序，確保法規執行彈性。",
+      "title": "根據",
+      "summary": "",
       "source": "FDA Biologics",
       "date": "2026-12-17",
       "url": "http://www.fda.gov/vaccines-blood-biologics/regulation-blood-supply/exceptions-and-alternative-procedures-approved-under-21-cfr-640120",
       "lang": "zh-TW"
     },
     {
-      "title": "感染性病原體捐贈者篩檢試劑與愛滋病毒診斷試劑完整清單",
-      "summary": "提供各類捐贈者篩檢試劑的相關連結與詳細表格，包含商品名稱及檢測之感染原等重要資訊。",
+      "title": "傳染源捐贈者篩檢試驗和 HIV 診斷試驗的完整列表",
+      "summary": "不同類型供體篩選測定的連結。每個檢測的表格都提供了詳細信息，例如商品名、傳染原、格式、樣本、用途、製造商、批准日期和 STN。",
       "source": "FDA Biologics",
       "date": "2026-12-17",
       "url": "http://www.fda.gov/vaccines-blood-biologics/complete-list-donor-screening-assays-infectious-agents-and-hiv-diagnostic-assays",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑最新動態",
-      "summary": "快速掌握美國食品藥物管理局（FDA）生物製品評估暨研究中心（CBER）所發布的最新生醫產業與法規消息。",
+      "title": "生物製品的新動態",
+      "summary": "生物製品評估與研究中心的最新消息",
       "source": "FDA Biologics",
       "date": "2026-12-17",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑工作坊、會議與研討會",
-      "summary": "提供由官方贊助或共同贊助的各類生物製劑研討會資訊，旨在推廣大眾教育並廣納產學界意見。",
+      "title": "研討會、會議和大會（生物製品）",
+      "summary": "有關 CBER 主辦或共同主辦的有關各種生物製品的會議、大會和研討會的信息，以便教育公眾並徵求有關各方的意見。",
       "source": "FDA Biologics",
       "date": "2026-12-16",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/workshops-meetings-conferences-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "生物相似性藥品產品資訊",
-      "summary": "本頁面包含已核准之生物相似性藥品（Biosimilar）與可互換性產品清單，有助於提升患者用藥可近性。",
+      "title": "生物相似藥產品訊息",
+      "summary": "此頁麵包含已批准的生物相似藥和可互換產品的圖表。生物相似藥產品的批准可以透過增加藥物選擇的數量並潛在地降低成本來改善患者獲得護理的機會。",
       "source": "FDA Biologics",
       "date": "2026-12-16",
       "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
       "lang": "zh-TW"
     },
     {
-      "title": "細胞與基因療法指引",
-      "summary": "本頁面專門收錄各項前瞻性的細胞治療與基因療法相關法規指導方針，提供業界開發遵循。",
+      "title": "細胞和基因治療指南",
+      "summary": "此頁麵包含細胞和基因治療指南的清單。",
       "source": "FDA Biologics",
       "date": "2026-12-16",
       "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
       "lang": "zh-TW"
     },
     {
-      "title": "細胞與基因療法產品之效價確效產業指引",
-      "summary": "本指引提供科學與風險為基礎的策略建議，協助業界建立有效機制，確保人類細胞治療與基因療法產品的效價。",
+      "title": "細胞和基因治療產品的效力保證|產業指南",
+      "summary": "本指南提供了製定基於科學和風險的策略的建議，以幫助確保人類細胞療法或基因療法 (CGT) 產品的效力。",
       "source": "FDA Biologics",
       "date": "2026-12-16",
       "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
       "lang": "zh-TW"
     },
     {
-      "title": "蚯蚓新藥開發有賴更先進的生物製程",
-      "summary": "最新研究分析指出，源自蚯蚓的化合物在抗菌、抗發炎與溶栓方面極具潛力，但目前仍受限於生物製程技術，尚未完全實現臨床應用。",
+      "title": "蚯蚓新藥開發，關鍵在於提升生物製程技術",
+      "summary": "最新研究指出，蚯蚓萃取物在抗菌、抗發炎與溶栓方面極具潛力，但要成功商品化，必須先克服生物製程的技術挑戰。",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
       "lang": "zh-TW"
     },
     {
-      "title": "FDA專家講堂：真實世界證據系列－降低CBER法規決策的不確定性",
-      "summary": "本場次聚焦美國食品藥物管理局（FDA）CBER的真實世界證據（RWE）計畫，並透過實際案例探討其應用價值。",
+      "title": "美國食藥局（FDA） 大回合 - 真實世界證據系列：利用生物製品評估和研究中心的真實世界證據減少監管決策的不確定性",
+      "summary": "本次會議將重點介紹 美國食藥局（FDA） 生物製品評估和研究中心 (CBER) 的真實世界證據 (RWE) 計劃，其中 RWE 案例研究說明了使用真實世界數據 (RWD) 的統計和流行病學方面",
       "source": "01/28/2027",
       "date": "2026-12-15",
       "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
