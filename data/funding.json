@@ -1,90 +1,90 @@
 {
   "module": "funding",
-  "updated": "2026-12-19T15:40:01.777547+00:00",
+  "updated": "2026-12-20T01:31:38.927304+00:00",
   "items": [
     {
-      "title": "本週圖表解析：哪些生技創投最常組隊合作？",
-      "summary": "生技媒體分析過去六年來26家活躍創投業者的投資活動，透過全新視覺化圖表揭露投資人之間的合作網絡與趨勢。",
+      "title": "本週圖表解析：哪幾家生醫創投（VC）最常聯手投資？",
+      "summary": "生醫媒體BioPharma Dive追蹤過去六年26家活躍創投的投資動向，透過全新視覺化圖表揭露生醫界最常見的投資聯盟組合。",
       "source": "BioPharma Dive",
       "date": "2026-12-18",
       "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
       "lang": "zh-TW"
     },
     {
-      "title": "Tenaya將分拆基因療法業務；EyePoint宣佈進一步裁員",
-      "summary": "Tenaya計畫為兩款準備進行關鍵性臨床試驗的心臟病基因療法尋找合作夥伴，同時EyePoint傳出裁員消息。",
+      "title": "Tenaya將分拆基因療法業務；EyePoint再度大舉裁員",
+      "summary": "Tenaya為準備關鍵臨床試驗的兩款心臟病基因療法尋求合作夥伴，同時默沙東（Merck）與輝瑞（Pfizer）也傳出最新藥物研發進展。",
       "source": "BioPharma Dive",
       "date": "2026-12-18",
       "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
       "lang": "zh-TW"
     },
     {
-      "title": "葛蘭素史克與RA Capital合資中國新公司，押注競爭肺部疾病新分子",
-      "summary": "葛蘭素史克（GSK）宣佈以最高達14億美元收購Clement Therapeutics，取得該公司肺部疾病新藥的全球權利。",
+      "title": "葛蘭素史克（GSK）與RA Capital合資中國新公司，押注競爭性肺病新藥",
+      "summary": "葛蘭素史克（GSK）宣布以最高達14億美元收購Clement Therapeutics，全面取得該公司肺病新藥的全球權利，展現對中國生醫新創的強烈信心。",
       "source": "STAT News",
       "date": "2026-12-17",
       "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "莫德納與默沙東合作之疫苗在膀胱癌治療展現早期療效訊號",
-      "summary": "臨床中期數據顯示該疫苗不僅對黑色素瘤有效，在其他癌症治療上也極具潛力，引發投資人高度關注。",
+      "title": "莫德納（Moderna）與默沙東（Merck）癌症疫苗在膀胱癌治療展現早期療效訊號",
+      "summary": "該疫苗在中期臨床試驗中達標，暗示其應用潛力不僅限於黑色素瘤，為癌症免疫療法市場注入新動能。",
       "source": "BioPharma Dive",
       "date": "2026-12-17",
       "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
       "lang": "zh-TW"
     },
     {
-      "title": "獲嬌生支持的Airfield帶著2.85億美元募資與中國肺病新藥正式亮相",
-      "summary": "Airfield獲得今年規模最大的創投募資之一，將投入慢性阻塞性肺病（COPD）新藥的競爭行列。",
+      "title": "獲嬌生（J&J）支持，Airfield挾2.85億美元鉅額資金與中國肺病新藥正式亮相",
+      "summary": "Airfield獲得今年生醫界最大規模的募資之一，將投入慢性阻塞性肺病（COPD）新藥開發的激烈競賽。",
       "source": "BioPharma Dive",
       "date": "2026-12-17",
       "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年生醫募資追蹤：Airfield暴衝募得2.85億美元，Terray完成1.57億美元C輪募資",
-      "summary": "最新生醫募資傳捷報！Airfield急起直追成功募得2.85億美元，而Terray Therapeutics也順利完成1.57億美元的C輪募資，展現市場強勁動能。",
+      "title": "2026生醫募資追蹤：Airfield暴衝募得2.85億美元，Terray完成1.57億美元C輪募資",
+      "summary": "Airfield獲得2.85億美元巨額資金展開營運，而Terray Therapeutics也順利完成1.57億美元的C輪募資，展現生醫創投市場的強勁動能。",
       "source": "Fierce Biotech",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "葛蘭素史克收購低調新創，取得慢性阻塞性肺病（COPD）新藥",
-      "summary": "GSK以最高14億.美元收購Clement Therapeutics，獲取雙靶點抗體新藥，鎖定兩大熱門肺病治療標的。",
+      "title": "葛蘭素史克（GSK）收購低調新創，搶下慢性阻塞性肺病（COPD）新藥",
+      "summary": "GSK斥資最高14億美元收購Clement Therapeutics，獲得一款針對兩大肺病標的的雙效抗體新藥。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "lang": "zh-TW"
     },
     {
-      "title": "Alkermes睡眠新藥數據亮眼，帶動股價攀升",
-      "summary": "針對「特發性嗜睡症」的臨床研究結果表現優異，讓分析師更加確信Alkermes在此領域的領先地位。",
+      "title": "Alkermes睡眠新藥數據亮眼，帶動股價飆漲",
+      "summary": "針對「特發性嗜睡症」的臨床研究結果表現優異，讓分析師更加確信Alkermes在該領域的領頭羊地位。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
       "lang": "zh-TW"
     },
     {
-      "title": "Adicet因應艱困募資環境進行裁員，並暫停自體免疫細胞療法開發",
-      "summary": "面對嚴峻的資金環境，Adicet決定暫時擱置紅斑性狼瘡的早期細胞療法成果，轉而專注於體內（In vivo）癌症細胞療法。",
+      "title": "Adicet黯然裁員，宣告放棄自體免疫細胞治療研發",
+      "summary": "面對艱困的募資環境，Adicet決定暫時擱置紅斑性狼瘡的早期臨床成果，轉而聚焦體內（in vivo）癌症細胞治療。",
       "source": "BioPharma Dive",
       "date": "2026-12-16",
       "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
       "lang": "zh-TW"
     },
     {
-      "title": "法國持續穩居歐洲生醫產業重要募資重鎮",
-      "summary": "歐洲生醫投資動能不減，法國憑藉完善的創新ecosystem與資金支持，持續保持領先地位，成為歐洲最具指標性的生醫募資樞紐之一。",
+      "title": "法國持續穩居歐洲指標性生醫產業募資重鎮",
+      "summary": "最新市場分析顯示，法國憑藉完善的創新聚落與政策支持，依然是歐洲最具吸引力的生醫產業資金匯集地之一。",
       "source": "PharmTech.com",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "這10家法國生醫新創將引領未來醫療發展",
-      "summary": "盤點法國最具潛力的10家生醫新創公司，其在創新療法與前瞻技術上的突破，備受市場矚目，有望重新定義未來醫療的面貌。",
+      "title": "這10家法國生醫新創公司，將形塑未來醫療的新面貌",
+      "summary": "盤點10家具備突破性技術的法國生醫新創，這些企業有望在未來引領醫療創新潮流，成為產業發展的關鍵推手。",
       "source": "Labiotech.eu",
       "date": "2026-11-23",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
