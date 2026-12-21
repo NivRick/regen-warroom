@@ -1,61 +1,93 @@
 {
   "module": "funding",
-  "updated": "2026-12-21T01:41:00.342628+00:00",
+  "updated": "2026-12-21T20:01:22.759191+00:00",
   "items": [
     {
-      "title": "本週圖表解析：哪些生技創投最常結盟？",
-      "summary": "生醫產業媒體追蹤過去六年來26家活躍創投的投資動向，全新視覺化圖表揭露了哪些投資人最常攜手合作。",
+      "title": "雇主與職場健康保險妥協，美國健保巨頭Humana切斷與NaviHealth合作",
+      "summary": "本文剖析職場健康保險制度的不足，並報導美國健保巨頭Humana正式結束與旗下NaviHealth的業務合作關係。",
+      "source": "STAT News",
+      "date": "2026-12-21",
+      "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "美國食品藥物管理局（FDA）對Praxis臨床試驗的偏誤疑慮提出警告",
+      "summary": "美國食品藥物管理局（FDA）先前駁回Praxis Precision Medicines的癲癇新藥，現已公布詳細的完整回覆信，說明拒絕審查的具體原因。",
+      "source": "STAT News",
+      "date": "2026-12-21",
+      "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "安進（Amgen）砸下逾5億美元押注新創公司的核糖核酸干擾（RNAi）藥物",
+      "summary": "安進與Souffle Therapeutics達成總價值上看6億美元的重磅合作，目標是開發能精準治療疾病的核糖核酸干擾藥物。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-21",
+      "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "諾華（Novartis）透過收購獲得的免疫新藥，在最新關鍵試驗中遭遇挫敗",
+      "summary": "儘管免疫新藥ianalumab近期才剛進軍修格蘭氏症（Sjögren's disease）市場，但分析師指出其在免疫性血小板低下紫斑症的最新臨床表現不如預期。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-21",
+      "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "艾伯維（AbbVie）砸22億美元收購減重藥新創，強化肥胖症產品線",
+      "summary": "艾伯維透過與Raynovent Biotech合作取得一款新藥權利，其作用機制與禮來（Eli Lilly）的熱銷減重藥相似，但有望拉長至每兩週投藥一次。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-21",
+      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "本週生醫圖表：哪些生技創投（VC）合作最為密切？",
+      "summary": "生醫媒體BioPharma Dive追蹤過去六年來26家活躍生技創投的投資動態，透過全新視覺化圖表解析投資人之間的合作網絡。",
       "source": "BioPharma Dive",
       "date": "2026-12-18",
       "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
       "lang": "zh-TW"
     },
     {
-      "title": "泰納（Tenaya）將分拆基因療法業務；愛點（EyePoint）再度大舉裁員",
-      "summary": "泰納計劃為兩項準備進入關鍵臨床試驗的心臟病基因療法尋找合作夥伴；同時默沙東（Merck）與輝瑞（Pfizer）也有最新動態。",
+      "title": "泰納雅（Tenaya）尋求基因療法對外授權；EyePoint再度精簡人力",
+      "summary": "泰納雅正尋求合作夥伴，準備將兩款心臟病基因療法推進關鍵臨床試驗；同時，眼科生技公司EyePoint宣布進一步裁員。",
       "source": "BioPharma Dive",
       "date": "2026-12-18",
       "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
       "lang": "zh-TW"
     },
     {
-      "title": "莫德納（Moderna）與默沙東（Merck）疫苗在膀胱癌治療展現「早期療效訊號」",
-      "summary": "新數據顯示該款mRNA疫苗通過中期試驗門檻，暗示其應用潛力不僅限於黑色素瘤，更為癌症免疫療法開啟新局。",
+      "title": "莫德納（Moderna）與默沙東（Merck）癌症疫苗在膀胱癌治療展現早期療效",
+      "summary": "莫德納與默沙東合作的mRNA癌症疫苗通過中期試驗門檻，向市場釋出強烈訊號，顯示其應用潛力不僅限於黑色素瘤，有望治療更多癌症。",
       "source": "BioPharma Dive",
       "date": "2026-12-17",
       "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
       "lang": "zh-TW"
     },
     {
-      "title": "獲嬌生（J&J）支持，艾菲爾（Airfield）挾帶2.85億美元資金與中國肺病新藥起航",
-      "summary": "該公司獲得今年金額較大的募資案之一，加入眾多生技行列，競相尋找治療慢性阻塞性肺病（COPD）的更好解方。",
-      "source": "BioPharma Dive",
+      "title": "2026年生醫募資追蹤：Airfield暴衝募得2.85億美元，Terray完成1.57億美元C輪募資",
+      "summary": "最新生醫募資表現亮眼，Airfield成功吸金2.85億.美元，Terray也順利完成1.57億美元的C輪募資，展現市場動能。",
+      "source": "Fierce Biotech",
       "date": "2026-12-17",
-      "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "葛蘭素史克（GSK）併購低調新創，搶下肺病新藥",
-      "summary": "葛蘭素史克以上看14億美元的金額收購Clement Therapeutics，獲得針對兩大熱門肺病標的的雙效抗體新藥。",
-      "source": "BioPharma Dive",
+      "title": "法國持續穩居歐洲生醫產業的重要募資重鎮",
+      "summary": "法國生醫產業表現強勁，憑藉完善的創投生態與政策支援，持續吸引大量資金挹注，穩坐歐洲生醫募資樞紐地位。",
+      "source": "PharmTech.com",
       "date": "2026-12-16",
-      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "阿克梅斯（Alkermes）睡眠新藥數據亮眼，股價應聲大漲",
-      "summary": "針對「特發性過度睡眠」的研究結果讓分析師更加確信，阿克梅斯已穩居該領域的領頭羊地位。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-16",
-      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "愛迪賽（Adicet）大舉裁員，宣告放棄自體免疫細胞療法",
-      "summary": "面對艱困的募資環境，愛迪賽暫時將紅斑性狼瘡的早期臨床優異成果放一邊，轉而聚焦「活體內（in vivo）」癌症細胞療法。",
-      "source": "BioPharma Dive",
-      "date": "2026-12-16",
-      "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "title": "這10家法國生醫新創公司，將形塑未來的醫療面貌",
+      "summary": "盤點10家具備突破性技術的法國生醫新創，這些公司正以創新研發實力，引領未來醫療趨勢並備受市場期待。",
+      "source": "Labiotech.eu",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
       "lang": "zh-TW"
     }
   ]

@@ -1,10 +1,10 @@
 {
   "module": "regulation",
-  "updated": "2026-12-21T01:40:56.283713+00:00",
+  "updated": "2026-12-21T20:01:06.654198+00:00",
   "items": [
     {
-      "title": "與國際戰略夥伴進行法規與資訊交流",
-      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）透過交流關鍵法規資訊，積極推動國際合作與任務執行。",
+      "title": "與國際戰略夥伴的法規與資訊交流",
+      "summary": "美國食品藥物管理局（FDA）生物製品評估與研究中心（CBER）持續與國際夥伴交流關鍵法規資訊，以推動生醫監管任務。",
       "source": "FDA Biologics",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
@@ -12,47 +12,39 @@
     },
     {
       "title": "外國法規線上研討會",
-      "summary": "由合規與生物製劑品質辦公室舉辦的線上外國法規研討會，提供最新的法規遵循資訊與解析。",
+      "summary": "由美國FDA合規與生物製品品質辦公室舉辦的線上外國法規研討會，提供最新法規資訊與合規指導。",
       "source": "Office of Compliance and Biologics Quality",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-compliance-and-biologics-quality",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑最新動態",
-      "summary": "掌握美國食品藥物管理局生物製劑評估暨研究中心（CBER）所發布的最新生醫產業與法規動態消息。",
+      "title": "生物製品最新動態",
+      "summary": "掌握美國FDA生物製品評 CBER 的最新消息與法規動態，提供生醫產業第一手政策資訊。",
       "source": "FDA Biologics",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑標準作業程序與政策（SOPPs）",
-      "summary": "這些標準作業程序與政策（SOPPs）提供美國食品藥物管理局生物製劑研究暨審查中心（CBER）內部人員執行業務時的依循規範。",
+      "title": "生物製品標準作業程序與政策（SOPPs）",
+      "summary": "美國FDA生物製品評估與研究中心（CBER）內部人員執行業務時所遵循的標準作業程序與政策規範。",
       "source": "FDA Biologics",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑工作坊、會議與研討會",
-      "summary": "提供由美國食品藥物管理局（FDA）CBER贊助或共同贊助的各類生物製劑研討會資訊，向大眾推廣並廣納各界意見。",
+      "title": "生物製品研討會與會議資訊",
+      "summary": "提供由美國FDA CBER 贊助或共同主辦的各類生物製品會議與研討會資訊，促進公眾教育並廣納各界意見。",
       "source": "FDA Biologics",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/workshops-meetings-conferences-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "OTP 指南網路研討會：降低結核分枝桿菌與敗血症相關病原體傳播風險之捐贈者資格判定最終指導原則",
-      "summary": "美國食品藥物管理局（FDA）治療產品辦公室（OTP）將舉辦線上公聽研討會，深入討論最新的捐贈者篩選與安全指導原則。",
-      "source": "02/17/2027",
-      "date": "2026-12-18",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-guidance-webinar-final-guidance-documents-donor-eligibility-determinations-reduce-risk",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "蚯蚓藥物開發取決於更優化的生物製程",
-      "summary": "一項針對41項研究的系統性文獻回顧發現，蚯蚓萃取物在抗菌、抗發炎與溶栓方面深具潛力，但目前仍有待突破。",
+      "title": "蚯蚓新藥開發有賴更先進的生物製程",
+      "summary": "一項針對41項研究的系統性文獻回顧發現，蚯蚓萃取物具備抗菌、抗發炎與溶血栓的潛力，但目前尚無藥物上市。",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
