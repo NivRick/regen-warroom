@@ -1,10 +1,10 @@
 {
   "module": "regulation",
-  "updated": "2026-12-23T03:00:13.504589+00:00",
+  "updated": "2026-12-23T17:43:15.929758+00:00",
   "items": [
     {
-      "title": "生物製劑作業規範與政策（SOPPs）",
-      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）內部人員執行業務時所遵循的標準作業程序與政策指南。",
+      "title": "生物製劑作業規範與政策",
+      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）內部人員執行業務時所遵循的標準作業程序與政策。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
@@ -12,31 +12,31 @@
     },
     {
       "title": "生物製劑最新動態",
-      "summary": "提供來自美國FDA生物製劑評估暨研究中心（CBER）的最新官方消息與產業動態資訊。",
+      "summary": "提供美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）發布的最新產業與法規消息。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "已核准之細胞與基因治療產品",
-      "summary": "由治療產品辦公室（OTP）所公佈的已取得藥證與核准上市之細胞治療與基因療法產品清單。",
+      "title": "已獲核准的細胞與基因療法產品",
+      "summary": "由治療產品辦公室（OTP）整理並列出所有獲得官方許可與上市核准的細胞及基因療法產品清單。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
       "lang": "zh-TW"
     },
     {
-      "title": "CBER針對FDA核准Zenddmya用於治療復發或難治性多發性骨髓瘤之聲明",
-      "summary": "美國FDA針對罕見且嚴重疾病社群所關注的新藥研發進展，發表官方審查聲明與說明。",
+      "title": "CBER針對FDA核准Zenddmya用於治療復發或難治型多發性骨髓瘤之聲明",
+      "summary": "美國食品藥物管理局（FDA）高度關注罕見且嚴重疾病社群所需的創新療法，並針對新藥核准發表官方聲明。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
       "lang": "zh-TW"
     },
     {
-      "title": "與國際戰略夥伴的法規與資訊交流",
-      "summary": "美國FDA生物製劑評估暨研究中心（CBER）持續與國際夥伴交流關鍵法規資訊，以推動全球生醫監管合作。",
+      "title": "與國際策略夥伴的法規與資訊交流",
+      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）持續與國際夥伴交流關鍵法規資訊，以落實核心使命。",
       "source": "FDA Biologics",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
@@ -44,15 +44,15 @@
     },
     {
       "title": "海外法規線上研討會",
-      "summary": "由合規與生物製劑品質辦公室舉辦的線上國際法規說明與交流研討會。",
+      "summary": "由法規遵循與生物製劑品質辦公室舉辦的線上國際法規專題研討會與交流活動。",
       "source": "Office of Compliance and Biologics Quality",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-compliance-and-biologics-quality",
       "lang": "zh-TW"
     },
     {
-      "title": "蚯蚓新藥開發關鍵在於優化生物製程",
-      "summary": "最新文獻顯示蚯蚓萃取物具抗發炎與溶栓潛力，但生物製程技術仍是其能否成功商品化的關鍵。",
+      "title": "蚯蚓新藥開發有賴更成熟的生物製程",
+      "summary": "最新文獻分析顯示蚯蚓萃取物具抗菌與抗發炎潛力，但生物製程技術仍待突破。",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",

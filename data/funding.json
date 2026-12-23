@@ -1,114 +1,122 @@
 {
   "module": "funding",
-  "updated": "2026-12-23T03:00:29.421945+00:00",
+  "updated": "2026-12-23T17:43:41.428660+00:00",
   "items": [
     {
-      "title": "疾病管制署公布再次消除麻疹計畫，但坦言需耗時多年",
-      "summary": "公衛專家警告，經費刪減與疫苗爭議恐將阻礙美國重新取得麻疹消除地位的計畫。",
+      "title": "生醫快訊：羅許重新",
+      "summary": "",
+      "source": "STAT News",
+      "date": "2026-12-23",
+      "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "觀點：STAT+：日本在再生醫學監管的冒險實驗不是美國的榜樣",
+      "summary": "STAT Lab Dish 專欄作家 Paul Knoepfler 寫道：“這不僅對日本有風險，而且其體係也會產生全球影響。”",
+      "source": "STAT News",
+      "date": "2026-12-23",
+      "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "杜興藥物研究下一步將走向何方？",
+      "summary": "儘管 Capricor 的細胞療法再次遭遇引人注目的挫折，但針對肌肉萎縮疾病的研發管線仍有更多創新。",
+      "source": "BioPharma Dive",
+      "date": "2026-12-23",
+      "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "STAT+：疾病預防控制中心發布再次消除麻疹的計劃 - 但表示這需要數年時間",
+      "summary": "公共衛生領導人警告說，資金削減和有關疫苗的混雜訊息可能會阻礙重新獲得消除麻疹地位的計畫。",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "研究報告指出：傳染病造成的死亡人數正在下降",
-      "summary": "過去三十年間，全球由傳染病引起的死亡人數從1990年的2050萬人下降至2023年的1830萬人。",
+      "title": "研究報告稱，傳染病造成的死亡人數正在下降",
+      "summary": "過去三十年來，傳染病造成的死亡人數從1990年的2,050萬人下降到2023年的1,830萬人。",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "業界快訊：吉立亞嵌合抗原受體T細胞療法（CAR-T）獲准、葛蘭素史克暫停抗體藥物複合體（ADC）臨床試驗等動態",
-      "summary": "在血癌新藥熱潮中，美國食品藥物管理局（FDA）批准了吉立亞的多發性骨髓瘤細胞治療。",
+      "title": "STAT+：Pharmalittle：我們正在閱讀有關吉利德 CAR-T細胞療法 批准、葛蘭素史克暫停 ADC 試驗招募等信息",
+      "summary": "隨著血癌新療法的蓬勃發展，美國食藥局（FDA） 批准了吉利德用於多發性骨髓瘤的 CAR-T細胞療法 療法",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "美國食品藥物管理局批准吉立亞多發性骨髓瘤細胞治療Zenddmya",
-      "summary": "吉立亞科學（Gilead Sciences）的嵌合抗原受體T細胞療法（CAR-T）獲得美國食品藥物管理局（FDA）核准，將與同類細胞治療正面交鋒。",
+      "title": "STAT+： 美國食藥局（FDA） 核准吉利德的多發性骨髓瘤細胞療法 Zenddmya",
+      "summary": "A CAR-T細胞療法 therapy for multiple myeloma from Gilead Sciences won 美國食藥局（FDA） approval, setting up a showdown with another 細胞治療.",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "參議院民主黨大老尋求意見，研擬如何動用百億美元重建美國公衛體系",
-      "summary": "參議員派蒂·莫瑞正在擬定計畫，準備投入數十億美元資金來重振科學與公共衛生體系。",
+      "title": "STAT+：參議院主要民主黨人就如何花費數十億美元重建美國公共衛生系統徵求意見",
+      "summary": "參議員帕蒂·莫瑞正在製定一項計劃，斥資數十億美元用於科學和公共衛生。",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "阿斯特捷利簡砍掉雙特異性抗癌藥物，研發遭遇挫折",
-      "summary": "這家英國製藥大廠決定擱置被看好成為重磅炸彈的volrustomig，這使該公司面臨更大壓力。",
+      "title": "研發踢到鐵板！阿斯特捷利康砍掉雙特異性抗癌新藥",
+      "summary": "英國藥廠阿斯特捷利康決定放棄曾被看好能成為重磅炸彈的癌症新藥 volrustomig，這項挫折無疑加大了公司的營運壓力。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
       "lang": "zh-TW"
     },
     {
-      "title": "吉利德的多發性骨髓瘤細胞治療獲美國食品藥物管理局（FDA）核准",
-      "summary": "吉利德透過近80億美元併購取得的細胞治療近期備受關注，儘管面臨市場龍頭競爭壓力，仍成功取得美國FDA核准上市。",
+      "title": "吉利德多發性骨髓瘤細胞治療獲美國食品藥物管理局（FDA）核准",
+      "summary": "透過近8億美元收購取得的 Zenddmya，近期面臨能否與市場銷量第一的 Carvykti 競爭的質疑。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
       "lang": "zh-TW"
     },
     {
-      "title": "若中美生醫交易受阻，3個關鍵數字揭示巨大風險",
-      "summary": "美國企業積極引進中國生醫新藥，但聯邦官員正評估祭出新的投資限制，這項政策恐將徹底重塑全球生醫產業格局。",
+      "title": "3個數字告訴你：若打壓中國生醫交易將付出什麼代價",
+      "summary": "隨著美國企業紛紛向中國生醫公司引進具潛力的新藥，聯邦官員正權衡可能重塑產業格局的新投資限制。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "lang": "zh-TW"
     },
     {
-      "title": "雇主與保險公司妥協，信諾集團旗下的健保機構Humana與NaviHealth分道揚鑣",
-      "summary": "本文深入探討職場健康保險的缺陷，以及Humana與NaviHealth結束合作關係的內幕。",
-      "source": "STAT News",
-      "date": "2026-12-21",
-      "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "美國食品藥物管理局對 Praxis 臨床試驗提出偏見疑慮",
-      "summary": "美國食品藥物管理局（FDA）駁回了 Praxis 精准醫學公司的癲癇療法，並公布了說明具體原因的完整回覆信函。",
-      "source": "STAT News",
-      "date": "2026-12-21",
-      "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "安進押注逾5億美元攜手新創公司搶攻RNAi藥物",
-      "summary": "安進與Soufflé Therapeutics達成總價值可能超過6億美元的合作，積極布局能精準調控基因表現的核糖核酸干擾（RNAi）新藥。",
+      "title": "安進押注逾5億美元投資新創公司的核糖核酸干擾（RNAi）藥物",
+      "summary": "透過與 Souffl&eacute; Therapeutics 達成總價值可能超過6億美元的大規模合作，安進旨在開發能發揮關鍵作用的 RNAi 藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華透過併購取得的免疫新藥在關鍵臨床試驗中失利",
-      "summary": "儘管該免疫療法近期才獲准治療乾燥症，但分析師認為其在治療免疫性血小板低下紫斑症的最新臨床試驗中受挫，前景添變數。",
+      "title": "諾華透過收購取得的免疫新藥在最新關鍵試驗中失利",
+      "summary": "分析師認為，儘管該藥物 ianalumab 先前已獲准用於修格蘭氏症（Sj&ouml;gren&rsquo;s disease），但此次在免疫性血小板低下紫斑症的挫敗仍是一大打擊。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
       "lang": "zh-TW"
     },
     {
-      "title": "艾伯維砸22億美元大動作收購減肥新藥，直逼禮來Zepbound",
-      "summary": "艾伯維透過與Raynovent Biotech合作，取得一款作用機制類似禮來熱銷減肥藥的新藥權利，未來有望每兩週注射一次。",
+      "title": "艾伯維砸22億美元收購減肥藥潛力股，強化肥胖症藥物產品線",
+      "summary": "透過與 Raynovent Biotech 的合作，艾伯維取得了一款作用機制與禮來熱銷藥物相似、但可能每兩週施打一次的新藥權利。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年Fierce生醫募資追蹤：Airfield募得2.85億美元，Terray完成1.57億美元C輪募資",
-      "summary": "最新生醫募資傳捷報，Airfield獲得2.85億美元資金挹注，Terray Therapeutics也順利完成1.57億美元的C輪募資。",
+      "title": "2026年生醫新創募資追蹤：Airfield 募得2.85億美元，Terray 完成1.57億美元 C 輪募資",
+      "summary": "Airfield 成功募得2.85億美元資金，Terray 則完成1.57億美元的 C 輪募資，展現生醫創投的持續熱絡。",
       "source": "Fierce Biotech",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
@@ -116,18 +124,10 @@
     },
     {
       "title": "法國持續穩居歐洲生醫產業重要募資重鎮",
-      "summary": "法國憑藉完善的創投生態系與政府支持，持續吸引大量資金活水，穩坐歐洲生醫產業最具發展潛力的核心募資樞紐之一。",
+      "summary": "法國憑藉完善的創新生態系與資金支持，持續保持其作為歐洲領先生醫募資樞紐的關鍵地位。",
       "source": "PharmTech.com",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "這10家法國生醫新創公司將引領未來醫療新潮流",
-      "summary": "盤點法國最具潛力的10家生醫新創，這些創新團隊正以突破性技術與前瞻療法，蓄勢待發準備改變未來人類的疾病治療方式。",
-      "source": "Labiotech.eu",
-      "date": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX2VmNEtESGljbW9pZkkzT3c5XzVZV1F6ZXlwZ0QwWjFTZ2pXRWgtUV8wZldxbXhuOHB0WmhDVm5uQ2F6aXVxWUl3Y2hMSFA2T0VsdU5QRmZWT3lmRXpPYk5vdFd6WG8tQ2FqY2VB?oc=5",
       "lang": "zh-TW"
     }
   ]
