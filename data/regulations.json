@@ -1,6 +1,6 @@
 {
   "module": "regulation",
-  "updated": "2026-12-24T02:58:52.497309+00:00",
+  "updated": "2026-12-24T17:31:22.311949+00:00",
   "items": [
     {
       "title": "生物製劑作業規範與政策（SOPPs）",
@@ -12,47 +12,47 @@
     },
     {
       "title": "生物製劑最新動態",
-      "summary": "提供美國FDA生物製 CBER 的最新產業動態與官方消息。",
+      "summary": "提供美國FDA生物製劑評估暨研究中心（CBER）發布的最新官方消息與產業動態。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
-      "title": "已核准之細胞與基因治療產品",
-      "summary": "治療產品辦公室（OTP）所列出已取得官方許可與核准上市的細胞及基因治療產品清單。",
+      "title": "已核准之細胞與基因療法產品",
+      "summary": "治療產品辦公室（OTP）所列出之取得官方許可與核准上市的細胞治療與基因療法產品清單。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
       "lang": "zh-TW"
     },
     {
-      "title": "CBER針對FDA核准Zenddmya用於治療復發或難治性多發性骨髓瘤之聲明",
-      "summary": "美國FDA針對罕見且嚴重疾病社群所關注的創新治療藥物審查進展發表官方聲明。",
+      "title": "CBER針對FDA核准Zenddmya治療復發或難治型多發性骨髓瘤之聲明",
+      "summary": "美國FDA針對罕見及嚴重疾病療法的高度關注，發表關於新藥獲准用於治療復發或難治型多發性骨髓瘤的官方聲明。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
       "lang": "zh-TW"
     },
     {
-      "title": "與國際策略夥伴的法規與資訊交流",
-      "summary": "美國FDA生物製劑評估暨研究中心（CBER）與國際夥伴持續交流關鍵法規資訊，以推動全球生醫合作。",
+      "title": "與國際戰略夥伴的法規與資訊交流",
+      "summary": "美國FDA生物製劑評估暨研究中心（CBER）為推動任務，持續與國際夥伴進行關鍵法規資訊的交流。",
       "source": "FDA Biologics",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
       "lang": "zh-TW"
     },
     {
-      "title": "境外法規網路研討會",
-      "summary": "由合規與生物製劑品質辦公室舉辦的線上境外法規專業研討會。",
+      "title": "國外法規研討會（網路線上版）",
+      "summary": "由合規與生物製劑品質辦公室舉辦的線上國外法規研討會資訊。",
       "source": "Office of Compliance and Biologics Quality",
       "date": "2026-12-18",
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-compliance-and-biologics-quality",
       "lang": "zh-TW"
     },
     {
-      "title": "蚯蚓新藥開發有賴更成熟的生物製程",
-      "summary": "最新研究發現蚯蚓萃取物具抗發炎與溶栓潛力，但生物製程技術仍待突破。",
+      "title": "蚯蚓新藥開發有賴更先進的生物製程",
+      "summary": "最新系統性文獻回顧指出蚯蚓萃取物具抗菌、抗發炎及溶栓潛力，但生物製程技術仍待突破。",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",

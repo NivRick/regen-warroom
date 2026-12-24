@@ -1,23 +1,13 @@
 {
-  "updated": "2026-12-24T02:59:42.028919+00:00",
+  "updated": "2026-12-24T17:32:26.105899+00:00",
   "stocks": [
-    {
-      "code": "1784",
-      "name": "訊聯",
-      "tier": "上游",
-      "close": "49.55",
-      "change": "+1.60",
-      "change_pct": 3.34,
-      "date": "115/12/24",
-      "market": "OTC"
-    },
     {
       "code": "4170",
       "name": "鑫品生醫",
       "tier": "上游",
       "close": "10.40",
-      "change": "0.00",
-      "change_pct": 0.0,
+      "change": "+0.32",
+      "change_pct": 3.17,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -25,31 +15,11 @@
       "code": "4186",
       "name": "尖端醫",
       "tier": "上游",
-      "close": "5.46",
-      "change": "+0.22",
-      "change_pct": 4.2,
+      "close": "5.87",
+      "change": "+0.56",
+      "change_pct": 10.55,
       "date": "115/12/24",
       "market": "ESB"
-    },
-    {
-      "code": "6461",
-      "name": "益得",
-      "tier": "上游",
-      "close": "26.00",
-      "change": "-0.95",
-      "change_pct": -3.53,
-      "date": "115/12/24",
-      "market": "OTC"
-    },
-    {
-      "code": "6712",
-      "name": "長聖",
-      "tier": "上游",
-      "close": "150.50",
-      "change": "+1.50",
-      "change_pct": 1.01,
-      "date": "115/12/24",
-      "market": "OTC"
     },
     {
       "code": "6794",
@@ -75,9 +45,9 @@
       "code": "6891",
       "name": "樂迦再生",
       "tier": "上游",
-      "close": "28.25",
-      "change": "0.00",
-      "change_pct": 0.0,
+      "close": "28.10",
+      "change": "-0.29",
+      "change_pct": -1.02,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -85,9 +55,9 @@
       "code": "6892",
       "name": "台寶生醫",
       "tier": "上游",
-      "close": "33.60",
-      "change": "+1.89",
-      "change_pct": 5.96,
+      "close": "32.10",
+      "change": "-0.76",
+      "change_pct": -2.31,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -95,9 +65,9 @@
       "code": "6704",
       "name": "國璽幹細胞",
       "tier": "上游",
-      "close": "17.05",
-      "change": "+0.04",
-      "change_pct": 0.24,
+      "close": "17.20",
+      "change": "+0.28",
+      "change_pct": 1.65,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -105,9 +75,9 @@
       "code": "4724",
       "name": "宣捷",
       "tier": "上游",
-      "close": "6.95",
-      "change": "-0.23",
-      "change_pct": -3.2,
+      "close": "7.46",
+      "change": "+0.59",
+      "change_pct": 8.59,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -115,29 +85,19 @@
       "code": "6973",
       "name": "永立榮",
       "tier": "上游",
-      "close": "57.80",
-      "change": "+1.93",
-      "change_pct": 3.45,
+      "close": "58.50",
+      "change": "+1.02",
+      "change_pct": 1.77,
       "date": "115/12/24",
       "market": "ESB"
-    },
-    {
-      "code": "6986",
-      "name": "和迅",
-      "tier": "上游",
-      "close": "32.20",
-      "change": "+0.40",
-      "change_pct": 1.26,
-      "date": "115/12/24",
-      "market": "OTC"
     },
     {
       "code": "6748",
       "name": "亞果生醫",
       "tier": "中游",
-      "close": "200.50",
-      "change": "+17.01",
-      "change_pct": 9.27,
+      "close": "190.50",
+      "change": "-7.35",
+      "change_pct": -3.71,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -146,8 +106,8 @@
       "name": "大江基因",
       "tier": "中游",
       "close": "30.00",
-      "change": "-0.50",
-      "change_pct": -1.64,
+      "change": "+0.43",
+      "change_pct": 1.45,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -155,9 +115,9 @@
       "code": "6976",
       "name": "育世博",
       "tier": "中游",
-      "close": "7.89",
-      "change": "-0.13",
-      "change_pct": -1.62,
+      "close": "8.12",
+      "change": "+0.27",
+      "change_pct": 3.44,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -172,26 +132,6 @@
       "market": "TWSE"
     },
     {
-      "code": "3118",
-      "name": "進階",
-      "tier": "下游",
-      "close": "29.35",
-      "change": "+0.65",
-      "change_pct": 2.26,
-      "date": "115/12/24",
-      "market": "OTC"
-    },
-    {
-      "code": "3224",
-      "name": "三顧",
-      "tier": "下游",
-      "close": "31.90",
-      "change": "-1.00",
-      "change_pct": -3.04,
-      "date": "115/12/24",
-      "market": "OTC"
-    },
-    {
       "code": "6550",
       "name": "北極星藥",
       "tier": "下游",
@@ -202,22 +142,12 @@
       "market": "TWSE"
     },
     {
-      "code": "6662",
-      "name": "樂斯科",
-      "tier": "下游",
-      "close": "30.00",
-      "change": "+2.00",
-      "change_pct": 7.14,
-      "date": "115/12/24",
-      "market": "OTC"
-    },
-    {
       "code": "6814",
       "name": "路迦生醫",
       "tier": "下游",
-      "close": "23.30",
-      "change": "-0.26",
-      "change_pct": -1.1,
+      "close": "23.65",
+      "change": "+0.23",
+      "change_pct": 0.98,
       "date": "115/12/24",
       "market": "ESB"
     },
@@ -225,9 +155,9 @@
       "code": "6939",
       "name": "啟弘生技",
       "tier": "下游",
-      "close": "17.20",
-      "change": "-1.00",
-      "change_pct": -5.49,
+      "close": "17.50",
+      "change": "-0.02",
+      "change_pct": -0.11,
       "date": "115/12/24",
       "market": "ESB"
     }
