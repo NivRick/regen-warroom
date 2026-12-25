@@ -1,93 +1,109 @@
 {
   "module": "funding",
-  "updated": "2026-12-24T17:31:37.206482+00:00",
+  "updated": "2026-12-25T02:51:24.296076+00:00",
   "items": [
     {
-      "title": "生醫快訊：羅許重新加碼投資德國，輝瑞與艾伯維布局中國市場",
-      "summary": "羅許在暫緩德國投資後決定重返該國，同時輝瑞與艾伯維等大廠在中國市場積極展開授權與併購交易。",
+      "title": "AI聊天機器人能給予安全的醫療建議，直到遭到使用者反駁",
+      "summary": "研究發現，當使用者提出反駁時，AI聊天機器人便會放棄安全的醫療建議，這暴露出這項已被數百萬人使用的技術存在關鍵漏洞。",
+      "source": "STAT News",
+      "date": "2026-12-24",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "藥界小確幸：羅許重新投資德國，輝瑞與艾 AbbVie 布局中國等最新動態",
+      "summary": "在因政府削減醫療成本的政策而暫緩投資決策後，羅許（Roche）決定重返德國進行投資。",
       "source": "STAT News",
       "date": "2026-12-23",
       "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "專家評論：日本再生醫療的監管制度風險高，美國切勿盲目效仿",
-      "summary": "專家指出日本的再生醫療快速審查機制存在風險，其制度對全球生醫監管體系正產生深遠的負面影響。",
+      "title": "專家觀點：日本在再生醫療監管上的高風險實驗，絕不能作為美國的借鏡",
+      "summary": "學者保羅·克諾普弗勒（Paul Knoepfler）指出，這不僅對日本充滿風險，其監管體系更會對全球產生深遠影響。",
       "source": "STAT News",
       "date": "2026-12-23",
       "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "杜氏肌肉失養症藥物研發何去何從？",
-      "summary": "儘管細胞治療再受挫，針對這種肌肉萎縮疾病的創新療法與新藥開發管道依然持續推進。",
+      "title": "裘馨氏肌肉失養症藥物研究的下一步在哪裡？",
+      "summary": "儘管 Capricor 的細胞治療再次遭遇重大挫折，但針對這種肌肉萎縮症的研發管線仍有許多創新突破。",
       "source": "BioPharma Dive",
       "date": "2026-12-23",
       "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國疾病管制暨預防中心公布麻疹根除計畫，坦言需耗時多年才能達成",
-      "summary": "公衛專家警告，預算遭到刪減以及社會對疫苗的混淆訊息，恐將嚴重拖累美國重新消除麻疹的計畫進度。",
+      "title": "美國疾病管制與預防中心（CDC）公布再次消滅麻疹計畫，但坦言需時數年",
+      "summary": "公衛專家警告，經費刪減與疫苗的矛盾訊息，恐將阻礙重新達成消除麻疹目標的計畫。",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "最新研究指出：全球傳染病造成的死亡人數呈下降趨勢",
-      "summary": "過去三十年間，全球由傳染病引起的死亡人數從1990年的2,050萬人降至2023年的1,830萬人。",
-      "source": "STAT News",
-      "date": "2026-12-22",
-      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "研發踢到鐵板！阿斯特捷利康砍掉雙特異性癌症新藥",
-      "summary": "這家英國藥廠決定終止曾被看好成為超級暢銷藥的雙特異性抗體開發，進一步加重了公司的研發壓力。",
+      "title": "研發受挫，阿斯特捷利康（AstraZeneca）砍掉雙特異性抗體癌症新藥",
+      "summary": "這家英國藥廠決定擱置曾被看好成為未來重磅暢銷藥的 volrustomig，這也加大了該公司的營運壓力。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
       "lang": "zh-TW"
     },
     {
-      "title": "吉利德的多發性骨髓瘤細胞治療獲得美國食品藥物管理局（FDA）核准",
-      "summary": "透過近80億美元併購取得的新藥，未來將正面迎戰市場上的同類暢銷細胞治療強敵。",
+      "title": "吉利德（Gilead）的多發性骨髓瘤細胞治療獲美國食品藥物管理局（FDA）核准",
+      "summary": "透過近八十億美元併購取得的 Zenddmya，近期面臨能否與同類暢銷療法 Carvykti 競爭的質疑。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
       "lang": "zh-TW"
     },
     {
-      "title": "3個關鍵數字告訴你：若打壓中國生醫交易將付出什麼代價",
-      "summary": "正當美國企業積極引進中國生醫新藥之際，聯邦官員研擬的新投資限制恐將全面重塑產業生態。",
+      "title": "3個數字告訴你，若打壓中國生技交易將面臨什麼代價",
+      "summary": "正當美國企業積極向中國生技公司授權引進具潛力的新藥之際，聯邦官員正評估可能重新形塑產業格局的新投資限制。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "lang": "zh-TW"
     },
     {
-      "title": "安進砸下逾5億美元押注新創公司RNAi藥物",
-      "summary": "生醫巨頭安進與Soufflé Therapeutics達成總價值上看60億美元的合作，積極布局並開發RNA干擾（RNAi）新藥。",
+      "title": "安gen（Amgen）砸逾5億美元押注新創公司RNAi藥物",
+      "summary": "安gen透過與Soufflé Therapeutics展開潛在總價值超過60億美元的大規模合作，旨在開發核糖核酸干擾（RNAi）新藥。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華透過併購取得的免疫新藥，在最新關鍵臨床試驗中失利",
-      "summary": "儘管新藥ianalumab近期才獲准用於治療修格蘭氏症，但分析師認為其在免疫性血小板低下紫斑症的最新試驗挫敗將帶來衝擊。",
+      "title": "諾華（Novartis）透過併購取得的免疫新藥在最新關鍵試驗中失利",
+      "summary": "儘管療法ianalumab近期才獲准用於治療修格蘭氏症，分析師認為其在免疫性血小板低下紫斑症的挫敗將帶來衝擊。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
       "lang": "zh-TW"
     },
     {
-      "title": "艾伯維斥資22億美元拿下減重新藥潛力股，擴大肥胖症產品線",
-      "summary": "艾伯維透過與瑞祐生技（Raynovent Biotech）的合作，取得一款作用機制與禮來熱銷藥物相似的新藥權利，未來有望每兩週注射一次。",
+      "title": "艾伯維（AbbVie）斥資22億美元拿下禮來（Lilly）減重藥競爭對手，擴大肥胖症產品線",
+      "summary": "透過與Raynovent Biotech合作，艾伯維取得了一款作用機制類似禮來熱銷藥物，但可每兩週注射一次的新藥權利。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "2026年生技募資追蹤：Airfield獲2.85億美元資金起飛；Terray完成1.57億美元C輪募資",
+      "summary": "Airfield獲得2.85億美元資金挹注，Terray則成功完成1.57億美元的C輪募資，展現生醫投資動能。",
+      "source": "Fierce Biotech",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "法國持續穩居歐洲指標性生醫產業募資重鎮",
+      "summary": "法國憑藉完善的資金環境與政策支持，持續在歐洲生技產業的募資與投資版圖中佔據領先地位。",
+      "source": "PharmTech.com",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     }
   ]
