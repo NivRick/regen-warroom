@@ -1,26 +1,26 @@
 {
   "module": "funding",
-  "updated": "2026-12-25T02:51:24.296076+00:00",
+  "updated": "2026-12-25T17:27:50.897882+00:00",
   "items": [
     {
-      "title": "AI聊天機器人能給予安全的醫療建議，直到遭到使用者反駁",
-      "summary": "研究發現，當使用者提出反駁時，AI聊天機器人便會放棄安全的醫療建議，這暴露出這項已被數百萬人使用的技術存在關鍵漏洞。",
+      "title": "AI聊天機器人能提供安全的醫療建議——直到遇到使用者質疑",
+      "summary": "研究發現，當使用者提出質疑時，AI聊天機器人便會放棄安全的醫療建議，這暴露了這項被數百萬人使用的技術所存在的重大缺陷。",
       "source": "STAT News",
       "date": "2026-12-24",
       "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "藥界小確幸：羅許重新投資德國，輝瑞與艾 AbbVie 布局中國等最新動態",
-      "summary": "在因政府削減醫療成本的政策而暫緩投資決策後，羅許（Roche）決定重返德國進行投資。",
+      "title": "藥界小確幸：羅許重新投資德國，輝瑞與艾伯維布局中國市場等最新動態",
+      "summary": "在因政府削減醫療費用的政策而暫緩當地投資決策後，羅許（Roche）決定重返德國進行投資。",
       "source": "STAT News",
       "date": "2026-12-23",
       "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "專家觀點：日本在再生醫療監管上的高風險實驗，絕不能作為美國的借鏡",
-      "summary": "學者保羅·克諾普弗勒（Paul Knoepfler）指出，這不僅對日本充滿風險，其監管體系更會對全球產生深遠影響。",
+      "title": "專家觀點：日本再生醫療監管的高風險實驗，絕不能成為美國的效仿對象",
+      "summary": "專家指出，日本的再生醫療監管制度不僅對自身充滿風險，其影響力更擴及全球，不適合美國作為借鏡。",
       "source": "STAT News",
       "date": "2026-12-23",
       "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
@@ -28,23 +28,23 @@
     },
     {
       "title": "裘馨氏肌肉失養症藥物研究的下一步在哪裡？",
-      "summary": "儘管 Capricor 的細胞治療再次遭遇重大挫折，但針對這種肌肉萎縮症的研發管線仍有許多創新突破。",
+      "summary": "儘管Capricor的細胞治療遭遇另一次備受關注的挫折，但在治療這種肌肉萎縮疾病的產品線中，仍有更多創新正在進行。",
       "source": "BioPharma Dive",
       "date": "2026-12-23",
       "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國疾病管制與預防中心（CDC）公布再次消滅麻疹計畫，但坦言需時數年",
-      "summary": "公衛專家警告，經費刪減與疫苗的矛盾訊息，恐將阻礙重新達成消除麻疹目標的計畫。",
+      "title": "美國疾病管制暨預防中心（CDC）公布再次消除麻疹計畫——但坦言需要多年時間",
+      "summary": "公衛領袖警告，經費刪減與疫苗的矛盾訊息，恐將阻礙美國重新恢復麻疹消除狀態的計畫。",
       "source": "STAT News",
       "date": "2026-12-22",
       "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "研發受挫，阿斯特捷利康（AstraZeneca）砍掉雙特異性抗體癌症新藥",
-      "summary": "這家英國藥廠決定擱置曾被看好成為未來重磅暢銷藥的 volrustomig，這也加大了該公司的營運壓力。",
+      "title": "研發受挫，阿斯特捷利康（AstraZeneca）砍掉雙特異性癌症新藥",
+      "summary": "這家英國藥廠決定擱置曾被預期為未來超級暢銷藥的volrustomig，這加大了該公司的營運壓力。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
@@ -52,47 +52,47 @@
     },
     {
       "title": "吉利德（Gilead）的多發性骨髓瘤細胞治療獲美國食品藥物管理局（FDA）核准",
-      "summary": "透過近八十億美元併購取得的 Zenddmya，近期面臨能否與同類暢銷療法 Carvykti 競爭的質疑。",
+      "summary": "透過近8億美元收購獲得的Zenddmya，近期面臨能否與同類市場銷售冠軍Carvykti競爭的質疑。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
       "lang": "zh-TW"
     },
     {
-      "title": "3個數字告訴你，若打壓中國生技交易將面臨什麼代價",
-      "summary": "正當美國企業積極向中國生技公司授權引進具潛力的新藥之際，聯邦官員正評估可能重新形塑產業格局的新投資限制。",
+      "title": "3個數字告訴你，阻斷中美生技交易將面臨什麼代價",
+      "summary": "正當美國公司積極向中國生技公司引進潛力新藥之際，聯邦官員正研擬可能重塑產業格局的新投資限制。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "lang": "zh-TW"
     },
     {
-      "title": "安gen（Amgen）砸逾5億美元押注新創公司RNAi藥物",
-      "summary": "安gen透過與Soufflé Therapeutics展開潛在總價值超過60億美元的大規模合作，旨在開發核糖核酸干擾（RNAi）新藥。",
+      "title": "安進砸逾5億美元押注新創公司RNAi藥物",
+      "summary": "安進與Soufflé Therapeutics達成潛在價值超過60億美元的重磅合作，全力開發新型核糖核酸干擾（RNAi）藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華（Novartis）透過併購取得的免疫新藥在最新關鍵試驗中失利",
-      "summary": "儘管療法ianalumab近期才獲准用於治療修格蘭氏症，分析師認為其在免疫性血小板低下紫斑症的挫敗將帶來衝擊。",
+      "title": "諾華透過併購取得的免疫新藥在關鍵臨床試驗中失利",
+      "summary": "儘管ianalumab近期才獲准用於治療修格蘭氏症，但在自體免疫血小板低下紫斑症的最新臨床試驗中傳出挫敗。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
       "lang": "zh-TW"
     },
     {
-      "title": "艾伯維（AbbVie）斥資22億美元拿下禮來（Lilly）減重藥競爭對手，擴大肥胖症產品線",
-      "summary": "透過與Raynovent Biotech合作，艾伯維取得了一款作用機制類似禮來熱銷藥物，但可每兩週注射一次的新藥權利。",
+      "title": "艾伯維斥資22億美元卡位減重藥市場，引進Zepbound強勁對手",
+      "summary": "艾伯維透過與Raynovent Biotech合作，取得一款作用機制類似禮來熱銷減重藥的潛力新藥，未來有望每兩週注射一次。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年生技募資追蹤：Airfield獲2.85億美元資金起飛；Terray完成1.57億美元C輪募資",
-      "summary": "Airfield獲得2.85億美元資金挹注，Terray則成功完成1.57億美元的C輪募資，展現生醫投資動能。",
+      "title": "2026年生技募資追蹤：Airfield獲投2.85億美元，Terray完成1.57億美元C輪募資",
+      "summary": "生技新創募資熱潮不斷，Airfield與Terray近期分別完成大額募資，展現投資人對生醫產業的前景信心。",
       "source": "Fierce Biotech",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
@@ -100,7 +100,7 @@
     },
     {
       "title": "法國持續穩居歐洲指標性生醫產業募資重鎮",
-      "summary": "法國憑藉完善的資金環境與政策支持，持續在歐洲生技產業的募資與投資版圖中佔據領先地位。",
+      "summary": "憑藉完善的資本市場與政策支持，法國在歐洲生技產業的募資與投資樞紐地位依然屹",
       "source": "PharmTech.com",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",

@@ -1,178 +1,178 @@
 {
   "module": "research",
-  "updated": "2026-12-25T02:50:53.849332+00:00",
+  "updated": "2026-12-25T17:27:25.132166+00:00",
   "items": [
     {
-      "title": "三層藥物洗脫支架控制藥物釋放的計算模型",
-      "summary": "本研究開發經驗證的二維軸對稱計算模型，深入探討藥物洗脫支架（DES）的藥物釋放機制，以提升心血管疾病治療效果。",
+      "title": "高濃度血小板血漿合併體外震波治療勃起功能障礙：為期十二個月的勃起功能與生活品質追蹤",
+      "summary": "本研究比較高濃度血小板血漿（PRP）單獨治療，與PRP合併放射狀體外震波治療（rESWT）用於改善男性勃起功能障礙的12個月長期成效。",
+      "source": "PubMed",
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241487/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "三層藥物洗脫支架控制藥物釋放之計算模型",
+      "summary": "本研究開發經驗證的二維軸對稱計算模型，深入探討藥物洗脫支架（DESs）的藥物釋放機制，以優化新一代心血管支架的臨床治療表現。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43230637/",
       "lang": "zh-TW"
     },
     {
-      "title": "嵌合抗原受體T細胞療法術後免疫效應細胞相關神經毒性症候群之腦波檢查：風險分層與臨床應用",
-      "summary": "探討嵌合抗原受體T細胞療法（CAR-T）常見且嚴重的神經毒性併發症，透過腦波檢查（EEG）進行風險分層與臨床應用評估。",
+      "title": "嵌合抗原受體T細胞療法後免疫效應細胞相關神經毒性症候群之腦波檢查：風險分層與臨床應用",
+      "summary": "免疫效應細胞相關神經毒性症候群（ICANS）是嵌合抗原受體T細胞療法（CAR-T）常見且嚴重的併發症，本篇探討腦波（EEG）在風險評估上的應用。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43163840/",
       "lang": "zh-TW"
     },
     {
-      "title": "生醫水膠與動物牙齦組織之評估：對工程化三維牙齦模型的影響",
-      "summary": "建構三維牙齦模型的首要步驟，在於挑選能高度模仿原生人類牙齦細胞外基質的合適基質，本研究對此進行了全面評估。",
+      "title": "生醫水膠與動物牙齦組織之性能評估：對工程化三維牙齦模型的啟發",
+      "summary": "建構三維牙齦模型的首要任務，是挑選能高度模擬天然人類牙齦細胞外基質的合適基質，本研究對比了生醫水膠與動物組織的實際表現。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105124/",
       "lang": "zh-TW"
     },
     {
-      "title": "工程化人類生物學",
-      "summary": "動物模型長期支撐臨床前生醫研究，但面臨倫理爭議、高成本與物種差異等挑戰，促使人類生物學工程技術的快速發展。",
+      "title": "人工模擬人類生物學",
+      "summary": "動物模型長期支撐著臨床前生醫研究，但伴隨而來的倫理爭議、高昂成本與物種差異，促使產業界加速發展能更精準對應人體的替代方案。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
       "lang": "zh-TW"
     },
     {
-      "title": "用於腦出血的人類血腦障壁模型：從傳統體外系統到先進微生理平台",
-      "summary": "腦出血（ICH）是最致命的中風類型，本研究探討從傳統體外系統到先進微生理平台的人類血腦障壁（BBB）模型發展。",
+      "title": "用於腦出血的人類血腦障門模型：從傳統體外系統到先進微生理平台",
+      "summary": "自發性腦出血（ICH）是致死率最高的中風類型，本研究探討從傳統體外系統到微生理平台等不同血腦障門（BBB）模型在腦出血研究中的應用。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43104993/",
       "lang": "zh-TW"
     },
     {
-      "title": "3D列印鎂鋅豐富的矽酸鈣生物陶瓷複合材料：賦予有益於骨缺損修復的出色協同效應",
-      "summary": "探討含鎂或鋅的矽酸鈣生物陶瓷在骨缺損修復上的優異造骨活性，透過3D列印技術展現出色的協同治療效果。",
+      "title": "三維列印鎂鋅豐富的矽酸鈣生物陶瓷複合材料：賦予促進骨缺損修復的出色協同效應",
+      "summary": "阿克曼石（AKE）與哈代石（HAR）等含鎂或鋅的矽酸鈣生物陶瓷具備優異的造骨活性，本研究透過三維列印技術開發出利於骨修復的新型複合材料。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219520/",
       "lang": "zh-TW"
     },
     {
-      "title": "遞送M2巨噬細胞的微管道水膠平台：透過抑制HMGB1-TLR2訊號傳遞促進功能性肌肉再生",
-      "summary": "針對肌肉大量缺損（VML）的臨床挑戰，本研究開發微管道水膠平台遞送M2巨噬細胞，成功實現功能性肌肉再生。",
+      "title": "搭載M2型巨噬細胞的微通道水膠平台：透過抑制HMGB1-TLR2訊息傳導促進肌肉功能性再生",
+      "summary": "體積性肌肉缺損（VML）的修復一直是臨床上的重大挑戰，本研究利用特殊水膠平台遞送巨噬細胞，成功實現受損肌肉的功能性再生。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219509/",
       "lang": "zh-TW"
     },
     {
-      "title": "關鍵尺寸骨缺損之再生醫學研究",
-      "summary": "關鍵尺寸骨缺損的再生往往受阻於失調的病理微環境，本研究聚焦於氧化壓力與發炎失調的改善策略。",
+      "title": "微環境失調與骨缺損再生",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219487/",
       "lang": "zh-TW"
     },
     {
-      "title": "脊髓仿生阿格林基質重塑可促進誘導多能幹細胞衍生神經類器官的突觸生成與缺氧抵抗力",
-      "summary": "由誘導多能幹細胞（iPSC）衍生的脊髓類器官具有巨大潛力，可作為直接觀察的三維模型。",
+      "title": "仿生脊髓基質重塑提升誘導多能幹細胞（iPSC）神經類器官的突觸生成與抗缺氧能力。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43214697/",
       "lang": "zh-TW"
     },
     {
-      "title": "嵌合抗原受體巨噬細胞：多疾病治療的基本機制與前沿進展",
-      "summary": "嵌合抗原受體巨噬細胞（CAR-M）已成為一種基於工程化先天免疫細胞的新型治療療法。",
+      "title": "嵌合抗原受體巨噬細胞：多重疾病治療的基本機制與最新進展。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43214676/",
       "lang": "zh-TW"
     },
     {
-      "title": "三維生物列印生物活性混合基質促進豬模型全層燒傷癒合",
-      "summary": "燒傷是全球第四常見的傷害，會造成嚴重的發病率和長期障礙。",
+      "title": "3D生物列印生物活性混和基質促進豬隻模型的全層燒傷癒合。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170044/",
       "lang": "zh-TW"
     },
     {
-      "title": "人類間質幹細胞（MSC）球體的自發性成骨分化及其表觀遺傳機制",
-      "summary": "傳統自體骨移植的限制以及漫長的製備過程，阻礙了關鍵尺寸骨缺損的修復。",
+      "title": "人類間質幹細胞（MSC）球體的自發性成骨分化及其表觀遺傳機制。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170024/",
       "lang": "zh-TW"
     },
     {
-      "title": "透過水相分離製備用於齒槽骨再生的殼硬化微孔水膠",
-      "summary": "高孔隙水膠能促進組織工程中的物質運輸與細胞整合，但通常結構強度較差。",
+      "title": "透過水相分離打造硬殼微孔水膠以促進齒槽骨再生。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43169991/",
       "lang": "zh-TW"
     },
     {
-      "title": "用於複雜多組織工程的三維混合生物列印",
-      "summary": "三維生物列印透過打造複雜且符合生理特徵的結構，徹底革新了組織工程領域。",
+      "title": "用於複雜多重組織工程的3D混和生物列印技術。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43162577/",
       "lang": "zh-TW"
     },
     {
-      "title": "用於類器官移植與功能恢復之水膠載體的機械生物學共同設計",
-      "summary": "類器官技術能讓細胞自行組裝，為疾病建模、藥物篩選和再生醫療提供強大平台。",
+      "title": "用於類器官移植與功能恢復之水膠載體的力學生物學共同設計。",
+      "summary": "空白，請自動生成",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43150998/",
       "lang": "zh-TW"
     },
     {
-      "title": "利用可調控化學遺傳學調節運動輸出：邁向痙攣治療的新療法",
-      "summary": "痙攣可能由中樞神經系統損傷引起，例如脊髓損傷或中風，最終導致運動神經元異常。",
+      "title": "利用可調控化學遺傳學調節運動輸出：邁向痙攣症的新型治療法。",
+      "summary": "痙攣症常由中樞神經系統損傷（如脊髓損傷或中風）引起，這些傷害最終會導致運動神經元異常，本研究正開發創新的化學調控治療策略。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219753/",
       "lang": "zh-TW"
     },
     {
-      "title": "利用腺相關病毒9型載體表現普魯蘭酶基因療法治療犬類第三a型肝醣儲積症模型",
-      "summary": "本研究發表了一項針對第三型肝醣儲積症（GSD III）的創新基因療法，利用腺相關病毒（AAV）載體在動物模型中展現良好治療潛力。",
+      "title": "以腺相關病毒九型載體表現普魯蘭酶基因療法治療第三a型肝醣儲積症犬隻模式。",
+      "summary": "我們近期針對第三型肝醣儲積症（GSD III），發表了一項採用腺相關病毒（AAV）載體的創新基因療法研究成果。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219668/",
       "lang": "zh-TW"
     },
     {
-      "title": "成年大鼠大腦皮質中AAV1介導的PI3Kδ過度表現維持一年穩定，未引發腫瘤、神經膠質細胞反應或全身性副作用",
-      "summary": "科學家評估腺相關病毒（AAV）介導的基因療法在治療神經退化性疾病的應用，證實其長期表現具高度穩定性且安全性良好。",
+      "title": "成鼠大腦皮質中AAV1介導的PI3Kδ過度表現維持一年穩定，未引起腫瘤、神經膠質細胞反應或全身性副作用。",
+      "summary": "利用腺相關病毒（AAV）載體進行基因療法已廣泛應用於開發神經退化性疾病的治療方法，本研究證實其長期安全性良好。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43217455/",
       "lang": "zh-TW"
     },
     {
-      "title": "牙髓幹細胞與人體脫落乳牙幹細胞之條件培養基比較蛋白質體學分析",
-      "summary": "間質幹細胞條件培養基（MSC-CM）的特性會因細胞來源而異，本研究深入比較了不同牙源幹細胞分泌物的蛋白組成差異。",
+      "title": "牙髓幹細胞與人類脫落乳牙幹細胞之條件培養基的比較蛋白質體學分析。",
+      "summary": "間質幹細胞條件培養基（MSC-CM）的特性會因細胞來源而異，本研究深入比較了不同牙科來源幹細胞的分泌蛋白差異。",
       "source": "PubMed",
       "date": "2026-12-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219762/",
       "lang": "zh-TW"
     },
     {
-      "title": "具點狀圖案之合成高分子支架，用於人類誘導多能幹細胞聚集團之穩定形成與心肌分化",
-      "summary": "源自人類誘導多能幹細胞（hiPSC）的心肌細胞聚集團是再生醫療的重要潛力素材，本研究開發新支架以提升其分化效率。",
-      "source": "PubMed",
-      "date": "2026-12-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43219558/",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "[第二期臨床試驗] Tovorafenib治療高度膠質瘤與瀰漫性內因性橋腦神經膠質瘤（DIPG）之研究",
-      "summary": "狀態：尚未招募｜主辦：Nationwide Children's Hospital｜本臨床試驗旨在評估標靶藥物tovorafenib治療兒童腦瘤患者的療效。",
+      "title": "Tovorafenib治療高級別神經膠質瘤與瀰漫性內因性橋腦神經膠質瘤（DIPG）的第二期臨床試驗",
+      "summary": "狀態：尚未招募｜主辦：Nationwide Children's Hospital｜本試驗旨在評估標靶藥物tovorafenib治療兒童腦瘤的療效。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07206849",
       "lang": "zh-TW"
     },
     {
-      "title": "[第二期臨床試驗] Ruxolitinib XR用於減低半相合周邊血幹細胞移植後免疫抑制之研究",
-      "summary": "狀態：尚未招募｜主辦：Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins｜本試驗評估使用緩釋型藥物將幹細胞移植後的免疫排斥反應降到最低。",
+      "title": "Ruxolitinib XR用於減低強度預處理半相合周邊血幹細胞移植合併高劑量移植後環磷醯胺之免疫抑制最小化第二期臨床試驗",
+      "summary": "狀態：尚未招募｜主辦：Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins｜這是一項單臂第二期臨床試驗，旨在評估幹細胞移植後的一年預后。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT08006284",
@@ -188,23 +188,23 @@
     },
     {
       "title": "[第二期] 針對骨髓惡性腫瘤的CD34+幹細胞移植研究",
-      "summary": "本臨床試驗將評估使用實驗性醫療器材處理血液幹細胞移植，對於骨髓惡性腫瘤患者的療效與安全性。",
+      "summary": "本臨床試驗將評估利用實驗性醫療器材處理血液幹細胞移植，對於治療骨髓惡性腫瘤的療效與安全性。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT05565105",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期、第二期] 運用超極化氙氣MRI進行肺功能迴避放射治療",
-      "summary": "Xemed LLC主辦此項臨床試驗，利用3D肺功能地圖優化癌症放射治療計畫，以保護正常肺部組織。",
+      "title": "[第一期、第二期] 運用過極化氙氣MRI進行肺功能迴避放射治療",
+      "summary": "Xemed公司主辦的臨床試驗，利用3D肺功能地圖精準區分組織，以優化癌症放射治療計畫並保護肺部功能。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07355231",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期] [225Ac]Ac-DWJ155與[68Ga]Ga-DWJ155於實體瘤患者之研究",
-      "summary": "諾華製藥啟動第一期臨床試驗，旨在評估新型標靶藥物在實體腫瘤患者中的安全性、耐受性與初步抗腫瘤療效。",
+      "title": "[第一期] [225Ac]Ac-DWJ155與[68Ga]Ga-DWJ155應用於實體瘤患者之研究",
+      "summary": "諾華製藥展開第一期臨床試驗，旨在評估新型放射性標記藥物治療實體腫瘤的安全性、耐受性及初步抗腫瘤活性。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07980297",
@@ -212,151 +212,151 @@
     },
     {
       "title": "[不適用] 內視鏡超音波引導脈衝電場消融術治療胰臟腫瘤",
-      "summary": "俄亥俄州立大學綜合癌症中心透過受邀收案方式，進行內視鏡超音波引導脈衝電場消融術治療胰臟腫瘤之安全性與可行性試驗。",
+      "summary": "俄亥俄州立大學綜合癌症中心透過特邀招募，展開臨床試驗測試內視鏡超音波引導脈衝電場消融治療胰臟腫瘤的可行性。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07619417",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一/二期臨床試驗] 評估Prime Editing（PM647a）治療α-1抗胰蛋白酶缺乏症患者之安全與療效研究",
-      "summary": "本研究旨在評估先進基因編輯療法Prime Editing（PM647a）應用於α-1抗胰蛋白酶缺乏症患者的安全性、耐受性、生物活性與初步療效。",
+      "title": "[第一/二期臨床試驗] 評估基因編輯療法 Prime Editing（PM647a）治療阿發-1抗胰蛋白酶缺乏症患者之安全與療效研究",
+      "summary": "由 Prime Medicine 主辦，此研究旨在評估創新型基因編輯療法 PM647a 用於阿發-1抗胰蛋白酶缺乏症患者的安全性、耐受性與初步療效。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07887347",
       "lang": "zh-TW"
     },
     {
-      "title": "[第三期臨床試驗] 評估Emapalumab治療次發性噬血細胞性淋巴組織球增多症或嵌合抗原受體T細胞療法（CAR-T）後嚴重發炎兒童與成人患者之療效與安全性試驗",
-      "summary": "這是一項多中心、開放標籤的第三期臨床試驗，旨在前瞻性評估Emapalumab治療次發性噬血細胞性淋巴組織球增多症或CAR-T術後嚴重發炎患者的療效與安全性。",
-      "source": "ClinicalTrials.gov｜France, Italy, Canada",
+      "title": "[第三期臨床試驗] 評估 Emapalumab 治療次發性噬血細胞性淋巴組織球增多症或嵌合抗原受體T細胞療法（CAR-T）後免疫過度活化兒童與成人患者之療效與安全性",
+      "summary": "由 Swedish Orphan Biovitrum 主辦，進行第三期多中心臨床試驗，前瞻性評估 emapalumab 用於治療次發性噬血症及 CAR-T 術後嚴重發炎患者的成效。",
+      "source": "ClinicalTrials.gov｜Belgium, Canada, Turkey (Türkiye)",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07961343",
       "lang": "zh-TW"
     },
     {
-      "title": "[不適用] 接受Azer-Cel治療患者之長期追蹤研究（LTFU）",
-      "summary": "本研究的主要目的是收集接受細胞治療藥物azer-cel治療患者的長期安全性數據，進行長期的療效與安全追蹤。",
+      "title": "[不適用] 接受 azer-cel 治療患者之長期追蹤研究（LTFU）",
+      "summary": "由 TG Therapeutics 主辦，主要目的是收集並追蹤曾接受 azer-cel 治療患者的長期安全性數據，以評估其長期臨床預後。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07577583",
       "lang": "zh-TW"
     },
     {
-      "title": "[第二期臨床試驗] 透過正子斷層造影（PET-CT）評估局部晚期非小細胞肺癌（NSCLC）放射線治療引起之心臟毒性前瞻性研究",
-      "summary": "本前瞻性臨床試驗旨在評估局部晚期非小細胞肺癌患者接受標準化學治療與放射線治療後，心臟受損情形及心臟毒性。",
+      "title": "[第二期臨床試驗] 利用正子斷層造影（PET-CT）前瞻性評估局部晚期非小細胞肺癌（NSCLC）放射線治療引發之心臟毒性",
+      "summary": "由印第安納大學主辦，透過臨床試驗評估非小細胞肺癌患者在接受標準化療與放療後，心臟受損情形及相關毒性反應。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07761910",
       "lang": "zh-TW"
     },
     {
-      "title": "[不適用] MUSE幹細胞治療外傷性腦損傷患者之安全性與預後研究",
-      "summary": "這項前瞻性觀察性研究旨在評估使用MUSE幹細胞療法治療外傷性腦損傷患者的安全性與患者回報的治療預後。",
-      "source": "ClinicalTrials.gov｜Mexico, United States",
+      "title": "[不適用] MUSE 幹細胞療法治療外傷性腦損傷患者之安全性與治療成效評估",
+      "summary": "由 Healing Hope International 主辦的前瞻性觀察研究，旨在評估 MUSE 幹細胞療法應用於外傷性腦損傷患者的安全特性及病人自覺療效。",
+      "source": "ClinicalTrials.gov｜United States, Mexico",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07326059",
       "lang": "zh-TW"
     },
     {
-      "title": "[第二/三期臨床試驗] 評估高風險復發性淋巴癌患者在接受化療與自體幹細胞移植（ASCT）外，追加維持性免疫療法的效果比較",
-      "summary": "本二/三期臨床試驗旨在比較高風險復發患者在常規化療與自體幹細胞移植之外，追加免疫治療的臨床成效與影響。",
+      "title": "[第二/三期臨床試驗] 評估高風險復發性淋巴癌患者在接受化療與自體幹細胞移植後添加維持性免疫療法的效益",
+      "summary": "由美國國家癌症研究所（NCI）主辦，比較高風險淋巴癌患者在放射治療後，加入標靶免疫藥物相較於傳統單獨移植的療效差異。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-25",
       "url": "https://clinicaltrials.gov/study/NCT07572123",
       "lang": "zh-TW"
     },
     {
-      "title": "NeurologyLive® 2026年度回顧：今年罕見疾病治療的重大突破",
-      "summary": "神經學專業媒體 NeurologyLive 盤點2026年度神經科學領域進展，重點報導多項罕見疾病治療的突破性臨床成果與發展趨勢。",
+      "title": "NeurologyLive® Year in Review 2026: Rare Disease Breakthroughs This Year",
+      "summary": "Disease Breakthroughs This Year NeurologyLive",
       "source": "NeurologyLive",
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnE2Y0RWX3J2T1doU05nczdCMFU5YWg1REltZDM5Vm1aS2E2WUszamZLZllQOVk3ZGFraVd6V0EzdjNKMG11aHF4QnFrX0QzenpLZVlFeEw4V003OHZDV0c2c0FlTmlMME1iQzQ0LTNhQXVZNmhRVHU4d2hCZXZ2N3V4a2E4ZFJrMzFXaDBFYVdlaVdSRmY2cXZyVDZTOUJtM3NBTVVXenc?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "專訪夏赫醫師談復發型／難治型被套細胞淋巴瘤：雙標靶CD20/CD19嵌合抗原受體T細胞療法",
-      "summary": "探討針對復發或難治型被套細胞淋巴瘤患者，採用同時針對CD20與CD19的雙標靶嵌合抗原受體T細胞療法（CAR-T）之最新臨床應用與發展。",
+      "title": "Nirav N. Shah, MD, on Relapsed/Refractory Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR-T細胞療法-細胞治療",
+      "summary": "y Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR-T細胞療法-細胞治療 The ASCO Post",
       "source": "The ASCO Post",
       "date": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "麻省總 Brigham 醫療體系主導的臨床試驗成果，為新型CAR-T療法獲美國食品藥物管理局（FDA）核准奠定基礎",
-      "summary": "一項由大型醫療體系主導的重要臨床試驗傳出捷報，其研究數據表現優異，成為推動新型嵌合抗原受體T細胞療法（CAR-T）獲得美國食品藥物管理局（FDA）藥證核准的關鍵依據。",
+      "title": "Mass General Brigham-led trial results provide basis for 美國食藥局（FDA） approval of novel CAR-T細胞療法 therapy",
+      "summary": "rovide basis for 美國食藥局（FDA） approval of novel CAR-T細胞療法 therapy Mass General Brigham",
       "source": "Mass General Brigham",
       "date": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaDA3UG9xSkkxR2VXbVE2RHI2RFdkNU9xUmRORTNET0Z4V0pnZUdjTTJ2RlQ4RGNOTExLMEZFcFJub1pXTzd2MWNVZzgwYlJ5WUptVlFTYXR5MzNRbElmUXZwdE9rMUtHMzBUT2hlaklqNm9ic3drci1vaU9ZNDZVMW9MRkFsMHlfQzd2X0NsYmJTbmM0TlE?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "研究發現老鼠帶有部分與墨西哥鈍口螈相同的肢體再生基因",
-      "summary": "最新研究繪製了墨西哥鈍口螈與成鼠四肢的基因活動圖譜，發現兩者具有共通的基因機制，為未來人類再生醫學帶來新契機。",
+      "title": "研究發現：老鼠與六角恐龍擁有部分相同的肢體再生基因",
+      "summary": "最新研究透過繪製六角恐龍與成鼠的四肢基因活性圖",
       "source": "GEN News",
       "date": "2026-12-17",
       "url": "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/",
       "lang": "zh-TW"
     },
     {
-      "title": "肺炎鏈球菌基因新發現：揭開提高抗生素敏感性與療效的新途徑",
-      "summary": "研究團隊利用CRISPRi-seq技術分析肺炎鏈球菌對抗生素的反應，成功找出共同的致命弱點，有助於開發更有效的抗菌療法。",
+      "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+      "summary": "Using CRISPRi-seq technology, researchers studied how different variants of pneumococcus respond to antibiotics, revealing shared weak spots that could guide the development of treatments to make these bacteria more sensitive to existing drugs.\nThe p",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
       "lang": "zh-TW"
     },
     {
-      "title": "癌症研究突破不斷：見證僅在此實現的醫學奇蹟",
-      "summary": "德州大學安德森癌症中心（UT MD Anderson）回顧過去一年在癌症研究領域的重大突破，展現其在尖端癌症治療上的卓越貢獻。",
+      "title": "A year of breakthroughs in cancer research only possible here",
+      "summary": "ch only possible here UT MD Anderson",
       "source": "UT MD Anderson",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFlUdkkydHFXakxnbDNVMnhKbjRXY1ZSLVJ1M0JKUS1nZVVSTkVEeG9SVHNqXzgyVlVOWkI1d09wZ215ZGFuMmM3QnlQcFFRSGNmZWs1OUZQSnduQlVoMTFxMnNMXy01blNZZjlxT2Q5am5pUUJjZDJ6ZjdMUHRZSGtNbFgxMVk5XzZsV3o3T2plM3djWVJPWE95MElXMndybVptRzJGSm9RSHlpOUZrc1FsQmJuR3FvQnc?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期/第二期臨床試驗] 靜脈或鼻腔給予臍帶幹細胞治療輕度阿茲海默症成年患者之安全性研究",
-      "summary": "狀態：尚未招募｜主辦：TricelX Inc.｜本試驗旨在評估幹細胞新藥對60至85歲輕度阿茲海默症患者的治療安全性。",
+      "title": "靜脈注射、鼻腔給藥或雙管齊下給予臍帶幹細胞治療輕度阿茲海默症成人的安全性第一／二期臨床試驗",
+      "summary": "狀態：尚未招募｜主辦：TricelX Inc.｜本臨床試驗旨在評估幹細胞新藥對60至85歲輕度阿茲海默症患者的安全性。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12-15",
       "url": "https://clinicaltrials.gov/study/NCT07976423",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年美國血液學會（ASH）研究總結：紀念斯隆凱特琳癌症中心推進創新療法並揭示血液惡性腫瘤新見解",
-      "summary": "紀念斯隆凱特琳癌症中心在今年美國血液學會（ASH）年會上發表多項突破性成果，不僅推進了多款創新療法，也為血液癌治療帶來全新觀點。",
+      "title": "ASH 2026 Research Roundup: MSK Advances Novel Therapies and Uncovers New Insights Into Hematologic Malignancies",
+      "summary": "Novel Therapies and Uncovers New Insights Into Hematologic Malignancies Memorial Sloan Kettering Cancer Center",
       "source": "Memorial Sloan Kettering Cancer Center",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONndsVndvb3dFVDE0QWdZTzVHSUJWd2g1LURUYjhZUktPUWUzMXhUUHJWb2ZabXdvN05pRnJSYmlVMkh5TTAyeFZmQzJ4WU9vaGJNSVY1WmZRTEJiNHhucGVsUUM4NS1jUGxJRGJTX0RLWUtqcmlfOEtUb0RxTnF5N3hOcFFLMVNOTUVaRjNORHBhc1BIbE5iM25BSElWUGJhYXhJV3YzOHNQQkU0Um9QTFQ2Mnp1VlJWQ3NqMC12REFTVXZxUi1wa3Z6dmpPZDlyRWxGZWFnZXJWbVJydkFiZ1ZUaw?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "[不適用] 間質幹細胞改善敗血症循環免疫細胞功能失調之潛力：體外先導性研究",
-      "summary": "法國第戎大學醫院展開招募，探討間質幹細胞治療敗血症所引起的免疫與代謝失調之潛力。",
+      "title": "[不適用] 間質幹細胞改善敗血症患者循環免疫細胞功能之體外前導研究",
+      "summary": "法國第戎大學醫院展開招募，探討間質幹細胞能否矯正敗血症引起的免疫與代謝失調，改善致命性器官功能障礙。",
       "source": "ClinicalTrials.gov｜France",
       "date": "2026-12-14",
       "url": "https://clinicaltrials.gov/study/NCT07812012",
       "lang": "zh-TW"
     },
     {
-      "title": "[不適用] 腫瘤科醫師對四種癌症之分子檢測與治療人工智慧（AI）建議的評價研究",
-      "summary": "本研究旨在探討腫瘤科醫師如何評價人工智慧（AI）在四種不同癌症之分子檢測與治療決策中所提供的臨床建議。",
+      "title": "[不適用] 腫瘤科醫師對四種癌症分子檢測與治療人工智慧建議之評價研究",
+      "summary": "由哈佛醫學院主辦，本研究旨在比較並分析腫瘤科醫師對四種不同癌症之分子檢測與治療方案的人工智慧（AI）建議評分與看法。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-10",
       "url": "https://clinicaltrials.gov/study/NCT08001188",
       "lang": "zh-TW"
     },
     {
-      "title": "[第一期、第二期] 小型移動幹細胞（SMS）治療中重度慢性阻塞性肺病之研究",
-      "summary": "SMSbiotech正在招募患者進行1b/2a期臨床試驗，探討幹細胞療法對中重度慢性阻塞性肺病患者的治療效果。",
+      "title": "[第一期、第二期] 小型行動幹細胞（SMS）治療中重度慢性阻塞性肺病研究",
+      "summary": "SMSbiotech公司正在招募患者，進行一項開放性、非隨機的1b/2a期臨床試驗，以探討幹細胞治療中重度慢性阻塞性肺病的潛力。",
       "source": "ClinicalTrials.gov｜United States",
       "date": "2026-12-04",
       "url": "https://clinicaltrials.gov/study/NCT07871890",
       "lang": "zh-TW"
     },
     {
-      "title": "[NA] 「CAROL」醫療器材用於第一期肺癌治療之早期可行性研究（EFS）",
-      "summary": "狀態：招募中｜主辦：Tau Medical Australia Pty Ltd｜本研究旨在評估CAROL醫療器材治療第一期肺部腫瘤患者的安全性與可行性。",
+      "title": "早期可行性研究（EFS）：使用「CAROL」治療第一期肺癌",
+      "summary": "狀態：招募中｜主辦：Tau Medical Australia Pty Ltd｜本研究旨在評估CAROL醫療器材治療第一期肺癌患者的安全性。",
       "source": "ClinicalTrials.gov｜Australia",
       "date": "2026-12-01",
       "url": "https://clinicaltrials.gov/study/NCT07122258",
@@ -364,15 +364,15 @@
     },
     {
       "title": "[第二期] 特瑞普利單抗合併或不合併膀胱內灌注化療治療高風險非肌肉侵入性膀胱癌",
-      "summary": "溫州醫科大學附屬第一醫院展開隨機對公開性第二期臨床試驗，評估免疫檢查點抑制劑治療難治型膀胱癌之療效。",
+      "summary": "溫州醫科大學附屬第一醫院進行開放性隨機第二期臨床試驗，評估免疫檢查點抑制劑合併化療治療難治型膀胱癌的療效。",
       "source": "ClinicalTrials.gov｜China",
       "date": "2026-12",
       "url": "https://clinicaltrials.gov/study/NCT07189793",
       "lang": "zh-TW"
     },
     {
-      "title": "[第二期臨床試驗] 新輔助療法Ipilimumab N01聯合Sintilimab及化療用於PD-L1陽性可切除食道鱗狀細胞癌",
-      "summary": "這是一項由研究者發起的前瞻性、單臂第二期臨床試驗，旨在評估新輔助免疫療法聯合化療治療食道癌的療效。",
+      "title": "[第二期臨床試驗] 前導性雙效免疫療法 Ipilimumab 搭配 sintilimab 與化療治療 PD-L1 陽性可切除食道鱗狀細胞癌",
+      "summary": "由河北醫科大學第四醫院主辦，為一項研究者發起的第二期單臂臨床試驗，旨在評估前導性免疫合併化療治療食道癌的療效。",
       "source": "ClinicalTrials.gov｜Global",
       "date": "2026-12",
       "url": "https://clinicaltrials.gov/study/NCT07982897",
