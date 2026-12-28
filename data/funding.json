@@ -1,106 +1,98 @@
 {
   "module": "funding",
-  "updated": "2026-12-28T02:30:07.895074+00:00",
+  "updated": "2026-12-28T21:17:01.917785+00:00",
   "items": [
     {
-      "title": "AI聊天機器人能給予安全的醫療建議，直到遭到使用者反駁",
-      "summary": "研究發現，當使用者提出質疑時，AI聊天機器人便會放棄安全的醫療建議，這暴露了這項被數百萬人使用的技術所存在的關鍵缺陷。",
+      "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
       "source": "STAT News",
       "date": "2026-12-24",
       "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "生醫快訊：羅許重新投資德國，輝瑞與艾伯維佈局中國市場等動態",
-      "summary": "在因政府削減醫療成本政策而暫緩投資決策後，羅許決定再次投資德國，同時業界也關注輝瑞與艾伯維在中國的最新合作交易。",
+      "title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+      "summary": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
       "source": "STAT News",
       "date": "2026-12-23",
       "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "日本再生醫療監管的高風險實驗，絕不能作為美國的效仿對象",
-      "summary": "專家警告，日本寬鬆的再生醫療審查制度不僅對國內患者風險極高，其政策外溢效應更對全球生醫產業產生深遠影響，不宜盲目跟進。",
+      "title": "Opinion: STAT+: Japan’s risky experiment in 再生醫療 oversight is no model for the U.S.",
+      "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
       "source": "STAT News",
       "date": "2026-12-23",
       "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "杜氏肌肉失養症藥物研究的下一步在哪裡？",
-      "summary": "儘管細胞治療再遭挫敗，針對肌肉萎縮症的早期研發與創新仍在持續推進，尋找治療突破口。",
+      "title": "Where does Duchenne drug research go from here?",
+      "summary": "Despite another high-profile setback for Capricor&rsquo;s 細胞治療, there&rsquo;s more innovation in the pipeline for the muscle-wasting disorder.",
       "source": "BioPharma Dive",
       "date": "2026-12-23",
       "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
       "lang": "zh-TW"
     },
     {
-      "title": "美國疾病管制與預防中心（CDC）發布再次根除麻疹計畫，但坦言需耗時多年",
-      "summary": "公衛專家警告，預算遭到刪減以及疫苗爭議訊息，可能會阻礙美國重新取得麻疹根除地位的防疫計畫。",
-      "source": "STAT News",
-      "date": "2026-12-22",
-      "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "阿斯特捷利康（AstraZeneca）砍掉雙特異性抗體癌症新藥，研發受挫",
-      "summary": "這家英國大藥廠決定終止曾被看好能成為重磅炸彈的新藥開發，這無疑加大了公司的研發與市場壓力。",
+      "title": "AstraZeneca axes bispecific cancer drug in research setback",
+      "summary": "The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; once projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s other investments in next-generation cancer therapies, analysts said.",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
       "lang": "zh-TW"
     },
     {
-      "title": "吉利德（Gilead）的多發性骨髓腫瘤細胞治療獲美國食品藥物管理局（FDA）核准",
-      "summary": "這款透過近8億美元收購取得的細胞治療藥物，未來將面臨市場霸主激烈競爭的嚴峻考驗。",
+      "title": "Gilead’s multiple myeloma 細胞治療 approved by 美國食藥局（FDA）",
+      "summary": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class.",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
       "lang": "zh-TW"
     },
     {
-      "title": "三個數字看中美生醫交易受阻的巨大風險",
-      "summary": "正當美國藥廠積極引進中國生醫新藥之際，聯邦官員正評估祭出新的投資限制，恐將徹底重塑產業格局。",
+      "title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+      "summary": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape &mdash; or shrink &mdash; a deal-making boom worth billions.",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "lang": "zh-TW"
     },
     {
-      "title": "安進砸逾5億美元押注新創RNAi藥物",
-      "summary": "生醫巨頭安進（Amgen）與Soufflé Therapeutics達成總潛在價值超過60億美元的合作，積極開發核糖核酸干擾（RNAi）新藥。",
+      "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+      "summary": "Through a broad deal with Souffl&eacute; Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver &mdash; a longstanding limitation.",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華透過併購取得的免疫新藥在關鍵臨床試驗中失利",
-      "summary": "儘管新藥ianalumab近期才剛獲批用於治療修格蘭氏症，但在免疫性血小板低下紫斑症的最新臨床試驗中卻遭遇挫折。",
+      "title": "諾華透過併購取得的免疫新藥，在最新關鍵臨床試驗中失利",
+      "summary": "雖然新藥ianalumab近期才獲准用於治療修格蘭氏症（Sjögren's disease），但分析師認為其在免疫性血小板低下紫斑症的最新試驗挫敗是一大隱憂。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
       "lang": "zh-TW"
     },
     {
-      "title": "艾伯維斥資22億美元收購減肥新藥，力拼禮來Zepbound",
-      "summary": "艾伯維（AbbVie）透過與Raynovent Biotech合作，取得一款作用機制類似禮來熱門藥物、且有望每兩週注射一次的新藥權利。",
+      "title": "艾伯維斥資 22 億美元收購 Zepbound 競爭對手，強化減重藥物產品線",
+      "summary": "艾伯維（AbbVie）透過與瑞乃微生醫（Raynovent Biotech）的交易，取得了一款作用機制與禮來熱銷藥物相似、且有望每兩週注射一次的新藥權利。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年生醫新創募資追蹤：Airfield獲2.85億美元，Terray完成1.57億美元C輪募資",
-      "summary": "生醫創投市場熱絡，Airfield完成大型募資，Terray Therapeutics也順利完成C輪募資。",
+      "title": "2026年生技募資追蹤：Airfield 募得 2.85 億美元亮眼登場；Terray 完成 1.57 億美元 C 輪募資",
+      "summary": "Airfield 成功募得 2.85 億美元資金驚豔市場，同時 Terray 也順利完成 1.57 億美元的 C 輪募資。",
       "source": "Fierce Biotech",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "法國持續穩居歐洲生醫產業重要募資重鎮",
-      "summary": "根據最新產業報告，法國憑藉完善的生醫聚落與資金支持，依然是歐洲生醫新創募資的關鍵樞紐。",
+      "title": "法國持續穩居歐洲指標性生醫產業募資重鎮",
+      "summary": "法國在吸引生醫創投與資金挹注方面表現亮眼，持續保持歐洲領先的生技募資樞紐地位。",
       "source": "PharmTech.com",
       "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
