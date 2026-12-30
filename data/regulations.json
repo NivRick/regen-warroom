@@ -1,58 +1,66 @@
 {
   "module": "regulation",
-  "updated": "2026-12-30T03:08:17.528728+00:00",
+  "updated": "2026-12-30T18:12:49.757089+00:00",
   "items": [
     {
-      "title": "生物製劑最新動態",
-      "summary": "美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）的最新產業動態與重要消息。",
+      "title": "生物製劑評估暨研究中心（CBER）聯絡窗口",
+      "summary": "提供美國食品藥物管理局（FDA）生物製劑評估暨研究中心（CBER）各部門的官方聯絡資訊清單。",
       "source": "FDA Biologics",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
+      "url": "http://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/contacts-center-biologics-evaluation-research-cber",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "生物製劑最新動態",
+      "summary": "掌握美國FDA生物製劑評估暨研究中心（CBER）所發布的最新產業消息與政策動態。",
+      "source": "FDA Biologics",
+      "date": "2026-12-29",
       "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
       "lang": "zh-TW"
     },
     {
       "title": "近期發布之生物製劑指導原則文件",
-      "summary": "本頁面羅列最新發布的CBER與跨中心法規指導原則，供生醫業者遵循。",
+      "summary": "本頁面羅列美國FDA生物製劑評估暨研究中心（",
       "source": "FDA Biologics",
       "date": "2026-12-28",
       "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
       "lang": "zh-TW"
     },
     {
-      "title": "生物製劑標準作業程序與政策（SOPPs）",
-      "summary": "提供FDA CBER審查人員執行業務時所依循的標準作業程序與政策規範。",
+      "title": "生物製品程序 (SOPP)",
+      "summary": "美國食藥局（FDA） 生物製品研究和審查中心 (CBER) 的工作人員在履行職責時使用這些標準作業程序和政策 (SOPP)。它們在這裡向公眾開放，因為 CBER 致力於成為",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
       "lang": "zh-TW"
     },
     {
-      "title": "已核准之細胞與基因療法產品",
-      "summary": "治療產品辦公室（OTP）所核發之已取得藥證的細胞與基因療法產品清單。",
+      "title": "核准的細胞和基因治療產品",
+      "summary": "治療產品辦公室 (OTP) 許可和批准的產品清單。",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
       "lang": "zh-TW"
     },
     {
-      "title": "CBER針對FDA核准Zenddmya治療復發或難治性多發性骨髓瘤之聲明",
-      "summary": "FDA回應大眾對罕見且嚴重疾病創新療法的高度關注，發表關於新藥獲准的官方聲明。",
+      "title": "CBER 關於 美國食藥局（FDA） 批准 Zenddmya 治療復發或難治性多發性骨髓瘤的聲明",
+      "summary": "美國食品和藥物管理局認識到公眾對正在研究的罕見和嚴重疾病治療方法的巨大興趣，他們代表了我們醫療保健系統中一些最脆弱的患者，特別是在那些",
       "source": "FDA Biologics",
       "date": "2026-12-22",
       "url": "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
       "lang": "zh-TW"
     },
     {
-      "title": "蚯蚓新藥開發有賴更先進的生物製程技術",
-      "summary": "最新文獻分析41項研究顯示蚯蚓萃取物具潛力，但仍需突破生物製程瓶頸。",
+      "title": "蚯蚓藥物取決於更好的生物加工",
+      "summary": "一項針對 41 項研究進行的新系統綜述發現，蚯蚓衍生的化合物顯示出抗菌、抗炎和溶解血栓的功效，但尚未在人體中進行過測試，而且不一致的提取和純化方法仍然存在問題。",
       "source": "GEN News",
       "date": "2026-12-16",
       "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
       "lang": "zh-TW"
     },
     {
-      "title": "歐盟藥品包裹法案通過：2026年新制上路",
-      "summary": "歐盟正式通過全新藥品包裹法案，預計於2026年實施新規，將對生醫產業法規與市場帶來重大變革。",
+      "title": "歐盟藥品包裝採用：2026 年規則",
+      "summary": "",
       "source": "CASRAI",
       "date": "2026-12-02",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUU14bDRVX2tFaUw3YnNrUWpKVk5sNXFpUnNjc0tiSmRsRHJRcnlqYzZVYWQ2Mzl2SFlkRHN1dGFNNkltY1RkRzJHeUlpNjV5b2pweGdGX2tHVTRzQUFnZ1hFcy1BMTVwMnFIUWlaWGJ0MUhIdnRDaWg2MUFEZGNZclhRcVlpdw?oc=5",
