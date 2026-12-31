@@ -1,7 +1,14 @@
 {
   "module": "apac",
-  "updated": "2026-12-30T18:12:30.423717+00:00",
+  "updated": "2026-12-31T03:14:33.337686+00:00",
   "items": [
+    {
+      "title": "生醫的「它」申請 台灣創新板上市！UWC19明年首季啟動二期臨床試驗",
+      "summary": "",
+      "source": "三立新聞",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qUm1nckp4T2s5VWxlUkVkblRpZGVabG5ZS1RGOVhEeW9DcU9uWDdlLTRLYjhCc3lvWFR2eTBWWEpyTFBXQWVJaFhDWQ?oc=5"
+    },
     {
       "title": "宇越生醫申請創新板上市 布局CAR-T細胞治療研發",
       "summary": "",
@@ -18,7 +25,7 @@
     },
     {
       "title": "幹細胞擴增技術市場規模與市占率預測至2034年",
-      "summary": "預估至2034年，全球幹細胞擴增技術市場規模與市占率將持續成長，受惠於再生醫療與細胞治療需求的帶動。",
+      "summary": "預估至2034年全球幹細胞擴增技術市場將持續成長，主要受惠於再生醫療與細胞治療需求的帶動，市場規模與市占率備受生醫產業關注。",
       "source": "Fortune Business Insights",
       "date": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjdIRktVRDBZVnlKbm81ZVRJdXBMdkJhMTZZZzB3LUVYZjRfT2J3UGsxLWE3YVZZSUE1MEUwT2l6Nm8yUVFDSVJaakxueEFMdXdwOGZyRGd0bTV4ZEotdlJCZ1p1LV9wbVQ1Z1VaZmp4SGdJRllERTlMWWdSX2ZOdU81NnNTd3ktSUhOeGxxNA?oc=5",
@@ -32,31 +39,16 @@
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBCclhtQ2p1dDVRcmVEdWM1VjZYR0w4WFZBU2pmbFV3NlR6UFB6S2NiS0IwZEEzV25nUWdubGZWU0o4QQ?oc=5"
     },
     {
-      "title": "三個數字顯示如果中國生物技術交易受到抑制將會面臨什麼風險",
-      "summary": "隨著美國公司從中國生物技術公司獲得有前景的藥物許可，聯邦官員正在考慮新的投資限制，這可能會重塑（或縮小）價值數十億美元的交易熱潮。",
+      "title": "若中國生技授權交易受阻，美國將面臨巨大損失的3個關鍵數據",
+      "summary": "隨著美國企業積極向中國生技公司引進具潛力的新藥，聯邦官員正研擬新的投資限制，這恐將衝擊跨國生醫授權交易與全球研發合作生態。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "lang": "zh-TW"
     },
     {
-      "title": "仲恩生醫上市承銷價161元 幹細胞新藥拚台日取證",
-      "summary": "",
-      "source": "放言Fount Media",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WdVhQTWZuMWdwZFRjZER6T3BGMzNCRFc0eUhkcVJJRFJrelpiQ1ZmdUFGMGRvTnFGdDItWTFpX0o0UUp6RVJhazlIWXRpUXh6Umc?oc=5"
-    },
-    {
-      "title": "隨著亞太生醫產業起飛，新加坡成功吸引國際生技創投目光",
-      "summary": "隨著亞太區生命科學產業蓬勃發展，新加坡經濟",
-      "source": "Singapore Economic Development Board (EDB)",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVJqQjl1cTVOZ3MyRXJjdGd2cWFmTFVtNnJXZUJtM3hRQjlWLUlhS2Rfb0Jnb1dhdmlWbkt6a0tOdThfc0lBZkZrdTB2T3NrNjdRdU9wZTVOMUhuZzVoMXlDZW5NNU5VSFV5QThwWWZ3VDF3MktWZnlGa1hwQmVHV3A4VGtwZ3U5N1lOT09FSmNfbG5MSXpBTGxQTlNPbmkzYjhZVTdVaFk0eFVLZUZycnJRd0ZfeHFoaXFUTEpOdzZKaDR6b3VzZQ?oc=5",
-      "lang": "zh-TW"
-    },
-    {
-      "title": "單一據點無法滿足全亞洲：如何為分散的區域市場規劃細胞及基因療法製造布局",
-      "summary": "針對法規與市場高度分化的亞洲區域，細胞及基因療法（CGT）的製造廠房設計必須採取在地化與靈活的策略。",
+      "title": "單一據點無法滿足亞洲需求：如何為多元破碎的區域規劃細胞基因治療（CGT）產線",
+      "summary": "考量亞洲各國法規與市場環境大不相同，生醫企業在規劃細胞與基因治療（CGT）的製造廠區時，必須採取在地化與靈活的佈局策略。",
       "source": "pharmaphorum",
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFhScFFPdy1rZjZCUFRCU2RrdzN1aFpvbENGX0E3OVphcUh0Y3VPelpqdDdPdlA3cFNiRWZrQzFsY2p1Yk45WFFBWGstYW4wa0sxN211Vi0xSFpNVF9WZVlSRzZnNHZ1TTU5ZEhtZE1oZGktdVRoeU9KWmZTWi1xUGluMmk3OUUwVVlEUVptQjQwMlRsRmVpWGczaVE1LWM?oc=5",
@@ -70,16 +62,16 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeDFjeGM4cElyZFNlaFR1dWdCQ2JxdDF1T3hmT3dhQ3FSQ1l2WFdHUmt0Ukp6R0tEVzI0MXlyeTZXTEpHSDRKXzNRYzR3bEVrX3NxOUl5WmJJd9IBX0FVX3lxTE1Rdms4ekxmSWRRUU1qQ2JPX2JieTkxeWlzZmNjS1oxWGNfNi14amZyRFVtUEZfNG1QYl9Pbndsa1Mwa2g3Y3hST3hNb3hOenFFRUtzVzNtX3gwVGhDRjZn?oc=5"
     },
     {
-      "title": "2026年亞太生技產業：資金、製造與策略聯盟如何驅動成長",
-      "summary": "探討2026年亞太地區生醫產業的發展趨勢，資本投入、產能建置與跨國合作是推動市場成長的三大關鍵引擎。",
+      "title": "2026年亞太生技趨勢：資金、產能與策略聯盟如何驅動產業成長",
+      "summary": "亞太地區生醫產業在2026年將迎來新局，市場資金動能、先進製造產能以及跨國合作夥伴關係，將是推動生技聚落快速成長的三大關鍵引擎。",
       "source": "BioSpectrum Asia",
       "date": "2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc212NkFJMlhuTFZkd2hnLWdETy1mZVllbzItUFd4WVBaVHlEbXlNcFpDRDAxekRocUh3cFV6TGlhYm81RXBDMVhBUks2VHBQeEZWZ3dQQlhnS0JXR0RwVjlvVHBvNmVIUlRMbzI3TlBXeU03UlM1LVUzWkhoV3ZvYjBWSTVxM21IVm04Yjg1RVlBam9BUnBvZTBIR3JYc1pfeVQ2RXVfSi00WWlUZzY2MXp0QnlCaHhMaGlMM0ljUnVPWjBqQ1hlUUQyOTNaMmNvbmxQWA?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年：亞太生醫產業發展的關鍵轉折年",
-      "summary": "2026年將是亞太地區生命科學產業的分水嶺，在創新技術與資本挹注下，生醫產業迎來關鍵的轉型與爆發期。",
+      "title": "2026年：亞太生醫產業的關鍵轉折年",
+      "summary": "2026年被視為亞太地區生命科學產業的關鍵分水嶺，無論是在法規革新、臨床試驗突破或全球市場布局上，都將迎來決定性的發展變局。",
       "source": "BioSpectrum Asia",
       "date": "2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaExWYndEQ3k4RXpWbnBXN192YVN4RTVIVE1fTXZwY2dpRjRRbjczNmttUUZGZHl6VF9HWHZuNzF2eGs5UHZYQzNJdXM2NW5maEFYZENhSG1OVEJlM0ltbXV4UWM4c24ydDZDYzhmUmdLenpyTXRWNXZZck13VWdiNk9HRTRaekFORmJ4MmpGZmFTTDZIYkpWRE9xUEp0X3c?oc=5",
