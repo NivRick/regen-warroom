@@ -1,7 +1,15 @@
 {
   "module": "apac",
-  "updated": "2027-01-01T18:39:55.371585+00:00",
+  "updated": "2027-01-02T02:59:12.215516+00:00",
   "items": [
+    {
+      "title": "2027亞太生醫產業趨勢：引領產業發展的關鍵變革",
+      "summary": "探討2027年亞太地區生醫產業的發展趨勢，分析即將形塑市場格局與創新方向的關鍵變革。",
+      "source": "BioSpectrum Asia",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnh4ZWdBNExGM0JfTUVLVjlXX25Bd1ZiLWdPTUxSSUJFdmRXZEdhdUgtUFdPcjgyLTV5dk5OMERrbUlfdTg4WlNFMHdpcm9uaGxzZEQ0ZWJPRUhMT2ZFcjNHSUExa3VUaXNUZmdXYnZTVXo2UExpSl9ybjR1RkVPcUN0VElVcVRqUWp4SjRvc3dERDBKVVNNbHBtYzRMamVzMlgtSldheXFJeEFfX2RSUw?oc=5",
+      "lang": "zh-TW"
+    },
     {
       "title": "宇越生醫申請創新板上市 布局CAR-T細胞治療研發",
       "summary": "",
@@ -24,11 +32,19 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NOTNhTWJPZFhxMXdYMDJaMlFEeXYxLVlmZ2V1YzI1WmJXN282dExWX2w2eS1saF9JRnkwZGQtdDNzRmJWYWtxQXRCX0ZaRVBybFE?oc=5"
     },
     {
-      "title": "若中國生醫交易受阻，3個數字告訴你將付出什麼代價",
-      "summary": "美國企業積極授權中國生醫新藥，若聯準會祭出新投資限制，恐對全球生醫產業鏈造成重大衝擊。",
+      "title": "從三個數據看中國生技授權交易受阻的重大風險",
+      "summary": "隨著美國企業積極引進中國生技新藥，聯準與聯邦官員正評估祭出新的投資限制，恐將衝擊全球生醫合作。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "裁員追蹤：Vistagen今年第三度精簡人力",
+      "summary": "生技公司 Vistagen 為了樽節開支，今年內第三度宣布裁員，引發業界對其營運狀況的關注。",
+      "source": "BioSpace",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
       "lang": "zh-TW"
     },
     {
@@ -46,16 +62,16 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qTWhxd1NVQXM4ZTVqZFlfZ2ZMOS15Sk5obXBNLXBHdllkQXJXaEJlbEJEXzlZLUktZ0xuQ0l2RjVXenZxRXBYZE12SDNYMWNtTktibVZfYmZ2NTg?oc=5"
     },
     {
-      "title": "單一廠房無法滿足全亞洲：為破碎化地區設計的細胞基因治療製造佈局",
-      "summary": "探討亞洲地區法規與市場的破碎特性，剖析細胞治療與基因療法（CGT）在地化製造廠房的設計策略。",
+      "title": "單一廠房無法滿足亞洲需求：為多元市場規劃細胞及基因治療製造佈局",
+      "summary": "針對法規與市場高度分歧的亞洲地區，探討細胞與基因治療（CGT）製造廠房的在地化設計策略。",
       "source": "pharmaphorum",
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFhScFFPdy1rZjZCUFRCU2RrdzN1aFpvbENGX0E3OVphcUh0Y3VPelpqdDdPdlA3cFNiRWZrQzFsY2p1Yk45WFFBWGstYW4wa0sxN211Vi0xSFpNVF9WZVlSRzZnNHZ1TTU5ZEhtZE1oZGktdVRoeU9KWmZTWi1xUGluMmk3OUUwVVlEUVptQjQwMlRsRmVpWGczaVE1LWM?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "微載體微珠市場規模、市佔率與產業成長預測至2034年",
-      "summary": "本文分析微載體微珠市場的未來發展趨勢與規模，預估至2034年將迎來顯著的產業成長。",
+      "title": "微載體微珠市場規模、市占率與產業成長趨勢（至2034年）",
+      "summary": "深入分析全球微載體微珠市場的規模、市占率與未來成長動能，預估至2034年的產業發展走向。",
       "source": "Fortune Business Insights",
       "date": "2026-12-07",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53MmdoRWcwMFBCcnFaRDd2amdfOHlFSjAzU2FHM2M2OWtTS3NqYUZOc1UyRU1jQzQ0UVgxU19XbnR4elRwTEIxNzlNNzlSNmlWX3kwQUZJbTg0V3I5NHBzc0tYVHd4LW9fSjFXZU9Iamw2d0FEb2JRblI2VlY?oc=5",
