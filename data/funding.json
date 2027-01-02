@@ -1,50 +1,58 @@
 {
   "module": "funding",
-  "updated": "2027-01-02T02:59:26.880504+00:00",
+  "updated": "2027-01-02T17:15:00.668584+00:00",
   "items": [
     {
-      "title": "STAT+專欄：2027年美國食品藥物管理局（FDA）的三大關鍵觀察重點",
-      "summary": "美國參議員桑德斯掌控關鍵預算案，加上人工智慧（AI）的崛起，為美國食品藥物管理局（FDA）帶來重大挑戰。",
+      "title": "STAT+專欄：2027年美國食品藥物管理局（FDA）的三大關鍵看點",
+      "summary": "美國參議員桑德斯掌控關鍵預算案，加上人工智慧（AI）的崛起，為美國食品藥物管理局（FDA）帶來重大挑戰與變革。",
       "source": "STAT News",
       "date": "2026-12-30",
       "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "專家觀點：STAT讀者對2026年醫學發展的最熱門看法",
-      "summary": "有讀者指出，醫療保健與科研資金的動盪，或許就像是「把眾人送急診室的典型胸痛警訊」。",
+      "title": "專家投書：STAT讀者對2026年醫學發展的最熱門看法",
+      "summary": "讀者投書指出，醫療照護與科研資金的動盪，或許就像是「把大家送急診室的典型胸痛」，暗示產業正迎來關鍵轉折。",
       "source": "STAT News",
       "date": "2026-12-30",
       "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "法國持續穩居歐洲生技產業的重要募資重鎮",
-      "summary": "法國在生技創投領域表現亮眼，持續保持領先地位，成為歐洲最具吸引力的生技資金匯聚中心之一。",
+      "title": "France Remains One of Europe’s Leading Biotech Funding Hubs",
+      "summary": "iotech Funding Hubs PharmTech.com",
       "source": "PharmTech.com",
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
       "lang": "zh-TW"
     },
     {
-      "title": "STAT+專欄：AI聊天機器人能提供安全醫療建議，但遭遇質疑時就破功",
-      "summary": "研究發現，當使用者反對時，AI聊天機器人便會放棄安全的醫療建議，暴露出這項數百萬人使用技術的致命缺陷。",
+      "title": "List of 156 基因療法 Startups in Europe & Market Trends (Dec 2026)",
+      "summary": "ope & Market Trends (Dec 2026) Tracxn",
+      "source": "Tracxn",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2VOSWFLNk1kZl8taEpYSVJzbkZacUozSWdxN0FOcWdNek80a21VZWE5b2wzVzhocTJTR2Zta1loUl92OEU1aHhvNWlJSU1rRVNmN3hGXzV2Yld6c05VRS1FbF85bDlyRDNIcEVZT0VGaGotWldHOGI3SFd2Znl4WnR2OEotZEdKaWk1UXl5RW9XcHkxaDlFemlyWnZoS09ya2MxeHdNam9sZw?oc=5",
+      "lang": "zh-TW"
+    },
+    {
+      "title": "STAT+專欄：AI聊天機器人能提供安全醫療建議，直到遭到使用者反駁",
+      "summary": "研究發現，當使用者提出反駁時，AI聊天機器人便會放棄安全的醫療建議，這暴露出這項數百萬人使用的技術存在致命缺陷。",
       "source": "STAT News",
       "date": "2026-12-24",
       "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
       "lang": "zh-TW"
     },
     {
-      "title": "裘馨氏肌肉失養症藥物研究的下一步在哪裡？",
-      "summary": "儘管開普利科（Capricor）的細胞治療再次遭遇重大挫折，但針對這種肌肉萎縮疾病的研發管線仍持續創新。",
+      "title": "杜氏肌肉失養症藥物研究的下一步在哪裡？",
+      "summary": "儘管凱普里克（Capricor）的細胞治療再次遭遇備受矚目的挫敗，但針對這類肌肉萎縮疾病的研發管線仍持續推陳出新。",
       "source": "BioPharma Dive",
       "date": "2026-12-23",
       "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
       "lang": "zh-TW"
     },
     {
-      "title": "研發受挫！阿斯特捷利康（AstraZeneca）終止雙特異性抗癌藥物開發",
-      "summary": "這家英國藥廠決定擱置曾被看好能成為未來重磅暢銷藥的volrustomig，這使公司面臨的壓力更加沉重。",
+      "title": "研發踢到鐵板！阿斯特捷利康（AstraZeneca）終止雙特異性癌症新藥開發",
+      "summary": "這家英國製藥大廠決定擱置曾被看好能成為重磅炸彈的volrustomig，這讓公司的研發壓力更加沉重。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
@@ -52,47 +60,47 @@
     },
     {
       "title": "吉利德（Gilead）多發性骨髓瘤細胞治療獲美國食品藥物管理局（FDA）核准",
-      "summary": "透過近8億美元併購取得的Zenddmya，近期面臨能否與市場銷售冠軍Carvykti競爭的質疑。",
+      "summary": "透過近8億美元的收購取得的Zenddmya，先前曾被質疑能否與市場銷量第一的療法Carvykti競爭。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
       "lang": "zh-TW"
     },
     {
-      "title": "三個數字看懂打壓中美生醫交易的巨大風險",
-      "summary": "正當美國企業向中國生醫公司引進極具潛力的新藥授權之際，聯邦官員正評估可能重塑產業生態的新投資限制。",
+      "title": "3個關鍵數字告訴你，打壓中美生技交易將付出什麼代價",
+      "summary": "正當美國企業積極引進中國生技新藥授權之際，聯邦官員正評估祭出新的投資限制，這恐將徹底重塑產業版圖。",
       "source": "BioPharma Dive",
       "date": "2026-12-22",
       "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
       "lang": "zh-TW"
     },
     {
-      "title": "安進（Amgen）砸逾5億美元押注新創公司的核糖核酸干擾（RNAi）藥物",
-      "summary": "透過與總金額可能超過6億美元的Soufflé Therapeutics達成廣泛合作，安進旨在開發能發揮療效的核糖核酸干擾（RNAi）藥物。",
+      "title": "安進（Amgen）砸逾5億美元押注新創公司RNAi藥物",
+      "summary": "安進透過與Souffl&eacute; Therapeutics達成總價值可能超過6億美元的大型合作，旨在開發能精準治療疾病的核糖核酸干擾（RNAi）藥物。",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
       "lang": "zh-TW"
     },
     {
-      "title": "諾華透過併購取得的免疫新藥，在最新關鍵臨床試驗中失利",
-      "summary": "雖然新藥ianalumab近期才獲准用於治療修格蘭氏症，但分析師認為其在免疫性血小板低下紫斑症的最新試驗受挫，將影響市場前景。",
+      "title": "諾華透過併購取得的免疫新藥，在關鍵臨床試驗中失利",
+      "summary": "新藥ianalumab雖剛獲准用於修格",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
       "lang": "zh-TW"
     },
     {
-      "title": "艾伯維砸22億美元大舉布局減重藥市場，引進可對抗禮來Zepbound的潛力新藥",
-      "summary": "艾伯維透過與瑞乃元生技（Raynovent Biotech）合作，取得一款作用機轉與禮來熱門藥物相似、且有望每兩週注射一次的新藥權利。",
+      "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+      "summary": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly&rsquo;s popular drug, but could be dosed every other week.",
       "source": "BioPharma Dive",
       "date": "2026-12-21",
       "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "lang": "zh-TW"
     },
     {
-      "title": "2026年生技創投募資追蹤：Airfield獲投2.85億美元；Terray完成1.57億美元C輪募資",
-      "summary": "生技產業募資熱絡，Airfield完成2.85億美元的大型募資，而Terray也順利完成1.57億美元的C輪募資。",
+      "title": "Fierce Biotech Fundraising Tracker '26: Airfield takes off with $285M; Terray pulls in $157M C輪融資",
+      "summary": "Airfield takes off with $285M; Terray pulls in $157M C輪融資 Fierce Biotech",
       "source": "Fierce Biotech",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
